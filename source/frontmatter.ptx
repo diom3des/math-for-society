@@ -10,7 +10,7 @@
     </author>
     <date>Updated <today /></date>
     <!-- Bump the edition when content is added (1.1, 1.2, ...); a new major edition (2.0) only if section or exercise numbering changes. Typo fixes leave it alone. -->
-    <edition>1.0</edition>
+    <edition>1.1</edition>
 <!-- 
     <website>
       <url href="https://www.wallawalla.edu/math">WWU Department of Mathematics</url>
@@ -49,6 +49,26 @@
     <p>
       This book has been written for use in Walla Walla University's MATH 105, <em>Math for the Liberal Arts</em> class (previously titled <em>Finite Mathematics</em>). This course is taught over a ten-week quarter and fulfills the general studies mathematics requirement for many non-STEM majors. In that time I typically cover all sections except 1.5 (Income Taxes), 2.5 (Logical Fallacies), and 3.7 (Expected Value). These sections are included for colleagues who cover the material differently.
     </p>
+    <paragraphs>
+      <title>Edition History</title>
+      <p>
+        <ul>
+          <li>
+            <p>
+              <alert>1.0</alert> (June 2025): Completed first edition.
+            </p>
+          </li>
+          <li>
+            <p>
+              <alert>1.1</alert> (December 2026): Exercises added to every section that did not have them, plus a few new examples and notes. Solutions are included with the exercises but are visible only in the instructor's materials (forthcoming).
+            </p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        Minor typo fixes don't change the edition number.
+      </p>
+    </paragraphs>
   </preface>
 
   <preface xml:id="attributions">
