@@ -687,4 +687,438 @@
 			</solution>
 		</example>
 	</subsection>
+
+	<exercises>
+		<!-- Sources: Exercises 1, 5, 9, 11, 12, and 13(a) are adapted from
+		Benjamin Jackson's MATH 105 Objective 17 lecture slides, clicker
+		questions, and warm-up, Walla Walla University, Fall 2026, with new
+		contexts and numbers. Exercises 7 and 8 are based on his MATH 105
+		written-homework question library (Fall 2026) and MATH 106 written
+		homework (Objective 4, Spring 2026). Exercises 14, 16, and 17 draw on
+		his MATH 106 Objective 4 lecture slides and clicker questions, Spring
+		2026 (the King County figures come from those slides). Exercises 2, 3,
+		4, 6, 10, 13(b)-(f), and 15 are new.
+		-->
+		<title>Exercises</title>
+
+		<exercise xml:id="exer-center-mode-campus"><!--  #1 (adapted from 105 Obj17 eye-color clicker; new data) -->
+			<statement>
+				<p>
+					Fourteen students were asked how they usually get to campus. Their answers are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>Walk</cell><cell>Car</cell><cell>Bike</cell><cell>Walk</cell><cell>Bus</cell><cell>Car</cell><cell>Walk</cell></row>
+					<row><cell>Bike</cell><cell>Car</cell><cell>Walk</cell><cell>Walk</cell><cell>Bus</cell><cell>Car</cell><cell>Bike</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a frequency table and find the mode.</p></li>
+						<li><p>Ten students in another class gave these answers: Bike, Car, Walk, Bus, Car, Bike, Bus, Walk, Car, Bike. Find the mode.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li>
+							<p>The mode is <q>Walk,</q> the most common answer.</p>
+							<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+								<row header="yes"><cell>Answer</cell><cell>Frequency</cell></row>
+								<row><cell>Walk</cell><cell>5</cell></row>
+								<row><cell>Car</cell><cell>4</cell></row>
+								<row><cell>Bike</cell><cell>3</cell></row>
+								<row><cell>Bus</cell><cell>2</cell></row>
+							</tabular>
+						</li>
+						<li><p>Bike and Car each appear three times, and Walk and Bus each appear twice. The data are bimodal, with modes <q>Bike</q> and <q>Car.</q></p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-mode-quantitative"><!--  #2 (new) -->
+			<statement>
+				<p>
+					Find the mode or modes of each data set, if there are any.
+					<ol marker="a)">
+						<li><p><m>\lbrace 4, 7, 2, 7, 9, 4, 1 \rbrace</m></p></li>
+						<li><p><m>\lbrace 3.1, 2.8, 3.6, 2.9, 3.3 \rbrace</m></p></li>
+						<li><p>The number of minutes nine people exercised yesterday: 0, 0, 35, 40, 30, 45, 50, 38, 42. Is the mode a good description of a typical person in this group?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Both 4 and 7 appear twice, and every other value appears once, so the data are bimodal with modes 4 and 7.</p></li>
+						<li><p>No value repeats, so there is no mode.</p></li>
+						<li><p>The mode is 0 minutes. It is not a good description of a typical person: seven of the nine people exercised between 30 and 50 minutes.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-midrange-coffee"><!--  #3 (new) -->
+			<statement>
+				<p>
+					A 12-ounce bag of the same coffee sells for $8.49, $9.99, $7.79, $10.49, $8.99, and $9.29 at six grocery stores.
+					<ol marker="a)">
+						<li><p>Find the midrange of these prices.</p></li>
+						<li><p>An airport kiosk sells the same bag for $16.99. Add it to the data and find the new midrange. Does the new midrange describe a typical price? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\text{midrange} = \frac{10.49 + 7.79}{2} = 9.14</m>, or $9.14.</p></li>
+						<li><p><m>\text{midrange} = \frac{16.99 + 7.79}{2} = 12.39</m>, or $12.39. This is not a typical price: it is higher than the price at every grocery store. The kiosk price is an outlier, and the midrange is sensitive to outliers.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-median-mistakes"><!--  #4 (new) -->
+			<statement>
+				<p>
+					Each student below made a mistake finding a median. Explain the mistake and find the correct median.
+					<ol marker="a)">
+						<li><p>Jordan says the median of 7, 3, 9, 4, 8 is 9, because 9 is in the middle of the list.</p></li>
+						<li><p>Riley says the median of 2, 5, 6, 9, 11, 20 is 3.5, because the middle values are in the 3rd and 4th positions, and 3.5 is halfway between 3 and 4.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Jordan didn't put the data in order first. In order, the data are 3, 4, 7, 8, 9, so the median is 7.</p></li>
+						<li><p>Riley averaged the <em>positions</em> instead of the <em>values</em> in those positions. The 3rd and 4th values are 6 and 9, so the median is <m>\frac{6+9}{2} = 7.5</m>.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-add-large-value"><!--  #5 (adapted from 105 Obj17 slides example and the two "if 40 were added" clickers; new numbers) -->
+			<statement>
+				<p>
+					Consider the data set <m>\lbrace 14, 9, 11, 16, 8, 12, 15, 10 \rbrace</m>.
+					<ol marker="a)">
+						<li><p>Find the mean and the median.</p></li>
+						<li><p>Suppose the value 45 is added to the data set. Without computing, predict whether the mean will get a lot larger, a little larger, stay the same, or get smaller. Make the same prediction for the median.</p></li>
+						<li><p>Find the new mean and median to check your predictions.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\bar{x} = \frac{95}{8} = 11.875</m>. In order, the data are 8, 9, 10, 11, 12, 14, 15, 16, so the median is <m>\frac{11+12}{2} = 11.5</m>.</p></li>
+						<li><p>The mean should get a lot larger, since 45 is far above every other value and the mean uses every value. The median should get only a little larger, since adding one value just shifts the middle position by half a place.</p></li>
+						<li><p><m>\bar{x} = \frac{140}{9} \approx 15.56</m>, an increase of almost 4. In order, the data are 8, 9, 10, 11, 12, 14, 15, 16, 45, so the median is the 5th value, 12, an increase of only 0.5.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-mean-sleep"><!--  #6 (new) -->
+			<statement>
+				<p>
+					A student slept 6.5, 7.25, 8, 5.75, and 7.5 hours on five nights.
+					<ol marker="a)">
+						<li><p>Find the mean number of hours of sleep per night.</p></li>
+						<li><p>How many hours would the student need to sleep on a sixth night to bring the mean for all six nights up to 7.5 hours?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\bar{x} = \frac{6.5 + 7.25 + 8 + 5.75 + 7.5}{5} = \frac{35}{5} = 7</m> hours.</p></li>
+						<li><p>A mean of 7.5 hours over six nights requires a total of <m>6(7.5) = 45</m> hours. The first five nights total 35 hours, so the student needs <m>45 - 35 = 10</m> hours on the sixth night.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-plank"><!--  #7 (based on 105 written 17a / 106 written 04a; new context) -->
+			<statement>
+				<p>
+					Seven people try to hold a plank for as long as they can. The timer stops at 300 seconds, so anyone still holding at that point is recorded as <q>300+.</q> The results, in seconds, are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>142</cell><cell>95</cell><cell>300+</cell><cell>188</cell><cell>61</cell><cell>215</cell><cell>300+</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Can you find the mean hold time? If so, find it. If not, explain why not.</p></li>
+						<li><p>Can you find the median hold time? If so, find it. If not, explain why not.</p></li>
+						<li><p>What advantage of the median over the mean does this example show?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>No. Two of the values are unknown (we know only that they are at least 300 seconds), so we can't find the sum of the data.</p></li>
+						<li><p>Yes. In order, the data are 61, 95, 142, 188, 215, 300+, 300+. The two unknown values are the largest, so the 4th value is the middle one no matter what they are. The median is 188 seconds.</p></li>
+						<li><p>The median can be found without knowing every value exactly, as long as we know where the unknown values fall in the ordered list.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-car-occupants"><!--  #8 (based on 105 written 17b / 106 written 04b; new context and numbers) -->
+			<statement>
+				<p>
+					A traffic engineer counts the number of people in each of 50 cars crossing a bridge. The results are shown in the frequency table below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell>People in Car</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell></row>
+					<row><cell>Frequency</cell><cell>28</cell><cell>14</cell><cell>5</cell><cell>2</cell><cell>1</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the mode.</p></li>
+						<li><p>Find the median. (Hint: with 50 values, the median is the average of the 25th and 26th values in order. Which group contains them?)</p></li>
+						<li><p>Find the mean.</p></li>
+						<li><p>Is the distribution symmetric, skewed left, or skewed right? Explain using your answers.</p></li>
+						<li><p>Which measure of center best describes a typical car? Is there anything the mean is useful for here?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The mode is 1 person, which appears 28 times.</p></li>
+						<li><p>The first 28 values in order are all 1, so the 25th and 26th values are both 1. The median is <m>\frac{1+1}{2} = 1</m> person.</p></li>
+						<li><p><m>\bar{x} = \frac{1(28) + 2(14) + 3(5) + 4(2) + 5(1)}{50} = \frac{84}{50} = 1.68</m> people.</p></li>
+						<li><p>Skewed right. The mean (1.68) is greater than the median (1), pulled up by the few cars with four or five people.</p></li>
+						<li><p>The median or the mode (both 1 person): more than half the cars carry only the driver. The mean is still useful for totals: <m>1.68 \times 50 = 84</m> people crossed the bridge in these cars.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-tshirt-cost"><!--  #9 (adapted from 105 Obj17 Average Cost clicker; new context and numbers) -->
+			<statement>
+				<p>
+					A school club orders T-shirts from several suppliers: 40 shirts at $6.00 each, 60 shirts at $7.50 each, 80 shirts at $8.00 each, and 20 shirts at $12.00 each.
+					<ol marker="a)">
+						<li><p>Find the mean cost per shirt.</p></li>
+						<li><p>A club member finds the mean of the four prices, <m>\frac{6 + 7.5 + 8 + 12}{4} = 8.375</m>, and says the mean cost is about $8.38. Explain the mistake.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>There are <m>40 + 60 + 80 + 20 = 200</m> shirts, and the total cost is <m>40(6) + 60(7.5) + 80(8) + 20(12) = 240 + 450 + 640 + 240 = 1{,}570</m> dollars. The mean cost is <m>\bar{x} = \frac{1{,}570}{200} = 7.85</m>, or $7.85 per shirt.</p></li>
+						<li><p>The data are the costs of 200 shirts, not 4 prices. Averaging the four prices treats each price as if it applied to the same number of shirts, so the 20 expensive shirts count as much as the 80 shirts at $8.00. The price of each shirt must be counted as many times as it occurs, as in a frequency table.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-backpacks"><!--  #10 (new) -->
+			<statement>
+				<p>
+					The weights, in pounds, of ten backpacks carried into a campus library are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>12.5</cell><cell>9.8</cell><cell>14.2</cell><cell>11.0</cell><cell>8.6</cell></row>
+					<row><cell>13.1</cell><cell>10.4</cell><cell>31.5</cell><cell>12.0</cell><cell>9.3</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Which value appears to be an outlier?</p></li>
+						<li><p>Find the mode, midrange, median, and mean of all ten weights.</p></li>
+						<li><p>Remove the outlier and find the four measures again.</p></li>
+						<li><p>Rank the measures from the one that changed the most to the one that changed the least. How does your ranking compare with the <q>Sensitive to Outliers</q> column of the comparison table in this section?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>31.5 pounds. Every other backpack weighs between 8.6 and 14.2 pounds.</p></li>
+						<li><p>In order: 8.6, 9.3, 9.8, 10.4, 11.0, 12.0, 12.5, 13.1, 14.2, 31.5. No value repeats, so there is no mode. Midrange: <m>\frac{31.5 + 8.6}{2} = 20.05</m> pounds. Median: <m>\frac{11.0 + 12.0}{2} = 11.5</m> pounds. Mean: <m>\frac{132.4}{10} = 13.24</m> pounds.</p></li>
+						<li><p>Still no mode. Midrange: <m>\frac{14.2 + 8.6}{2} = 11.4</m> pounds. Median: the 5th of nine values, 11.0 pounds. Mean: <m>\frac{100.9}{9} \approx 11.21</m> pounds.</p></li>
+						<li><p>The midrange changed the most (by 8.65 pounds), then the mean (by about 2.03 pounds), then the median (by 0.5 pounds). This matches the table: the midrange and mean are sensitive to outliers and the median is not, and the midrange, which depends only on the two extreme values, is the most sensitive of all.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-tacos"><!--  #11 (adapted from 105 Obj17 warm-up, Gus Changes His Answer; new context and numbers) -->
+			<statement>
+				<p>
+					Ten guests tell their host how many tacos they plan to eat at a party. Theo, who is training for an eating contest, says 12.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>2</cell><cell>3</cell><cell>3</cell><cell>2</cell><cell>4</cell><cell>3</cell><cell>1</cell><cell>3</cell><cell>2</cell><cell>12</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the mean number of tacos per guest.</p></li>
+						<li><p>Find the median and the mode.</p></li>
+						<li><p>Theo changes his answer to 20. What happens to the mean, median, and mode?</p></li>
+						<li><p>Using the original data, which measure should the host use to decide how many tacos to make? Which measure best describes how much a typical guest eats? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\bar{x} = \frac{35}{10} = 3.5</m> tacos.</p></li>
+						<li><p>In order: 1, 2, 2, 2, 3, 3, 3, 3, 4, 12. The 5th and 6th values are both 3, so the median is 3 tacos. The mode is also 3 tacos (four guests).</p></li>
+						<li><p>The total becomes 43, so the mean rises to 4.3 tacos. The median and mode stay at 3 tacos, since Theo's answer is still the largest and 3 is still the most common answer.</p></li>
+						<li><p>The host should use the mean: <m>3.5 \times 10 = 35</m> tacos is exactly the total the guests plan to eat, Theo included. To describe a typical guest, use the median (or mode), 3 tacos: nine of the ten guests plan to eat 4 or fewer, and Theo's outlier doesn't affect the median.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-least-helpful"><!--  #12 (adapted from 105 Obj17 "Bad idea" and "Mean is good?" clickers; new numbers) -->
+			<statement>
+				<p>
+					For each data set, decide which measure of center (mean, median, or mode) is least helpful, and explain why.
+					<ol marker="a)">
+						<li><p><m>\lbrace 21, 17, 24, 19, 22, 18 \rbrace</m></p></li>
+						<li><p>The weekly hours of eight student workers at a campus café: 3, 3, 3, 3, 12, 12, 12, 12</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The mode. No value repeats, so there is no mode. (The mean is about 20.17 and the median is 20, and both describe the data well.)</p></li>
+						<li><p>The mean and median are both 7.5 hours, but no worker works anywhere near 7.5 hours. The data are bimodal, with modes 3 and 12, so here the modes are the most helpful summary: there are two groups of workers, short-shift and long-shift. A single number like the mean or median hides that.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-true-false"><!--  #13 ((a) adapted from 106 Obj4 median clicker; (b)-(f) new) -->
+			<statement>
+				<p>
+					Decide whether each statement is true or false, and explain your answer.
+					<ol marker="a)">
+						<li><p>The median is sensitive to outliers.</p></li>
+						<li><p>Every data set has a mode.</p></li>
+						<li><p>The mean of a data set must be one of the data values.</p></li>
+						<li><p>The midrange uses every value in the data set.</p></li>
+						<li><p>The mode is the only one of our measures of center that can be used with qualitative data.</p></li>
+						<li><p>If a data set has an outlier, its mean is always larger than its median.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>False. The median depends only on the position of the middle value, so changing an extreme value doesn't change it. The median is resistant to outliers.</p></li>
+						<li><p>False. If no value appears more than once, there is no mode.</p></li>
+						<li><p>False. For example, the mean of 1, 2, 4, 5 is 3, which is not in the data set.</p></li>
+						<li><p>False. The midrange uses only the maximum and minimum values.</p></li>
+						<li><p>True. The midrange, median, and mean all require numbers that can be ordered or added.</p></li>
+						<li><p>False. An outlier that is much <em>smaller</em> than the rest of the data pulls the mean down, so the mean can be smaller than the median. The 6.5-inch fish in this section's fish-length example is such an outlier.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-which-measure"><!--  #14 (based on the section's measure-choosing example and 106 Obj4 slides; new situations) -->
+			<statement>
+				<p>
+					Decide which measure of center (mode, midrange, median, or mean) would be best for each situation, and explain why.
+					<ol marker="a)">
+						<li><p>The most popular brand of shoe worn by students in a class</p></li>
+						<li><p>The typical number of followers of accounts on a social media platform, where a few celebrity accounts have millions of followers</p></li>
+						<li><p>The typical weight of the eggs laid by one farm's hens</p></li>
+						<li><p>A quick estimate of the typical price of gas in town, when you know only the lowest and highest prices</p></li>
+						<li><p>The typical annual household income in a county</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The mode. Shoe brand is a qualitative variable.</p></li>
+						<li><p>The median. The celebrity accounts are huge outliers that would pull the mean far above the number of followers a typical account has.</p></li>
+						<li><p>The mean. Egg weights should be fairly close together with no extreme outliers, and the mean uses every value.</p></li>
+						<li><p>The midrange. It needs only the lowest and highest values, and gas prices in one town are usually close together.</p></li>
+						<li><p>The median. Household incomes include a few very large values that would pull the mean up.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-average-meaning"><!--  #15 (new; based on the section's discussion of "average") -->
+			<statement>
+				<p>
+					Because <q>average</q> just means <q>typical,</q> news stories use the word for different measures of center. Decide which measure is most likely meant in each statement, and explain.
+					<ol marker="a)">
+						<li><p><q>The average family in the state has 1.9 children.</q></p></li>
+						<li><p><q>The average voter in the precinct mailed in their ballot rather than voting in person.</q></p></li>
+						<li><p><q>The average home in the county sold for $412,000 last year: half of the homes sold for more, and half sold for less.</q></p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The mean. No family has 1.9 children, so this value isn't a mode, and the median of whole-number counts is always either a whole number or halfway between two (like 1.5).</p></li>
+						<li><p>The mode. How someone votes is a qualitative variable, so the only measure that applies is the most common category.</p></li>
+						<li><p>The median. A value with half the data above it and half below is the median.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-skew"><!--  #16 ((a) King County data from 106 Obj4 slides, U.S. Census Bureau ACS 2023 Table S1901; (b)-(d) new) -->
+			<statement>
+				<p>
+					Use the mean and median to decide whether each distribution is likely symmetric, skewed left, or skewed right.
+					<ol marker="a)">
+						<li><p>In King County, Washington, the 2023 American Community Survey reported a median household income of $122,148 and a mean household income of $174,103. Why do you suppose the mean is so much higher than the median?</p></li>
+						<li><p>On an easy 10-point quiz, the mean score was 8.1 and the median score was 9.</p></li>
+						<li><p>The shoe sizes of a group of adults have a mean of 9.6 and a median of 9.5.</p></li>
+						<li><p>Nine students reported how many text messages they sent in the last hour: 0, 2, 3, 3, 4, 5, 6, 18, 25. Find the mean and median first.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Skewed right, since the mean is greater than the median. A relatively small number of households with very high incomes pull the mean up, but they have little effect on the median.</p></li>
+						<li><p>Skewed left, since the mean is less than the median. A few low scores pull the mean down.</p></li>
+						<li><p>Roughly symmetric, since the mean and median are approximately equal.</p></li>
+						<li><p><m>\bar{x} = \frac{66}{9} \approx 7.33</m> messages, and the median is the 5th value, 4 messages. The mean is greater than the median, so the distribution is skewed right; the two students who sent 18 and 25 messages pull the mean up.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-center-weighted-grade"><!--  #17 (adapted from 106 Obj4 weighted-mean slide; new numbers) -->
+			<statement>
+				<p>
+					Not every value always counts equally. In a <em>weighted mean</em>, each value is multiplied by its weight, and the results are added and then divided by the sum of the weights. (The mean from a frequency table in this section is a weighted mean in which each value's weight is its frequency.)
+				</p>
+				<p>
+					In a chemistry course, homework counts 15% of the final grade, labs 25%, midterm exams 35%, and the final exam 25%. Priya scores 91% on homework, 96% on labs, 84% on midterm exams, and 88% on the final exam.
+					<ol marker="a)">
+						<li><p>Find Priya's course grade as a weighted mean.</p></li>
+						<li><p>Find the ordinary mean of her four scores. Why is it different from her course grade?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The weights add to <m>0.15 + 0.25 + 0.35 + 0.25 = 1</m>, so the weighted mean is <m>0.15(91) + 0.25(96) + 0.35(84) + 0.25(88) = 13.65 + 24 + 29.4 + 22 = 89.05</m>, or 89.05%.</p></li>
+						<li><p><m>\frac{91 + 96 + 84 + 88}{4} = \frac{359}{4} = 89.75</m>, or 89.75%. The ordinary mean counts all four scores equally, but in the course the midterm exams, her lowest score, count the most (35%), which pulls her grade down.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+	</exercises>
 </section>
