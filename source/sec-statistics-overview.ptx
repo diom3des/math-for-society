@@ -620,4 +620,411 @@
 			</solution>
 		</example>
 	</subsection>
+	<exercises>
+		<!-- Sources: Exercises 1, 4, 5, and 10 are adapted from Benjamin
+		Jackson's MATH 106 lecture slides and clicker questions (Objectives
+		1-2), Walla Walla University, Spring 2026, with new contexts.
+		Exercises 2, 3, 13, and 14 are based on his MATH 106 written-homework
+		question library (Spring 2026), and Exercise 7 on his MATH 105
+		written homework (Fall 2021). Exercises 6, 8, 9, 11, 12, 15, and 16
+		are new.
+		-->
+		<title>Exercises</title>
+
+		<exercise xml:id="exer-overview-parameter-or-statistic"><!--  #1 (adapted from 106 Obj01 slide example and Energy Bolt clicker; new contexts) -->
+			<statement>
+				<p>
+					Decide whether each number is a parameter or a statistic, and explain your reasoning.
+					<ol marker="a)">
+						<li><p>A city reads the water meter at every household and reports that the average household used 7,850 gallons of water in July.</p></li>
+						<li><p>A survey of 600 randomly selected Washington drivers finds that 23% used a phone while driving in the past week.</p></li>
+						<li><p>A bakery wants to know how many of the loaves it baked on Tuesday were underweight. It weighs every loaf baked that day and finds that 2% are underweight.</p></li>
+						<li><p>The same bakery weighs 40 randomly chosen loaves from a week's production and finds an average weight of 1.02 pounds.</p></li>
+						<li><p>The average GPA of all 1,200 students who graduated from a certain college in 2026 was 3.31.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Parameter. Every household was measured, so 7,850 gallons describes the whole population.</p></li>
+						<li><p>Statistic. It describes the 600 drivers in the sample, not all Washington drivers.</p></li>
+						<li><p>Parameter. The population is Tuesday's loaves, and every one of them was weighed.</p></li>
+						<li><p>Statistic. It describes the 40 loaves in the sample, not the week's whole production.</p></li>
+						<li><p>Parameter. It describes all 1,200 graduates, the entire group of interest.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-library-cardholders"><!--  #2 (based on 106 written 01a/01c; new context) -->
+			<statement>
+				<p>
+					A regional library system wants to learn about the borrowing habits of its 84,000 cardholders. It randomly selects 1,500 cardholders and pulls their checkout records for the past year. The selected cardholders borrowed an average of 11.4 books, and 37% of them borrowed at least one e-book. The library concludes that about 37% of all its cardholders borrow e-books.
+				</p>
+				<p>
+					Identify the population, sample, parameter(s), and statistic(s).
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ul>
+						<li><p><em>Population</em>: all 84,000 cardholders.</p></li>
+						<li><p><em>Sample</em>: the 1,500 randomly selected cardholders.</p></li>
+						<li><p><em>Statistics</em>: the average of 11.4 books and the 37% who borrowed an e-book, both calculated from the sample.</p></li>
+						<li><p><em>Parameters</em>: the average number of books borrowed by all cardholders and the percentage of all cardholders who borrow e-books. These are unknown; the statistics estimate them.</p></li>
+					</ul>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-pool-survey"><!--  #3 (based on 106 written 01a and the section's newspaper-poll example; new context) -->
+			<statement>
+				<p>
+					A county wants to know what percentage of its adult residents support building a new public swimming pool. The parks department posts a survey on its Facebook page, and 412 people respond. Of these, 71% are in favor of the pool.
+					<ol marker="a)">
+						<li><p>What is the target population?</p></li>
+						<li><p>What population was actually sampled?</p></li>
+						<li><p>What is the sample?</p></li>
+						<li><p>What is the parameter?</p></li>
+						<li><p>What is the statistic?</p></li>
+						<li><p>Name at least one type of bias in this survey, and explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>All adult residents of the county.</p></li>
+						<li><p>People who follow the parks department's Facebook page and saw the post.</p></li>
+						<li><p>The 412 people who responded.</p></li>
+						<li><p>The percentage of all adult county residents who support the pool.</p></li>
+						<li><p>71%, the percentage of respondents in favor.</p></li>
+						<li><p>Voluntary response bias: people chose whether to respond, and those with strong opinions are more likely to do so. There is also sampling bias, since followers of the parks department are probably more enthusiastic about parks and pools than the typical resident.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-athlete-population"><!--  #4 (adapted from 106 Obj01 VLBW clicker; new context) -->
+			<statement>
+				<p>
+					Researchers want to know whether high school athletes who play a single sport year-round have more overuse injuries than other athletes. They collect injury records for every athlete at 30 high schools in Washington. What is the population for this study?
+					<ol marker="a)">
+						<li><p>All teenagers</p></li>
+						<li><p>All high school athletes with overuse injuries</p></li>
+						<li><p>All Washington high school athletes</p></li>
+						<li><p>All Washington high school athletes who play a single sport year-round</p></li>
+						<li><p>All athletes at the 30 selected high schools</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					c) All Washington high school athletes. The study compares athletes who specialize in one sport with those who don't, so both groups belong in the population, which rules out (b) and (d). The athletes at the 30 selected schools, choice (e), are the sample, and (a) includes many teenagers who aren't athletes at all.
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-representative-samples"><!--  #5 (adapted from 105/106 "heights of WWU students" clicker; new context) -->
+			<statement>
+				<p>
+					You want to estimate the average number of hours per week that Walla Walla University students work at paid jobs. For each sample, decide whether it is likely to be representative of all WWU students, and explain why or why not.
+					<ol marker="a)">
+						<li><p>40 students who work at the campus library</p></li>
+						<li><p>25 students in the nursing program</p></li>
+						<li><p>300 students chosen by a random number generator from the registrar's list of all enrolled students</p></li>
+						<li><p>Every student who replies to an email survey sent to the whole student body</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Not representative. Every student in this sample has a job, so the average would be too high.</p></li>
+						<li><p>Not representative. One program's class and clinical schedule may leave more or less time for work than other majors.</p></li>
+						<li><p>Likely representative. This is a simple random sample from the whole population.</p></li>
+						<li><p>Not representative. This is a voluntary response sample; students who choose to reply may differ from those who don't (busy students working many hours might be less likely to reply).</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-name-sampling-method"><!--  #6 (new; built on 105/106 sampling-plan slides) -->
+			<statement>
+				<p>
+					Identify the sampling method used in each scenario: simple random, systematic, stratified, cluster, or convenience.
+					<ol marker="a)">
+						<li><p>A school district wants parents' opinions on a new start time. It randomly selects 6 of its 24 elementary schools and sends the survey to every family at those 6 schools.</p></li>
+						<li><p>A ferry company randomly chooses one of the first 25 cars to board, and then inspects every twenty-fifth car after that.</p></li>
+						<li><p>A hospital wants feedback from nurses on every shift, so it randomly selects 20 nurses from the day shift, 20 from the evening shift, and 20 from the night shift.</p></li>
+						<li><p>A radio reporter interviews the first 30 people who leave a concert.</p></li>
+						<li><p>A credit union numbers all 18,000 of its members and uses software to randomly select 400 of them for a satisfaction survey.</p></li>
+						<li><p>A farmer wants to estimate the average number of apples per tree in an orchard with 40 rows of trees. She randomly selects 4 rows and counts the apples on every tree in those rows.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Cluster. The schools are the clusters, and every family in the selected schools is surveyed.</p></li>
+						<li><p>Systematic. A random start among the first 25, then every twenty-fifth car.</p></li>
+						<li><p>Stratified. The shifts are the strata, and a random sample is taken from each.</p></li>
+						<li><p>Convenience. The reporter simply talks to whoever comes out first.</p></li>
+						<li><p>Simple random. Every group of 400 members is equally likely to be chosen.</p></li>
+						<li><p>Cluster. The rows are the clusters, and every tree in the selected rows is counted.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-library-sampling-plans"><!--  #7 (based on 105 written homework, Fall 2021, and the cafeteria-plan slide; new context) -->
+			<statement>
+				<p>
+					A city library system with 9 branches wants to survey 180 patrons about adding weekend hours. Describe how the library could collect each type of sample.
+					<ol marker="a)">
+						<li><p>A simple random sample</p></li>
+						<li><p>A systematic sample</p></li>
+						<li><p>A stratified sample</p></li>
+						<li><p>A cluster sample</p></li>
+						<li><p>A staff member suggests surveying the first 180 people who visit the main branch on Saturday. Why is this a poor plan?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					Answers will vary. Possible answers:
+					<ol marker="a)">
+						<li><p>Number every cardholder in the system and use a random number generator to select 180 of them to survey.</p></li>
+						<li><p>At the door of each branch, randomly choose one of the first ten patrons to arrive, and then survey every tenth patron after that until 20 patrons per branch have been surveyed.</p></li>
+						<li><p>Treat each branch as a stratum and randomly select 20 cardholders who use each of the 9 branches.</p></li>
+						<li><p>Randomly select 3 of the 9 branches and survey every patron who visits those branches during one week.</p></li>
+						<li><p>This is a convenience sample. It includes only people who use the main branch and who can come on a Saturday, and people who already visit on weekends may feel differently about weekend hours than people who can't.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-stratified-class-years"><!--  #8 (new; based on the section's stratified voter example) -->
+			<statement>
+				<p>
+					A college's students are 30% first-years, 26% sophomores, 24% juniors, and 20% seniors. The college wants a stratified sample of 250 students in which each class year is represented in proportion to its size.
+					<ol marker="a)">
+						<li><p>How many students from each class year should be in the sample?</p></li>
+						<li><p>Why might the college prefer this stratified sample to a simple random sample of 250 students?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>First-years: <m>0.30(250) = 75</m>; sophomores: <m>0.26(250) = 65</m>; juniors: <m>0.24(250) = 60</m>; seniors: <m>0.20(250) = 50</m>. Check: <m>75 + 65 + 60 + 50 = 250</m>.</p></li>
+						<li><p>The stratified sample guarantees that each class year is represented in the right proportion. Because of sampling variation, a simple random sample could include too many students from one class year and too few from another just by chance.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-systematic-chargers"><!--  #9 (new; based on the section's systematic example) -->
+			<statement>
+				<p>
+					A factory makes 4,000 phone chargers per shift and wants to test a systematic sample of 80 of them.
+					<ol marker="a)">
+						<li><p>What value of <m>k</m> should the factory use?</p></li>
+						<li><p>A random choice among the first <m>k</m> chargers gives charger #17. Which are the first four chargers tested?</p></li>
+						<li><p>What is the number of the last charger tested?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>k = \frac{4{,}000}{80} = 50</m>, so the factory tests every fiftieth charger.</p></li>
+						<li><p>Chargers #17, #67, #117, and #167.</p></li>
+						<li><p>The 80th charger tested is <m>17 + 79(50) = 3{,}967</m>.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-observational-or-experiment"><!--  #10 (adapted from 106 Obj02 football-coach and test-anxiety clickers; new contexts) -->
+			<statement>
+				<p>
+					Decide whether each study is an observational study or an experiment. If it is an experiment, identify the treatment.
+					<ol marker="a)">
+						<li><p>A cross-country coach measures the resting heart rate of every runner on the team.</p></li>
+						<li><p>Researchers give a new nasal spray to 60 volunteers with seasonal allergies and the standard spray to 60 others, and then compare their symptoms.</p></li>
+						<li><p>Sociologists count how many shoppers return their carts to the cart corral in three grocery store parking lots.</p></li>
+						<li><p>A teacher gives quizzes on paper in half of her sections and online in the other half, and then compares the scores.</p></li>
+						<li><p>A survey asks 1,000 adults how many hours they sleep each night and how many colds they had last year.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Observational study. The coach measures the runners without changing anything.</p></li>
+						<li><p>Experiment. The treatment is the new nasal spray.</p></li>
+						<li><p>Observational study. The sociologists only watch what shoppers do.</p></li>
+						<li><p>Experiment. The treatment is the quiz format (online instead of paper).</p></li>
+						<li><p>Observational study. The survey records existing habits; no one is told how much to sleep.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-confounding-chairs"><!--  #11 (new; based on the section's math-specialist confounding example) -->
+			<statement>
+				<p>
+					A company wants to know whether new ergonomic office chairs reduce back pain. It puts the new chairs only in its recently renovated office wing, which also has better lighting and less noise than the older wing. Over the next six months, back-pain complaints in the renovated wing drop compared with the older wing.
+					<ol marker="a)">
+						<li><p>Is this an observational study or an experiment? Explain.</p></li>
+						<li><p>Why can't the company conclude that the chairs caused the drop in complaints?</p></li>
+						<li><p>How could the company redesign the study to give a clearer answer?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>An experiment. The company applies a treatment (the new chairs) and observes the effect.</p></li>
+						<li><p>This is confounding. The renovated wing differs from the old wing in several ways at once (chairs, lighting, and noise), so any of these, or a combination, could explain the drop.</p></li>
+						<li><p>Possible answer: in both wings, randomly choose which employees get the new chairs, and compare back-pain complaints for employees with and without them. Then the lighting and noise are the same for both groups within each wing.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-name-the-bias"><!--  #12 (new; built from the section's list of bias types) -->
+			<statement>
+				<p>
+					Identify the type of bias that is the main concern in each scenario: sampling bias, voluntary response bias, self-interest study, response bias, perceived lack of anonymity, loaded question, or non-response bias.
+					<ol marker="a)">
+						<li><p>A study funded by a sugar-industry trade group finds no link between sugar and weight gain.</p></li>
+						<li><p>A professor asks students to raise their hands if they cheated on the last exam.</p></li>
+						<li><p>A survey asks, <q>Don't you agree that our overworked teachers deserve a raise?</q></p></li>
+						<li><p>A survey about household spending is mailed to 2,000 randomly selected households, and 1,400 of them never send it back.</p></li>
+						<li><p>A restaurant judges customer satisfaction from the comment cards that diners choose to fill out.</p></li>
+						<li><p>When a dentist asks patients how often they floss, many patients say they floss more often than they really do.</p></li>
+						<li><p>A poll on public transit funding interviews customers at a car dealership.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Self-interest study. The sponsor has a stake in the outcome.</p></li>
+						<li><p>Perceived lack of anonymity. Students who cheated have every reason not to raise their hands.</p></li>
+						<li><p>Loaded question. The words <q>overworked</q> and <q>deserve</q> push respondents toward <q>yes.</q></p></li>
+						<li><p>Non-response bias. With 70% of the selected households not responding, the 600 that did may not represent the population.</p></li>
+						<li><p>Voluntary response bias. Diners who fill out cards tend to be very pleased or very unhappy.</p></li>
+						<li><p>Response bias. Patients give inaccurate answers to look better.</p></li>
+						<li><p>Sampling bias. People shopping for cars are not representative of the population, and they may use public transit less than most people.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-rewrite-loaded-questions"><!--  #13 (based on 106 written 02c; new contexts) -->
+			<statement>
+				<p>
+					Each survey question below is loaded. Explain what makes it loaded, and rewrite it as a neutral question.
+					<ol marker="a)">
+						<li><p><q>Should the city stop wasting taxpayer money on a downtown bike lane that nobody will use?</q></p></li>
+						<li><p><q>Do you support protecting our children by banning cell phones in classrooms?</q></p></li>
+						<li><p><q>Should the county remove the dangerous new speed cameras on Main Street?</q></p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					Answers will vary. Possible answers:
+					<ol marker="a)">
+						<li><p><q>Wasting taxpayer money</q> and <q>nobody will use</q> assume the bike lane is a bad idea. Neutral version: <q>Do you support or oppose building a downtown bike lane?</q></p></li>
+						<li><p><q>Protecting our children</q> suggests that anyone who disagrees doesn't care about children. Neutral version: <q>Do you support or oppose a ban on cell phones in classrooms?</q></p></li>
+						<li><p>Calling the cameras <q>dangerous</q> assumes the answer. Neutral version: <q>Should the county keep or remove the new speed cameras on Main Street?</q></p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-podcast-poll"><!--  #14 (based on 106 written 02a/02c and the Obj02 gaming-streamer slide; new context) -->
+			<statement>
+				<p>
+					A fitness podcaster asks listeners to answer an online poll: <q>How much has my 30-day plank challenge improved your core strength? A lot, some, or not at all?</q> Of the 8,300 listeners who respond, 84% choose <q>a lot.</q> The podcaster then announces that <q>84% of people see major results from the plank challenge.</q>
+					<ol marker="a)">
+						<li><p>What are the sample and the statistic?</p></li>
+						<li><p>What sampling method was used?</p></li>
+						<li><p>Identify at least three sources of bias in this poll, and name the type of each.</p></li>
+						<li><p>Can the podcaster's claim be applied to people in general? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The sample is the 8,300 listeners who responded, and the statistic is 84%.</p></li>
+						<li><p>A voluntary response sample: listeners chose whether to answer.</p></li>
+						<li>
+							<p>Possible answers include:</p>
+							<ul>
+								<li><p><em>Voluntary response bias</em>: listeners who loved the challenge are more motivated to respond than those who quit or saw no change.</p></li>
+								<li><p><em>Sampling bias</em>: only the podcast's listeners could respond, and they are likely to be fans of the podcaster.</p></li>
+								<li><p><em>Loaded question</em>: <q>How much has it improved</q> assumes that it did improve.</p></li>
+								<li><p><em>Self-interest study</em>: the podcaster created the challenge and benefits from good results.</p></li>
+								<li><p><em>Response bias</em>: strength gains are self-reported, and fans may overstate them.</p></li>
+							</ul>
+						</li>
+						<li><p>No. The sample is neither random nor representative of people in general, and the question is loaded, so 84% says little about anyone beyond the listeners who chose to respond.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-margin-of-error"><!--  #15 (new; based on the section's textbook-cost example) -->
+			<statement>
+				<p>
+					Answer each question about margins of error and confidence intervals. Assume a 95% confidence level throughout.
+					<ol marker="a)">
+						<li><p>A poll finds that 47% of likely voters support a candidate, with a margin of error of plus or minus 3.5 percentage points. Write the confidence interval. Can the candidate's opponent be confident that the candidate does not have majority support? Explain.</p></li>
+						<li><p>A random sample of WWU students exercises an average of 4.8 hours per week, plus or minus 0.9 hours. Write the confidence interval.</p></li>
+						<li><p>A report gives the confidence interval (52%, 60%) for the percentage of adults who own a smart speaker. What are the estimate and the margin of error?</p></li>
+						<li><p>A study gives the confidence interval ($1,240, $1,410) for the average monthly rent of one-bedroom apartments in a city. What are the estimate and the margin of error?</p></li>
+						<li><p>In your own words, explain what the 95% confidence level means.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>47 - 3.5 = 43.5</m> and <m>47 + 3.5 = 50.5</m>, so the interval is (43.5%, 50.5%). No. The interval includes values above 50%, so the poll can't rule out majority support (though most of the interval is below 50%).</p></li>
+						<li><p><m>4.8 - 0.9 = 3.9</m> and <m>4.8 + 0.9 = 5.7</m>, so the interval is (3.9, 5.7) hours per week.</p></li>
+						<li><p>The estimate is the midpoint, <m>\frac{52 + 60}{2} = 56</m>%. The margin of error is half the width, <m>\frac{60 - 52}{2} = 4</m> percentage points.</p></li>
+						<li><p>The estimate is <m>\frac{\$1{,}240 + \$1{,}410}{2} = \$1{,}325</m>, and the margin of error is <m>\frac{\$1{,}410 - \$1{,}240}{2} = \$85</m>.</p></li>
+						<li><p>If the study were repeated many times, with a new random sample and a new confidence interval each time, about 95 out of every 100 of those intervals would contain the true population parameter.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-overview-sampling-variation"><!--  #16 (new; based on the section's sampling-variation paragraph and the 106 Obj01 population-vs-sample slide) -->
+			<statement>
+				<p>
+					Two statistics classes each take a simple random sample of 50 WWU students and ask how much they spent on textbooks last year. One class finds an average of $438, and the other finds an average of $472.
+					<ol marker="a)">
+						<li><p>Did one of the classes make a mistake? Explain.</p></li>
+						<li><p>Is either $438 or $472 the parameter? If not, what is the parameter?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Not necessarily. Different random samples contain different students, so their averages will usually differ. This is sampling variation.</p></li>
+						<li><p>No. Both are statistics, since each describes a sample. The parameter is the average amount spent on textbooks last year by all WWU students. It is a fixed number, but it is unknown; the two statistics are both estimates of it.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+	</exercises>
 </section>
