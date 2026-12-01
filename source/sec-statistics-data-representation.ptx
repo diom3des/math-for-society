@@ -1614,4 +1614,718 @@ Stem | Leaf
 				</solution>
 			</example>
 	</subsection>
+	<exercises>
+		<!-- Sources: Exercises 3, 4, 5, 8, 10, 11, and 14 are adapted from
+		Benjamin Jackson's MATH 105 Objective 16 lecture slides, clicker
+		questions, warm-up, and lecture notes, Walla Walla University, Fall
+		2026, with new contexts and numbers; Exercises 6 and 8 also draw on
+		his MATH 105 written-homework question library (Fall 2026). Exercises
+		2, 7, 9, 12, and 15 are based on his MATH 106 written homework,
+		lecture slides, and clicker questions (Objectives 1 and 3), Spring
+		2026. Exercises 1 and 13 are new.
+		-->
+		<title>Exercises</title>
+
+		<exercise xml:id="exer-graphs-number-of-variables"><!--  #1 (new; based on the section's classifying-datasets example) -->
+			<statement>
+				<p>
+					Decide whether each data set is univariate, bivariate, or multivariate.
+					<ol marker="a)">
+						<li><p>A coffee shop records the size of every drink ordered one morning.</p></li>
+						<li><p>A nurse records the height and weight of each patient she sees.</p></li>
+						<li><p>A weather station logs the temperature, humidity, wind speed, and rainfall every hour.</p></li>
+						<li><p>A real estate agent records the asking price and the number of bedrooms for 50 homes for sale.</p></li>
+						<li><p>A teacher records the number of absences for each student in a class.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Univariate. One variable: drink size.</p></li>
+						<li><p>Bivariate. Two variables: height and weight.</p></li>
+						<li><p>Multivariate. Four variables: temperature, humidity, wind speed, and rainfall.</p></li>
+						<li><p>Bivariate. Two variables: asking price and number of bedrooms.</p></li>
+						<li><p>Univariate. One variable: number of absences.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-qualitative-or-quantitative"><!--  #2 (based on 106 written 01b; new items) -->
+			<statement>
+				<p>
+					Classify each variable as qualitative or quantitative, and explain your reasoning.
+					<ol marker="a)">
+						<li><p>The jersey numbers of the players on a soccer team</p></li>
+						<li><p>The number of siblings each student in a class has</p></li>
+						<li><p>The brand of phone owned by each of 200 survey respondents</p></li>
+						<li><p>The time it takes each runner to finish a 5K race</p></li>
+						<li><p>The area codes of 150 survey respondents</p></li>
+						<li><p>The monthly electricity bill for each of 40 apartments</p></li>
+						<li><p>Customer ratings of a restaurant as poor, fair, good, or excellent</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Qualitative. Jersey numbers are labels; it makes no sense to add or average them.</p></li>
+						<li><p>Quantitative. The number of siblings is a count, and it makes sense to average it.</p></li>
+						<li><p>Qualitative. Phone brands are categories.</p></li>
+						<li><p>Quantitative. Finishing times are numerical measurements.</p></li>
+						<li><p>Qualitative. Like zip codes, area codes are written as numbers but are really labels for regions.</p></li>
+						<li><p>Quantitative. Dollar amounts can be added and averaged.</p></li>
+						<li><p>Qualitative. The ratings are categories (descriptions), even though they have a natural order.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-shelter-dogs"><!--  #3 (adapted from 105 Obj16 "four new students" slide and clicker; new context) -->
+			<statement>
+				<p>
+					An animal shelter keeps the following records on four of its dogs.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes">
+						<cell>Breed</cell>
+						<cell>Age (years)</cell>
+						<cell>Weight (pounds)</cell>
+						<cell>Vaccinated</cell>
+					</row>
+					<row><cell>Beagle</cell><cell>3</cell><cell>23.4</cell><cell>Yes</cell></row>
+					<row><cell>Labrador</cell><cell>7</cell><cell>68.0</cell><cell>No</cell></row>
+					<row><cell>Poodle</cell><cell>1</cell><cell>12.6</cell><cell>Yes</cell></row>
+					<row><cell>Boxer</cell><cell>5</cell><cell>61.2</cell><cell>Yes</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>What are the variables in this data set?</p></li>
+						<li><p>Classify each variable as qualitative or quantitative.</p></li>
+						<li><p>Is this data set univariate, bivariate, or multivariate?</p></li>
+						<li><p>A classmate says that the variables are <q>Beagle, 3, and 23.4.</q> What did the classmate mix up?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Breed, age, weight, and vaccination status.</p></li>
+						<li><p>Breed and vaccination status are qualitative. Age and weight are quantitative.</p></li>
+						<li><p>Multivariate, since there are four variables.</p></li>
+						<li><p><q>Beagle, 3, and 23.4</q> are <em>values</em> of the variables for one dog. The variables are the characteristics being measured: breed, age, and weight.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-average-season"><!--  #4 (adapted from 105 Obj16 warm-up, The Party Survey; new context) -->
+			<statement>
+				<p>
+					Twelve students were asked for their favorite season and how many hours they slept last night. Their answers are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>Summer, 7</cell><cell>Fall, 6</cell><cell>Summer, 8</cell><cell>Winter, 5</cell></row>
+					<row><cell>Spring, 7</cell><cell>Summer, 9</cell><cell>Fall, 6</cell><cell>Fall, 7</cell></row>
+					<row><cell>Summer, 8</cell><cell>Spring, 6</cell><cell>Summer, 7</cell><cell>Winter, 8</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Classify each variable as qualitative or quantitative.</p></li>
+						<li><p>Construct a frequency table for the favorite seasons.</p></li>
+						<li><p>A student says, <q>On average, these students' favorite season is summer.</q> Does it make sense to find the average of the favorite seasons? What is a better way to summarize them?</p></li>
+						<li><p>Does it make sense to find the average number of hours of sleep? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Favorite season is qualitative. Hours of sleep is quantitative.</p></li>
+						<li>
+							<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+								<row header="yes"><cell>Season</cell><cell>Frequency</cell></row>
+								<row><cell>Fall</cell><cell>3</cell></row>
+								<row><cell>Spring</cell><cell>2</cell></row>
+								<row><cell>Summer</cell><cell>5</cell></row>
+								<row><cell>Winter</cell><cell>2</cell></row>
+							</tabular>
+						</li>
+						<li><p>No. Seasons are categories, so they can't be added or divided, and there is no <q>average season.</q> The best summary is the most common category: summer, chosen by 5 of the 12 students.</p></li>
+						<li><p>Yes. Hours of sleep are numbers, so it makes sense to add them and divide by 12.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-store-returns"><!--  #5 (adapted from 105 Obj16 E.R. visits clicker and slides; new context and numbers) -->
+			<statement>
+				<p>
+					An online clothing store recorded the reason for each of 25 returns in one day.
+				</p>
+				<tabular halign="left" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>Arrived late</cell><cell>Defective</cell><cell>Defective</cell><cell>Wrong size</cell><cell>Defective</cell></row>
+					<row><cell>Wrong size</cell><cell>Changed mind</cell><cell>Wrong size</cell><cell>Arrived late</cell><cell>Defective</cell></row>
+					<row><cell>Wrong item</cell><cell>Changed mind</cell><cell>Wrong item</cell><cell>Changed mind</cell><cell>Wrong size</cell></row>
+					<row><cell>Wrong item</cell><cell>Wrong size</cell><cell>Changed mind</cell><cell>Wrong size</cell><cell>Wrong size</cell></row>
+					<row><cell>Changed mind</cell><cell>Defective</cell><cell>Wrong size</cell><cell>Defective</cell><cell>Wrong size</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a frequency table for these data.</p></li>
+						<li><p>Construct a relative frequency table.</p></li>
+						<li><p>Construct a bar graph for these data.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					a) and b) Check: the frequencies add to 25, and the relative frequencies add to 1.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell>Reason</cell><cell>Frequency</cell><cell>Relative Frequency</cell></row>
+					<row><cell>Arrived late</cell><cell>2</cell><cell>0.08</cell></row>
+					<row><cell>Changed mind</cell><cell>5</cell><cell>0.20</cell></row>
+					<row><cell>Defective</cell><cell>6</cell><cell>0.24</cell></row>
+					<row><cell>Wrong item</cell><cell>3</cell><cell>0.12</cell></row>
+					<row><cell>Wrong size</cell><cell>9</cell><cell>0.36</cell></row>
+					<row><cell>Total</cell><cell>25</cell><cell>1.00</cell></row>
+				</tabular>
+				<p>
+					c) The bars are separated by gaps, since the reasons are categories.
+				</p>
+				<image xml:id="img-exer-graphs-store-returns" width="75%">
+					<shortdescription>A bar graph of return reasons with gaps between the bars. Arrived late 2, Changed mind 5, Defective 6, Wrong item 3, Wrong size 9. Wrong size is the tallest bar.</shortdescription>
+					<latex-image>
+						\begin{tikzpicture}[font=\figfont]
+						\begin{axis}[
+								axis lines=left,
+								xmin=0.5, xmax=5.5,
+								ymin=0, ymax=10,
+								xtick={1,2,3,4,5},
+								ytick={0,2,...,10},
+								xticklabels={Arrived late,Changed mind,Defective,Wrong item,Wrong size},
+								ticklabel style={font=\normalsize\figfont},
+								xticklabel style={rotate=45, anchor=north east},
+								xlabel style={font=\figfont},
+								xlabel={Reason for Return},
+								ylabel style={font=\figfont},
+								ylabel={Frequency},
+								title={Reasons for Returns},
+								title style={font=\large\figfont\bfseries},
+								enlargelimits=false,
+								clip=false,
+								ymajorgrids=true,
+								ybar=0pt,
+								bar width=1cm,
+								width=11cm,
+								height=7cm,
+								axis line style={thick},
+								tick style={thick},
+						]
+						\addplot[fill=CustomB2, draw=black] coordinates {(1,2) (2,5) (3,6) (4,3) (5,9)};
+						\end{axis}
+						\end{tikzpicture}
+					</latex-image>
+				</image>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-mascot-vote"><!--  #6 (based on 105 written 16b; new context) -->
+			<statement>
+				<p>
+					A school held a vote to choose a new mascot. The 250 votes are summarized below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell>Mascot</cell><cell>Wolves</cell><cell>Owls</cell><cell>Falcons</cell><cell>Bears</cell></row>
+					<row><cell>Votes</cell><cell>95</cell><cell>70</cell><cell>55</cell><cell>30</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a relative frequency table for these data.</p></li>
+						<li><p>What percentage of voters did <em>not</em> choose the Wolves?</p></li>
+						<li><p>Construct a pie graph for these data.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li>
+							<p>Divide each frequency by 250. Check: the relative frequencies add to 1.</p>
+							<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+								<row header="yes"><cell>Mascot</cell><cell>Relative Frequency</cell></row>
+								<row><cell>Wolves</cell><cell><m>\frac{95}{250} = 0.38</m></cell></row>
+								<row><cell>Owls</cell><cell><m>\frac{70}{250} = 0.28</m></cell></row>
+								<row><cell>Falcons</cell><cell><m>\frac{55}{250} = 0.22</m></cell></row>
+								<row><cell>Bears</cell><cell><m>\frac{30}{250} = 0.12</m></cell></row>
+							</tabular>
+						</li>
+						<li><p><m>1 - 0.38 = 0.62</m>, so 62% of voters did not choose the Wolves.</p></li>
+						<li><p>Each sector's share of the circle matches its relative frequency (for example, the Wolves sector is 38% of the circle).</p></li>
+					</ol>
+				</p>
+				<image xml:id="img-exer-graphs-mascot-pie" width="45%">
+					<shortdescription>A pie graph of mascot votes divided into four sectors: Wolves 38%, Owls 28%, Falcons 22%, and Bears 12%. Wolves is the largest sector and Bears the smallest.</shortdescription>
+					<latex-image>
+						\begin{tikzpicture}[font=\figfont]
+							\foreach \from/\to/\colour/\name/\pct/\r in {
+									90/-46.8/orange/Wolves/38/1.3,
+									-46.8/-147.6/cyan/Owls/28/1.3,
+									-147.6/-226.8/green/Falcons/22/1.3,
+									-226.8/-270/magenta/Bears/12/2.65} {
+								\filldraw[fill=\colour!50!white, draw=black, very thin]
+									(0,0) -- (\from:2) arc[start angle=\from, end angle=\to, radius=2] -- cycle;
+								\pgfmathsetmacro{\mid}{(\from+\to)/2}
+								\node[align=center, font=\small\figfont] at (\mid:\r) {\name\\\pct\%};
+							}
+							\draw[thin] (111.6:1.85) -- (111.6:2.25);
+							\node[font=\normalsize\figfont\bfseries] at (0,3.5) {Mascot Vote};
+						\end{tikzpicture}
+					</latex-image>
+				</image>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-which-graph"><!--  #7 (based on 106 Obj03 slides: select the appropriate chart) -->
+			<statement>
+				<p>
+					For each data set, decide which type of graph is most appropriate: a bar graph, a pie graph, or a histogram. Explain your choice.
+					<ol marker="a)">
+						<li><p>The favorite streaming service of each of 200 teenagers, to compare how popular the services are</p></li>
+						<li><p>The birth weights of 60 newborn babies</p></li>
+						<li><p>How a city's budget is divided among its departments, to show each department's share of the whole</p></li>
+						<li><p>The daily high temperatures in a city for one year</p></li>
+						<li><p>The number of gold medals won by each of five countries</p></li>
+						<li><p>Give two ways in which a histogram differs from a bar graph.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Bar graph. Streaming services are categories, and a bar graph makes it easy to compare them.</p></li>
+						<li><p>Histogram. Birth weight is quantitative.</p></li>
+						<li><p>Pie graph. The departments are categories, and the goal is to show how each contributes to the whole.</p></li>
+						<li><p>Histogram. Temperature is quantitative.</p></li>
+						<li><p>Bar graph. The countries are categories, and the goal is to compare them. (The medal counts are not parts of a meaningful whole, so a pie graph is a poor choice.)</p></li>
+						<li><p>A histogram displays quantitative data, while a bar graph displays qualitative data. The bars of a histogram touch and must be in order by class, while the bars of a bar graph are separated by gaps and can be in any order.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-runner-ages"><!--  #8 (adapted from 105 Obj16 credits slide and 105 written 16a; new context) -->
+			<statement>
+				<p>
+					The ages of 30 runners in a 10K race are listed below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>24</cell><cell>42</cell><cell>18</cell><cell>36</cell><cell>49</cell><cell>37</cell><cell>53</cell><cell>32</cell><cell>25</cell><cell>69</cell></row>
+					<row><cell>22</cell><cell>27</cell><cell>48</cell><cell>54</cell><cell>21</cell><cell>31</cell><cell>39</cell><cell>40</cell><cell>58</cell><cell>44</cell></row>
+					<row><cell>16</cell><cell>17</cell><cell>29</cell><cell>66</cell><cell>26</cell><cell>28</cell><cell>33</cell><cell>38</cell><cell>20</cell><cell>30</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a frequency distribution using the classes 10<ndash/>19, 20<ndash/>29, 30<ndash/>39, 40<ndash/>49, 50<ndash/>59, and 60<ndash/>69.</p></li>
+						<li><p>Add a relative frequency column to your table. Round to two decimal places.</p></li>
+						<li><p>Construct a histogram for the frequency distribution.</p></li>
+						<li><p>Describe the histogram by its center, modes, and symmetry.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					a) and b) Check: the frequencies add to 30.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell>Age</cell><cell>Frequency</cell><cell>Relative Frequency</cell></row>
+					<row><cell>10<ndash/>19</cell><cell>3</cell><cell>0.10</cell></row>
+					<row><cell>20<ndash/>29</cell><cell>9</cell><cell>0.30</cell></row>
+					<row><cell>30<ndash/>39</cell><cell>8</cell><cell>0.27</cell></row>
+					<row><cell>40<ndash/>49</cell><cell>5</cell><cell>0.17</cell></row>
+					<row><cell>50<ndash/>59</cell><cell>3</cell><cell>0.10</cell></row>
+					<row><cell>60<ndash/>69</cell><cell>2</cell><cell>0.07</cell></row>
+				</tabular>
+				<p>
+					c) The bars touch and are in order by class.
+				</p>
+				<image xml:id="img-exer-graphs-runner-ages" width="75%">
+					<shortdescription>A histogram of runner ages with six touching bars. The horizontal axis is marked 10, 20, 30, 40, 50, 60, and 70 at the edges of the bars. Frequencies: 10 to 19, 3; 20 to 29, 9, the tallest bar; 30 to 39, 8; 40 to 49, 5; 50 to 59, 3; 60 to 69, 2.</shortdescription>
+					<latex-image>
+						\begin{tikzpicture}
+							\begin{axis}[
+									axis lines*=left,
+									no markers,
+									xmin=10, xmax=70, ymin=0, ymax=10,
+									xtick={10,20,...,70},
+									ytick={0,2,...,10},
+									xlabel style={font=\figfont},
+									xlabel={Age (years)},
+									ylabel style={font=\figfont},
+									ylabel={Frequency},
+									title={\large\bfseries\figfont Ages of 10K Runners},
+									ticklabel style={font=\figfont},
+									enlargelimits=false,
+									clip=false,
+									ymajorgrids=true,
+									ybar=0pt,
+									width=11cm,
+									height=7cm
+								]
+								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(10,3) (20,9) (30,8) (40,5) (50,3) (60,2) (70,0)};
+							\end{axis}
+						\end{tikzpicture}
+					</latex-image>
+				</image>
+				<p>
+					d) The histogram is unimodal, with its mode in the 20<ndash/>29 class, and it is skewed right: the tail extends farther toward the older ages. The center is around 30 years, near the boundary between the 20<ndash/>29 and 30<ndash/>39 classes.
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-pumpkin-weights"><!--  #9 (based on 106 written 03a and the section's tomato-plant example; new context) -->
+			<statement>
+				<p>
+					The weights of 24 pumpkins at a pumpkin patch, rounded to the nearest tenth of a pound, are listed below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>9.5</cell><cell>12.5</cell><cell>9.4</cell><cell>6.2</cell><cell>10.6</cell><cell>7.1</cell><cell>8.9</cell><cell>10.0</cell></row>
+					<row><cell>10.4</cell><cell>13.1</cell><cell>11.2</cell><cell>9.1</cell><cell>7.6</cell><cell>12.0</cell><cell>8.6</cell><cell>8.0</cell></row>
+					<row><cell>6.8</cell><cell>13.9</cell><cell>8.3</cell><cell>10.9</cell><cell>11.4</cell><cell>9.8</cell><cell>11.7</cell><cell>8.1</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a frequency distribution with four classes, using the method from <xref ref="ex-graphs-frequency-distribution"/>.</p></li>
+						<li><p>Construct a histogram for your frequency distribution.</p></li>
+						<li><p>Describe the histogram by its center, modes, and symmetry.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li>
+							<p>
+								The range is <m>13.9 - 6.2 = 7.7</m>, which we round up to 8. The class width is <m>\frac{8}{4} = 2</m>. Starting at 6 (the minimum rounded down), the upper class limits are 8, 10, 12, and 14. Note that 8.0 belongs to the first class and 10.0 to the second, since each class includes its upper class limit.
+							</p>
+							<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+								<row header="yes"><cell>Weight (pounds)</cell><cell>Frequency</cell></row>
+								<row><cell>6.1<ndash/>8</cell><cell>5</cell></row>
+								<row><cell>8.1<ndash/>10</cell><cell>9</cell></row>
+								<row><cell>10.1<ndash/>12</cell><cell>7</cell></row>
+								<row><cell>12.1<ndash/>14</cell><cell>3</cell></row>
+							</tabular>
+						</li>
+						<li>
+							<image xml:id="img-exer-graphs-pumpkin-weights" width="75%">
+								<shortdescription>A histogram of pumpkin weights with four touching bars. The horizontal axis is marked 6, 8, 10, 12, and 14 at the edges of the bars. Frequencies: 6.1 to 8, 5; 8.1 to 10, 9, the tallest bar; 10.1 to 12, 7; 12.1 to 14, 3.</shortdescription>
+								<latex-image>
+									\begin{tikzpicture}
+										\begin{axis}[
+												axis lines*=left,
+												no markers,
+												xmin=6, xmax=14, ymin=0, ymax=10,
+												xtick={6,8,...,14},
+												ytick={0,2,...,10},
+												xlabel style={font=\figfont},
+												xlabel={Weight (pounds)},
+												ylabel style={font=\figfont},
+												ylabel={Frequency},
+												title={\large\bfseries\figfont Pumpkin Weights},
+												ticklabel style={font=\figfont},
+												enlargelimits=false,
+												clip=false,
+												ymajorgrids=true,
+												ybar=0pt,
+												width=11cm,
+												height=7cm
+											]
+											\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(6,5) (8,9) (10,7) (12,3) (14,0)};
+										\end{axis}
+									\end{tikzpicture}
+								</latex-image>
+							</image>
+						</li>
+						<li><p>The histogram is unimodal, with its mode in the 8.1<ndash/>10 class. It is slightly skewed right, since the bars fall off more slowly on the right. The center is in the 8.1<ndash/>10 class.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-heart-rates"><!--  #10 (adapted from 105 Obj16 stem-and-leaf slides; new context) -->
+			<statement>
+				<p>
+					The resting heart rates (in beats per minute) of 20 adults are listed below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>75</cell><cell>78</cell><cell>83</cell><cell>76</cell><cell>64</cell><cell>72</cell><cell>71</cell><cell>79</cell><cell>62</cell><cell>88</cell></row>
+					<row><cell>70</cell><cell>81</cell><cell>94</cell><cell>68</cell><cell>67</cell><cell>85</cell><cell>58</cell><cell>73</cell><cell>72</cell><cell>64</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Construct a stem-and-leaf plot for these data.</p></li>
+						<li><p>Construct an expanded stem-and-leaf plot with two rows per stem.</p></li>
+						<li><p>Use your plot to find how many adults have a resting heart rate above 80.</p></li>
+						<li><p>Name one thing a stem-and-leaf plot shows that a histogram does not.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					a) The stems are the tens digits, and the leaves are the ones digits in ascending order.
+				</p>
+<program>
+Stem | Leaf
+-----|-----------
+   5 | 8
+   6 | 24478
+   7 | 012235689
+   8 | 1358
+   9 | 4
+</program>
+				<p>
+					b) Leaves 0<ndash/>4 go in the first row for each stem, and leaves 5<ndash/>9 go in the second.
+				</p>
+<program>
+Stem | Leaf
+-----|-----------
+   5 |
+   5 | 8
+   6 | 244
+   6 | 78
+   7 | 01223
+   7 | 5689
+   8 | 13
+   8 | 58
+   9 | 4
+   9 |
+</program>
+				<p>
+					c) Five adults: 81, 83, 85, 88, and 94.
+				</p>
+				<p>
+					d) A stem-and-leaf plot keeps the actual data values. From a histogram, we can only tell how many values fall in each class.
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-reading-stem-and-leaf"><!--  #11 (adapted from 105 Obj16 slides, including the "stem of 125" clicker; new context) -->
+			<statement>
+				<p>
+					The stem-and-leaf plot below shows the finishing times, in minutes, of 18 runners in a 5K race.
+				</p>
+<program>
+Stem | Leaf
+-----|-----------
+   1 | 89
+   2 | 01344679
+   3 | 02258
+   4 | 16
+   5 | 3
+</program>
+				<p>
+					<ol marker="a)">
+						<li><p>What were the fastest and slowest finishing times?</p></li>
+						<li><p>How many runners finished in under 25 minutes?</p></li>
+						<li><p>Construct a frequency distribution using the classes 10<ndash/>19, 20<ndash/>29, 30<ndash/>39, 40<ndash/>49, and 50<ndash/>59.</p></li>
+						<li><p>Turn the plot on its side. Describe the shape of the distribution by its modes and symmetry.</p></li>
+						<li><p>If a runner who finished in 125 minutes were added to a stem-and-leaf plot, what would the stem and leaf be?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The fastest time was 18 minutes, and the slowest was 53 minutes.</p></li>
+						<li><p>Seven runners: 18, 19, 20, 21, 23, 24, and 24 minutes.</p></li>
+						<li>
+							<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+								<row header="yes"><cell>Time (minutes)</cell><cell>Frequency</cell></row>
+								<row><cell>10<ndash/>19</cell><cell>2</cell></row>
+								<row><cell>20<ndash/>29</cell><cell>8</cell></row>
+								<row><cell>30<ndash/>39</cell><cell>5</cell></row>
+								<row><cell>40<ndash/>49</cell><cell>2</cell></row>
+								<row><cell>50<ndash/>59</cell><cell>1</cell></row>
+							</tabular>
+						</li>
+						<li><p>The distribution is unimodal (the 20s row is the longest) and skewed right: the tail extends toward the slower times.</p></li>
+						<li><p>The stem is 12 and the leaf is 5, since the leaf is only the right-most digit.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-screen-time"><!--  #12 (based on 106 written 03b; new context) -->
+			<statement>
+				<p>
+					The histogram below shows the average daily screen time, in hours, for 40 students. Each class includes its upper class limit; for example, the second bar represents 2.1<ndash/>4 hours.
+				</p>
+				<image xml:id="img-exer-graphs-screen-time" width="75%">
+					<shortdescription>A histogram of daily screen time with six touching bars. The horizontal axis is marked 0, 2, 4, 6, 8, 10, and 12 hours at the edges of the bars. Frequencies: 0 to 2 hours, 3; 2 to 4, 10; 4 to 6, 14, the tallest bar; 6 to 8, 8; 8 to 10, 4; 10 to 12, 1.</shortdescription>
+					<latex-image>
+						\begin{tikzpicture}
+							\begin{axis}[
+									axis lines*=left,
+									no markers,
+									xmin=0, xmax=12, ymin=0, ymax=16,
+									xtick={0,2,...,12},
+									ytick={0,2,...,16},
+									xlabel style={font=\figfont},
+									xlabel={Daily Screen Time (hours)},
+									ylabel style={font=\figfont},
+									ylabel={Frequency},
+									title={\large\bfseries\figfont Daily Screen Time},
+									ticklabel style={font=\figfont},
+									enlargelimits=false,
+									clip=false,
+									ymajorgrids=true,
+									ybar=0pt,
+									width=11cm,
+									height=7cm
+								]
+								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(0,3) (2,10) (4,14) (6,8) (8,4) (10,1) (12,0)};
+							\end{axis}
+						\end{tikzpicture}
+					</latex-image>
+				</image>
+				<p>
+					<ol marker="a)">
+						<li><p>Which class is the modal class?</p></li>
+						<li><p>How many students averaged more than 6 hours of screen time per day?</p></li>
+						<li><p>What percentage of the students averaged 4 hours or less?</p></li>
+						<li><p>Describe the histogram by its center, modes, and symmetry.</p></li>
+						<li><p>Can you tell from the histogram how many students averaged exactly 5 hours? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The 4.1<ndash/>6 hour class, which has the tallest bar (14 students).</p></li>
+						<li><p><m>8 + 4 + 1 = 13</m> students.</p></li>
+						<li><p><m>3 + 10 = 13</m> students, and <m>\frac{13}{40} = 0.325</m>, or 32.5%.</p></li>
+						<li><p>The histogram is unimodal and skewed right: the tail extends farther toward the higher screen times. The center is in the 4.1<ndash/>6 hour class.</p></li>
+						<li><p>No. The histogram shows only that 14 students fall somewhere in the 4.1<ndash/>6 hour class. The individual values are lost once the data are grouped into classes.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-predict-shape"><!--  #13 (new; based on the section's describing-histograms example) -->
+			<statement>
+				<p>
+					Without drawing it, predict the shape of a histogram for each data set. Describe it by its modes and symmetry, and explain your reasoning.
+					<ol marker="a)">
+						<li><p>The household incomes in a large city</p></li>
+						<li><p>The scores on a very easy exam (out of 100 points)</p></li>
+						<li><p>The heights of adult women in the United States</p></li>
+						<li><p>The heights of a large group of adults that is half men and half women</p></li>
+						<li><p>The results of rolling a fair die 600 times</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					Answers may vary somewhat. Possible answers:
+					<ol marker="a)">
+						<li><p>Unimodal and skewed right. Most households earn moderate incomes, but a few very high incomes stretch the tail to the right.</p></li>
+						<li><p>Unimodal and skewed left. Most scores pile up near 100, with a few low scores stretching the tail to the left.</p></li>
+						<li><p>Unimodal and roughly symmetric. Most women are near the typical height, with about as many taller than that as shorter.</p></li>
+						<li><p>Possibly bimodal, with one mode near the typical height for women and another near the typical height for men. Because the two groups overlap a lot, the histogram might instead look like a single wide mode. Either answer is reasonable if it is explained.</p></li>
+						<li><p>Uniform. Each of the six outcomes should come up about 100 times, so the bars are all about the same height.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-spot-the-mistake"><!--  #14 (adapted from the "watch for" notes in 105 Obj16 lecture notes) -->
+			<statement>
+				<p>
+					Each student below made a mistake. Explain what is wrong and how to fix it.
+					<ol marker="a)">
+						<li><p>Ana surveys her friends about their favorite ice cream flavors and summarizes the results with a histogram.</p></li>
+						<li><p>Ben makes a frequency distribution using the classes 10<ndash/>15, 15<ndash/>20, and 20<ndash/>25.</p></li>
+						<li><p>Cam's relative frequency table has a relative frequency column that adds up to 1.35.</p></li>
+						<li><p>Dee drew the histogram below for the number of books read last summer by 25 students.</p></li>
+						<li><p>Eli surveys 50 people about which social media apps they use (choose all that apply). Forty use Instagram, 30 use TikTok, and 25 use Snapchat. Eli makes a pie graph with sectors of 80%, 60%, and 50%.</p></li>
+					</ol>
+				</p>
+				<image xml:id="img-exer-graphs-dee-histogram" width="70%">
+					<shortdescription>Dee's graph of books read last summer. Five separated bars with gaps between them, arranged from tallest to shortest: 5 to 9 books, 10; 0 to 4 books, 6; 10 to 14 books, 5; 15 to 19 books, 3; 20 to 24 books, 1.</shortdescription>
+					<latex-image>
+						\begin{tikzpicture}[font=\figfont]
+						\begin{axis}[
+								axis lines=left,
+								xmin=0.5, xmax=5.5,
+								ymin=0, ymax=12,
+								xtick={1,2,3,4,5},
+								ytick={0,2,...,12},
+								xticklabels={5--9,0--4,10--14,15--19,20--24},
+								ticklabel style={font=\normalsize\figfont},
+								xlabel style={font=\figfont},
+								xlabel={Books Read},
+								ylabel style={font=\figfont},
+								ylabel={Frequency},
+								title={Dee's Histogram: Books Read Last Summer},
+								title style={font=\large\figfont\bfseries},
+								enlargelimits=false,
+								clip=false,
+								ymajorgrids=true,
+								ybar=0pt,
+								bar width=1cm,
+								width=11cm,
+								height=7cm,
+								axis line style={thick},
+								tick style={thick},
+						]
+						\addplot[fill=CustomB2, draw=black] coordinates {(1,10) (2,6) (3,5) (4,3) (5,1)};
+						\end{axis}
+						\end{tikzpicture}
+					</latex-image>
+				</image>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Ice cream flavors are qualitative, and histograms are for quantitative data. Ana should use a bar graph (or a pie graph).</p></li>
+						<li><p>The classes overlap: a value of 15 could go in either of the first two classes. Each class should begin just past the previous class's upper class limit, so that every value belongs to exactly one class; for whole numbers, Ben could use 10<ndash/>14, 15<ndash/>19, and 20<ndash/>24.</p></li>
+						<li><p>The relative frequencies must add up to 1 (apart from small rounding errors). Cam probably made a counting or division error, or divided by the wrong total.</p></li>
+						<li><p>The bars of a histogram must touch, and they must be in order by class (0<ndash/>4, 5<ndash/>9, 10<ndash/>14, 15<ndash/>19, 20<ndash/>24), not sorted from tallest to shortest. Dee drew a bar graph instead.</p></li>
+						<li><p>The percentages add up to <m>80\% + 60\% + 50\% = 190\%</m>, because people who use more than one app are counted more than once. A pie graph shows parts of a whole, so each person must fall into exactly one sector. A bar graph of the three percentages would work instead.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-graphs-backward-relative-frequency"><!--  #15 (based on 106 Obj03 relative-frequency sum clicker; new context) -->
+			<statement>
+				<p>
+					A store recorded how each of 80 customers paid for a purchase. Part of the relative frequency table is shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell>Payment Method</cell><cell>Relative Frequency</cell></row>
+					<row><cell>Credit card</cell><cell>0.45</cell></row>
+					<row><cell>Debit card</cell><cell>0.30</cell></row>
+					<row><cell>Cash</cell><cell>0.15</cell></row>
+					<row><cell>Phone</cell><cell>?</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the missing relative frequency for phone payments.</p></li>
+						<li><p>Find the number of customers who used each payment method.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The relative frequencies must add to 1, so the missing value is <m>1 - (0.45 + 0.30 + 0.15) = 0.10</m>.</p></li>
+						<li><p>Multiply each relative frequency by 80: credit card <m>0.45(80) = 36</m>, debit card <m>0.30(80) = 24</m>, cash <m>0.15(80) = 12</m>, and phone <m>0.10(80) = 8</m>. Check: <m>36 + 24 + 12 + 8 = 80</m>.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+	</exercises>
 </section>
