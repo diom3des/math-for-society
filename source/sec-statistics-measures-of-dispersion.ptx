@@ -609,4 +609,434 @@
 			</solution>
 		</example>
 	</subsection>
+	<exercises>
+		<!-- Sources: Exercises 1, 2, 3, 6, 8, 11, and 13 are adapted from
+		Benjamin Jackson's MATH 105 Objective 18 lecture slides, clicker
+		questions, warm-up, and lecture notes, Walla Walla University, Fall
+		2026, with new contexts and numbers (Exercise 13 also draws on his
+		MATH 106 Objective 5 slides, Spring 2026). Exercises 4, 9, and 10 are
+		based on his MATH 105 written-homework question library and practice
+		sheet (Fall 2026). Exercises 14 and 15 are based on his MATH 106
+		written homework (Objectives 5 and 6, Spring 2026). Exercises 5, 7,
+		12, and 16 are new.
+		-->
+		<title>Exercises</title>
+
+		<exercise xml:id="exer-dispersion-same-mean"><!--  #1 (adapted from 105 Obj18 warm-up and two-classes slide; new context) -->
+			<statement>
+				<p>
+					Two friends kept track of how many pages they read each day for five days.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell><alert>Alex</alert></cell><cell>18</cell><cell>20</cell><cell>20</cell><cell>21</cell><cell>21</cell></row>
+					<row><cell><alert>Blake</alert></cell><cell>0</cell><cell>5</cell><cell>25</cell><cell>30</cell><cell>40</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the mean number of pages per day for each friend.</p></li>
+						<li><p>Find the range for each friend.</p></li>
+						<li><p>Which friend would you bet on to read at least 15 pages tomorrow? Explain.</p></li>
+						<li><p>Find the sample standard deviation for each friend.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Alex: <m>\frac{100}{5} = 20</m> pages. Blake: <m>\frac{100}{5} = 20</m> pages. The means are the same, so the mean alone can't tell the two readers apart.</p></li>
+						<li><p>Alex: <m>21 - 18 = 3</m> pages. Blake: <m>40 - 0 = 40</m> pages.</p></li>
+						<li><p>Alex. Every one of Alex's days was close to 20 pages, while Blake's days were spread from 0 to 40 pages, and two of them were below 15.</p></li>
+						<li><p>Alex's deviations are <m>-2, 0, 0, 1, 1</m>, whose squares add to 6, so <m>s = \sqrt{\frac{6}{4}} \approx 1.22</m> pages. Blake's deviations are <m>-20, -15, 5, 10, 20</m>, whose squares add to 1,150, so <m>s = \sqrt{\frac{1{,}150}{4}} \approx 16.96</m> pages.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-range-mistakes"><!--  #2 (adapted from 105 Obj18 range clicker and cheat-sheet notes; new numbers) -->
+			<statement>
+				<p>
+					Consider the data set <m>\lbrace 8, 3, 11, 6, 6, 9, 2, 6 \rbrace</m>.
+					<ol marker="a)">
+						<li><p>Find the range.</p></li>
+						<li><p>Three students gave the answers 6, 11, and <m>-9</m>. Explain what each student probably did wrong.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The maximum is 11 and the minimum is 2, so the range is <m>11 - 2 = 9</m>.</p></li>
+						<li><p>6 is the mode, not the range. 11 is the maximum; the student forgot to subtract the minimum. <m>-9</m> comes from subtracting in the wrong order (<m>2 - 11</m>); a range is never negative.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-quartiles-volunteer"><!--  #3 (adapted from 105 Obj18 Class 1 quartile example and IQR clicker; new data) -->
+			<statement>
+				<p>
+					The numbers of hours that ten members of a service club volunteered last month are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>12</cell><cell>5</cell><cell>20</cell><cell>8</cell><cell>2</cell><cell>11</cell><cell>15</cell><cell>6</cell><cell>12</cell><cell>9</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the quartiles <m>Q_0</m>, <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m>, and <m>Q_4</m>.</p></li>
+						<li><p>Find the interquartile range.</p></li>
+						<li><p>Write a sentence interpreting the IQR in the context of the problem.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>In order, the data are 2, 5, 6, 8, 9, 11, 12, 12, 15, 20. The median is <m>Q_2 = \frac{9 + 11}{2} = 10</m> hours. The lower half is 2, 5, 6, 8, 9, so <m>Q_1 = 6</m> hours, and the upper half is 11, 12, 12, 15, 20, so <m>Q_3 = 12</m> hours. Also <m>Q_0 = 2</m> and <m>Q_4 = 20</m> hours.</p></li>
+						<li><p><m>\text{IQR} = 12 - 6 = 6</m> hours.</p></li>
+						<li><p>The middle 50% of the club members volunteered between 6 and 12 hours, an interval 6 hours wide.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-quartiles-podcast"><!--  #4 (based on 105 written 18b; new context and data) -->
+			<statement>
+				<p>
+					The lengths, in minutes, of twelve episodes of a podcast are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>34</cell><cell>41</cell><cell>28</cell><cell>52</cell><cell>45</cell><cell>38</cell></row>
+					<row><cell>47</cell><cell>30</cell><cell>55</cell><cell>43</cell><cell>36</cell><cell>49</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the five quartiles <m>Q_0</m> through <m>Q_4</m>.</p></li>
+						<li><p>Find the interquartile range.</p></li>
+						<li><p>About what percent of the episodes are between <m>Q_1</m> and <m>Q_3</m> minutes long? About what percent are longer than <m>Q_3</m>?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>In order, the data are 28, 30, 34, 36, 38, 41, 43, 45, 47, 49, 52, 55. The median is <m>Q_2 = \frac{41 + 43}{2} = 42</m> minutes. The lower half is 28, 30, 34, 36, 38, 41, so <m>Q_1 = \frac{34 + 36}{2} = 35</m> minutes, and the upper half is 43, 45, 47, 49, 52, 55, so <m>Q_3 = \frac{47 + 49}{2} = 48</m> minutes. Also <m>Q_0 = 28</m> and <m>Q_4 = 55</m> minutes.</p></li>
+						<li><p><m>\text{IQR} = 48 - 35 = 13</m> minutes.</p></li>
+						<li><p>About 50% of the episodes are between 35 and 48 minutes long, and about 25% are longer than 48 minutes.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-quartiles-odd"><!--  #5 (new; Tukey's method and the technology note) -->
+			<statement>
+				<p>
+					The resting heart rates, in beats per minute, of eleven adults are shown below.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>58</cell><cell>72</cell><cell>64</cell><cell>80</cell><cell>61</cell><cell>69</cell><cell>75</cell><cell>66</cell><cell>70</cell><cell>62</cell><cell>77</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find <m>Q_1</m>, the median, and <m>Q_3</m> using the method of this section.</p></li>
+						<li><p>Find the interquartile range.</p></li>
+						<li><p>A classmate enters the data into a TI-84 calculator and gets <m>Q_1 = 62</m> and <m>Q_3 = 75</m>. Explain why the answers differ.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>In order, the data are 58, 61, 62, 64, 66, 69, 70, 72, 75, 77, 80. There are 11 values, so the median is the 6th value, 69 beats per minute. Since <m>n</m> is odd, the median belongs to both halves. The lower half is 58, 61, 62, 64, 66, 69, so <m>Q_1 = \frac{62 + 64}{2} = 63</m>, and the upper half is 69, 70, 72, 75, 77, 80, so <m>Q_3 = \frac{72 + 75}{2} = 73.5</m> beats per minute.</p></li>
+						<li><p><m>\text{IQR} = 73.5 - 63 = 10.5</m> beats per minute.</p></li>
+						<li><p>The calculator sets the median aside instead of including it in both halves. Its lower half is 58, 61, 62, 64, 66, with median 62, and its upper half is 70, 72, 75, 77, 80, with median 75. Neither answer is wrong; there are several methods for finding quartiles, and this book uses Tukey's method.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-quartile-mistakes"><!--  #6 (adapted from 105 Obj18 lecture notes on common mistakes; new data) -->
+			<statement>
+				<p>
+					Consider the data set <m>\lbrace 14, 22, 9, 30, 17, 25, 11, 19 \rbrace</m>.
+					<ol marker="a)">
+						<li><p>Find the median, <m>Q_1</m>, <m>Q_3</m>, and the IQR.</p></li>
+						<li><p>Each student below made a mistake. Explain each mistake.</p>
+							<ul>
+								<li><p>Jamie split the list as given into 14, 22, 9, 30 and 17, 25, 11, 19, and said <m>Q_1 = \frac{22 + 9}{2} = 15.5</m>.</p></li>
+								<li><p>Taylor said the median is 17, because 17 is one of the two middle values.</p></li>
+								<li><p>Morgan said the IQR is <m>30 - 9 = 21</m>.</p></li>
+							</ul>
+						</li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>In order, the data are 9, 11, 14, 17, 19, 22, 25, 30. The median is <m>\frac{17 + 19}{2} = 18</m>, <m>Q_1 = \frac{11 + 14}{2} = 12.5</m>, <m>Q_3 = \frac{22 + 25}{2} = 23.5</m>, and <m>\text{IQR} = 23.5 - 12.5 = 11</m>.</p></li>
+						<li>
+							<p>Jamie didn't put the data in order before splitting them into halves.</p>
+							<p>Taylor used only one of the two middle values. With an even number of values, the median is the mean of the two middle values, 18.</p>
+							<p>Morgan subtracted the minimum from the maximum, which gives the range, not the IQR. The IQR is <m>Q_3 - Q_1 = 11</m>.</p>
+						</li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-range-vs-iqr"><!--  #7 (new; resistance of the IQR) -->
+			<statement>
+				<p>
+					Twelve students reported how many minutes it takes them to get to campus.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>15</cell><cell>8</cell><cell>22</cell><cell>12</cell><cell>28</cell><cell>17</cell><cell>10</cell><cell>20</cell><cell>12</cell><cell>25</cell><cell>14</cell><cell>18</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Find the range and the IQR.</p></li>
+						<li><p>The student who reported 28 minutes moves to a town farther away, and now reports 75 minutes. Find the new range and IQR.</p></li>
+						<li><p>Which measure better describes how much the commute times of these students typically vary? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>In order, the data are 8, 10, 12, 12, 14, 15, 17, 18, 20, 22, 25, 28. The range is <m>28 - 8 = 20</m> minutes. The lower half is 8, 10, 12, 12, 14, 15, so <m>Q_1 = 12</m>, and the upper half is 17, 18, 20, 22, 25, 28, so <m>Q_3 = 21</m>. The IQR is <m>21 - 12 = 9</m> minutes.</p></li>
+						<li><p>The range is now <m>75 - 8 = 67</m> minutes. The quartiles don't change, so the IQR is still 9 minutes.</p></li>
+						<li><p>The IQR. The single outlier more than tripled the range, but it had no effect on the IQR, which describes the middle 50% of the commute times. The IQR is resistant to outliers; the range is not.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-sd-plants"><!--  #8 (adapted from 105 Obj18 families and bakery slide examples; new data) -->
+			<statement>
+				<p>
+					Five randomly chosen students reported how many houseplants they own: 5, 9, 2, 6, and 8.
+					<ol marker="a)">
+						<li><p>Find the mean.</p></li>
+						<li><p>Make a table of the deviations and the squared deviations. Check that the deviations add to 0.</p></li>
+						<li><p>Find the sample variance and the sample standard deviation. Include units.</p></li>
+						<li><p>Write a sentence interpreting the standard deviation.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\bar{x} = \frac{30}{5} = 6</m> plants.</p></li>
+						<li><p>The deviations add to <m>-1 + 3 - 4 + 0 + 2 = 0</m>, and the squared deviations add to 30.</p></li>
+						<li><p><m>s^2 = \frac{30}{4} = 7.5</m> plants<m>^2</m>, and <m>s = \sqrt{7.5} \approx 2.74</m> plants.</p></li>
+						<li><p>Roughly speaking, a typical student in this sample owns about 2.74 plants more or fewer than the mean of 6 plants.</p></li>
+					</ol>
+				</p>
+				<tabular row-headers="yes" halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell><alert>Data Value</alert></cell><cell><alert>Deviation</alert></cell><cell><alert>Deviation Squared</alert></cell></row>
+					<row><cell>5</cell><cell><m>5 - 6 = -1</m></cell><cell>1</cell></row>
+					<row><cell>9</cell><cell><m>9 - 6 = 3</m></cell><cell>9</cell></row>
+					<row><cell>2</cell><cell><m>2 - 6 = -4</m></cell><cell>16</cell></row>
+					<row><cell>6</cell><cell><m>6 - 6 = 0</m></cell><cell>0</cell></row>
+					<row><cell>8</cell><cell><m>8 - 6 = 2</m></cell><cell>4</cell></row>
+				</tabular>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-sd-eggs"><!--  #9 (based on 105 Obj18 practice sheet; new context and data) -->
+			<statement>
+				<p>
+					The price of a dozen large eggs at four grocery stores was $3.49, $4.19, $3.89, and $4.43. Find the sample standard deviation of these prices.
+				</p>
+			</statement>
+			<solution>
+				<p>
+					The mean is <m>\bar{x} = \frac{16.00}{4} = \$4.00</m>. The deviations are <m>-0.51</m>, <m>0.19</m>, <m>-0.11</m>, and <m>0.43</m>, and their squares are 0.2601, 0.0361, 0.0121, and 0.1849, which add to 0.4932. So
+					<md>
+						s = \sqrt{\frac{0.4932}{3}} \approx \$0.4055
+					</md>,
+					or about $0.41. A typical price is about 41 cents away from the mean price of $4.00.
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-sd-restaurant"><!--  #10 (based on 105 written 18a; new context and data) -->
+			<statement>
+				<p>
+					On a Friday night, a sample of eight groups waited the following numbers of minutes for a table at a restaurant.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>12</cell><cell>18</cell><cell>25</cell><cell>9</cell><cell>30</cell><cell>21</cell><cell>15</cell><cell>22</cell></row>
+				</tabular>
+				<p>
+					Find the range, the sample variance, and the sample standard deviation of the wait times.
+				</p>
+			</statement>
+			<solution>
+				<p>
+					The range is <m>30 - 9 = 21</m> minutes. The mean is <m>\bar{x} = \frac{152}{8} = 19</m> minutes. The squared deviations add to 336, so
+					<md>
+						<mrow>s^2 \amp = \frac{336}{7} = 48 \text{ minutes}^2</mrow>
+						<mrow>s \amp = \sqrt{48} \approx 6.93 \text{ minutes}</mrow>
+					</md>.
+				</p>
+				<tabular row-headers="yes" halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row header="yes"><cell><alert>Data Value</alert></cell><cell><alert>Deviation</alert></cell><cell><alert>Deviation Squared</alert></cell></row>
+					<row><cell>12</cell><cell><m>-7</m></cell><cell>49</cell></row>
+					<row><cell>18</cell><cell><m>-1</m></cell><cell>1</cell></row>
+					<row><cell>25</cell><cell>6</cell><cell>36</cell></row>
+					<row><cell>9</cell><cell><m>-10</m></cell><cell>100</cell></row>
+					<row><cell>30</cell><cell>11</cell><cell>121</cell></row>
+					<row><cell>21</cell><cell>2</cell><cell>4</cell></row>
+					<row><cell>15</cell><cell><m>-4</m></cell><cell>16</cell></row>
+					<row><cell>22</cell><cell>3</cell><cell>9</cell></row>
+				</tabular>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-sd-mistakes"><!--  #11 (adapted from 105 Obj18 lecture notes on common mistakes; new data) -->
+			<statement>
+				<p>
+					Consider the data set <m>\lbrace 4, 8, 6, 10, 2 \rbrace</m>.
+					<ol marker="a)">
+						<li><p>Find the correct sample standard deviation.</p></li>
+						<li><p>Three students found the sample standard deviation incorrectly. Ana got 2.83. Ben added the deviations, got 0, and said the standard deviation is 0. Cal got 10. Explain each mistake.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The mean is <m>\frac{30}{5} = 6</m>. The deviations are <m>-2, 2, 0, 4, -4</m>, and their squares add to <m>4 + 4 + 0 + 16 + 16 = 40</m>. So <m>s = \sqrt{\frac{40}{4}} = \sqrt{10} \approx 3.16</m>.</p></li>
+						<li><p>Ana divided by <m>n = 5</m> instead of <m>n - 1 = 4</m>: <m>\sqrt{\frac{40}{5}} \approx 2.83</m>. Ben forgot to square the deviations; the deviations from the mean always add to 0, which is why we square them. Cal stopped at the sample variance, <m>s^2 = 10</m>, and forgot to take the square root.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-sd-true-false"><!--  #12 (new; characteristics of the standard deviation) -->
+			<statement>
+				<p>
+					Decide whether each statement is true or false, and explain why.
+					<ol marker="a)">
+						<li><p>The standard deviation can be negative if most of the data values are below the mean.</p></li>
+						<li><p>If every value in a data set is the same, the standard deviation is 0.</p></li>
+						<li><p>If heights are measured in inches, their standard deviation is in inches and their variance is in square inches.</p></li>
+						<li><p>Adding one very large value to a data set can increase the standard deviation a lot.</p></li>
+						<li><p>Two data sets with the same mean must have the same standard deviation.</p></li>
+						<li><p>If the data are an entire population rather than a sample, the sum of the squared deviations is divided by <m>n</m> instead of <m>n - 1</m>.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>False. The squared deviations are never negative, and the square root of a nonnegative number is never negative.</p></li>
+						<li><p>True. Every deviation is 0, so the sum of the squared deviations is 0.</p></li>
+						<li><p>True. The standard deviation has the same units as the data, and the variance has those units squared.</p></li>
+						<li><p>True. A value far from the mean has a large squared deviation. Like the mean, the standard deviation is influenced by outliers.</p></li>
+						<li><p>False. Sections A and B at the start of this section both have a mean of 5 points, but their standard deviations are 0 and 5.27 points.</p></li>
+						<li><p>True. We divide by <m>n - 1</m> only for sample data.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-rank-sd"><!--  #13 (adapted from 105 Obj18 Class 2 variance clicker and 106 Obj5 intro example; new data) -->
+			<statement>
+				<p>
+					Each data set below has a mean of 50.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell><alert>Set P</alert></cell><cell>40</cell><cell>50</cell><cell>50</cell><cell>50</cell><cell>60</cell></row>
+					<row><cell><alert>Set Q</alert></cell><cell>10</cell><cell>30</cell><cell>50</cell><cell>70</cell><cell>90</cell></row>
+					<row><cell><alert>Set R</alert></cell><cell>48</cell><cell>49</cell><cell>50</cell><cell>51</cell><cell>52</cell></row>
+					<row><cell><alert>Set S</alert></cell><cell>50</cell><cell>50</cell><cell>50</cell><cell>50</cell><cell>50</cell></row>
+				</tabular>
+				<p>
+					<ol marker="a)">
+						<li><p>Without calculating, rank the four sets from smallest to largest standard deviation. Explain your reasoning.</p></li>
+						<li><p>Find the sample standard deviation of Set R.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>S, R, P, Q. Set S has no variation at all, so its standard deviation is 0. The values in Set R are all within 2 of the mean, those in Set P are within 10, and those in Set Q are as far as 40 from the mean. (The standard deviations are 0, about 1.58, about 7.07, and about 31.62.)</p></li>
+						<li><p>The deviations are <m>-2, -1, 0, 1, 2</m>, whose squares add to 10, so <m>s = \sqrt{\frac{10}{4}} \approx 1.58</m>.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-change-data"><!--  #14 (based on 106 written 05a(d); new context and data) -->
+			<statement>
+				<p>
+					Eight people did as many push-ups as they could in one minute: 13, 16, 18, 19, 21, 22, 24, and 27. The mean is 20 push-ups and the sample standard deviation is about 4.47 push-ups.
+					<ol marker="a)">
+						<li><p>Without calculating, decide whether removing the two people who did 13 and 27 push-ups would increase or decrease the standard deviation. Explain. Then check your answer by calculating.</p></li>
+						<li><p>Instead, a ninth person joins the original eight and does exactly 20 push-ups. Does the standard deviation increase, decrease, or stay the same? Explain, then check by calculating.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>Decrease. The values 13 and 27 are the farthest from the mean, so they have the largest squared deviations (49 each). The remaining values 16, 18, 19, 21, 22, 24 still have mean 20, and their squared deviations add to 42, so <m>s = \sqrt{\frac{42}{5}} \approx 2.90</m> push-ups.</p></li>
+						<li><p>Decrease. The new value has a deviation of 0, so the sum of the squared deviations stays at 140, but we now divide by <m>9 - 1 = 8</m> instead of 7: <m>s = \sqrt{\frac{140}{8}} \approx 4.18</m> push-ups. A value at the mean makes the data, on the whole, a little less spread out.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-choose-measure"><!--  #15 (based on 106 written 06c; new data) -->
+			<statement>
+				<p>
+					Ten students reported how many hours they spent playing video games last week.
+				</p>
+				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+					<row><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>40</cell></row>
+				</tabular>
+				<p>
+					The sample standard deviation of these data is about 11.14 hours.
+					<ol marker="a)">
+						<li><p>Find the IQR.</p></li>
+						<li><p>Remove the student who reported 40 hours. The sample standard deviation of the remaining nine values is about 2.30 hours. Find the IQR of the remaining nine values.</p></li>
+						<li><p>Which measure of spread, the IQR or the standard deviation, better describes how much the gaming times of typical students vary? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p>The lower half is 2, 3, 4, 5, 5, so <m>Q_1 = 4</m>, and the upper half is 6, 7, 8, 9, 40, so <m>Q_3 = 8</m>. The IQR is <m>8 - 4 = 4</m> hours.</p></li>
+						<li><p>The nine values are 2, 3, 4, 5, 5, 6, 7, 8, 9, with median 5. Including the median in both halves, the lower half is 2, 3, 4, 5, 5, so <m>Q_1 = 4</m>, and the upper half is 5, 6, 7, 8, 9, so <m>Q_3 = 7</m>. The IQR is <m>7 - 4 = 3</m> hours.</p></li>
+						<li><p>The IQR. One student's 40 hours made the standard deviation almost five times as large (11.14 vs. 2.30 hours), but changed the IQR only from 3 to 4 hours. The IQR is resistant to outliers, while the standard deviation is not.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+
+		<exercise xml:id="exer-dispersion-interpret"><!--  #16 (new; interpreting the IQR and standard deviation) -->
+			<statement>
+				<p>
+					<ol marker="a)">
+						<li><p>For the ages of the members of a running club, <m>Q_1 = 27</m> years and <m>Q_3 = 41</m> years. Find the IQR and write a sentence interpreting it.</p></li>
+						<li><p>A bakery weighed a sample of its baguettes. The mean weight was 250 grams and the sample standard deviation was 8 grams. Write a sentence interpreting the standard deviation.</p></li>
+						<li><p>A friend says that the standard deviation in (b) means every baguette weighs between 242 and 258 grams. Is the friend right? Explain.</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li><p><m>\text{IQR} = 41 - 27 = 14</m> years. The middle 50% of the club members are between 27 and 41 years old, an interval 14 years wide.</p></li>
+						<li><p>Roughly speaking, a typical baguette weighs about 8 grams more or less than the mean of 250 grams.</p></li>
+						<li><p>No. The standard deviation describes a typical distance from the mean, not the largest one. Some baguettes may weigh less than 242 grams or more than 258 grams.</p></li>
+					</ol>
+				</p>
+			</solution>
+		</exercise>
+	</exercises>
 </section>
