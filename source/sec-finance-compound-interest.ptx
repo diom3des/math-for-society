@@ -32,15 +32,33 @@
 
   <introduction>
     <p>
-      In the previous section, we examined problems involving simple interest.  Simple interest is generally charged when the lending period is short (often less than a year).   When the money is loaned or borrowed for a longer time period, interest is paid (or charged) not only on the principal, but also on the past interest. In this case, we say the interest is <term>compounded</term>.<idx>compound interest</idx>  
+      In the previous section, we examined problems involving simple interest.  Simple interest is generally charged when the lending period is short (often less than a year).   When the money is loaned or borrowed for a longer time period, interest is paid (or charged) not only on the principal, but also on the past interest. In this case, we say the interest is compounded.
     </p>
+    <definition xml:id="def-compound-interest">
+      <idx>compound interest</idx>
+      <statement>
+        <p>
+          <term>Compound interest</term> is interest computed on the principal and on all interest already earned.
+        </p>
+      </statement>
+    </definition>
   </introduction>
   <subsection>
     <title>APR<mdash/>Annual Percentage Rate</title>
     <p>
-      Interest rates are usually stated as an <term>annual percentage rate (APR)</term><idx>annual percentage rate (APR)</idx><idx><h>APR</h><see>annual percentage rate (APR)</see></idx><mdash/>the total interest that will be paid in the year. Unless stated otherwise, assume the interest rate is an annual rate or APR. If the interest is paid in smaller time increments, the APR will be divided by the number of periods per year.
-      The APR divided by the number of periods per year is called the <term>periodic interest rate</term>.<idx><h>interest rate</h><h>periodic</h></idx>
+      Interest rates are usually stated as an annual percentage rate (APR)<mdash/>the total interest that will be paid in the year. Unless stated otherwise, assume the interest rate is an annual rate or APR. If the interest is paid in smaller time increments, the APR will be divided by the number of periods per year.
+      The APR divided by the number of periods per year is called the periodic interest rate.
     </p>
+    <definition xml:id="def-apr-periodic-rate">
+      <idx>annual percentage rate (APR)</idx>
+      <idx><h>APR</h><see>annual percentage rate (APR)</see></idx>
+      <idx><h>interest rate</h><h>periodic</h></idx>
+      <statement>
+        <p>
+          The <term>annual percentage rate (APR)</term> is the yearly interest rate stated for a loan or investment. If the APR is <m>r</m> and interest is paid <m>n</m> times per year, the <term>periodic interest rate</term> is <m>\frac{r}{n}</m>.
+        </p>
+      </statement>
+    </definition>
     <p>
       <alert>Note:</alert> The Federal Truth in Lending Act requires that every consumer be given the true APR, which includes the interest and any fees.
     </p>
@@ -61,6 +79,7 @@
     </p>
   
     <example>
+      <title>Simple Interest Paid Semiannually</title>
       <statement>
       <p>
         Suppose you buy a $1,000 federal bond with a 4% annual simple interest rate, paid semiannually, with a maturity in 4 years. How much interest will you earn? What will be the future value of the bond?
@@ -98,7 +117,7 @@
   <subsection>
     <title>Compound Interest</title>
     <p>
-      In a standard bank account, any interest we earn is automatically added to our balance, and we earn interest on that interest. This reinvestment of interest is called <term>compounding</term>. We will develop the mathematical formula for compound interest.
+      In a standard bank account, any interest we earn is automatically added to our balance, and we earn interest on that interest. This reinvestment of interest is called compounding. We will develop the mathematical formula for compound interest.
     </p>
     <p>
       Suppose that we deposit $1,000 in a bank account offering 3% interest, compounded monthly. How will our money grow?
@@ -244,39 +263,41 @@
     <p>
       Notice that the $1,000 in the equation represents <m>P</m>, the starting amount. We found 1.0025 by adding one to the periodic interest rate, which is the annual rate divided by 12, since we were compounding monthly. Generalizing our result, we could write
     </p>
-	<assemblage>
-		<title>Compound Interest</title>
-    <idx>compound interest</idx>
-    <idx><h>financial formulas</h><h>compound interest</h></idx>
-    <p>
-      The amount <m>A</m> after <m>t</m> years due to a principal <m>P</m> invested at an annual interest rate <m>r</m> compounded <m>n</m> times per year is given by
-    </p>
-		<p>
-			<md>A=P\left(1+\frac{r}{n}\right)^{nt}.</md>
-		</p>
-    <p>
-      Glossary:
-    </p>
-		<p>
-      <ul>
-        <li>
-          <p><m>A</m> is the future value or total amount in the account after <m>t</m> years</p>
-        </li>
-        <li>
-          <p><m>P</m> is the principal or present value</p>
-        </li>
-        <li>
-          <p><m>r</m> is the annual interest rate in decimal form</p>
-        </li>
-        <li>
-          <p><m>n</m> is the number of compounding periods in one year</p>
-        </li>
-        <li>
-          <p><m>t</m> is the number of years</p>
-      </li>
-      </ul>
-	</p>
-	</assemblage>
+    <fact xml:id="fact-compound-interest">
+      <title>Compound Interest</title>
+      <idx>compound interest</idx>
+      <idx><h>financial formulas</h><h>compound interest</h></idx>
+      <statement>
+        <p>
+          The amount <m>A</m> after <m>t</m> years due to a principal <m>P</m> invested at an annual interest rate <m>r</m> compounded <m>n</m> times per year is given by
+        </p>
+        <p>
+          <md>A=P\left(1+\frac{r}{n}\right)^{nt}.</md>
+        </p>
+        <p>
+          Glossary:
+        </p>
+        <p>
+          <ul>
+            <li>
+              <p><m>A</m> is the future value or total amount in the account after <m>t</m> years</p>
+            </li>
+            <li>
+              <p><m>P</m> is the principal or present value</p>
+            </li>
+            <li>
+              <p><m>r</m> is the annual interest rate in decimal form</p>
+            </li>
+            <li>
+              <p><m>n</m> is the number of compounding periods in one year</p>
+            </li>
+            <li>
+              <p><m>t</m> is the number of years</p>
+            </li>
+          </ul>
+        </p>
+      </statement>
+    </fact>
 	<p>
 		If the compounding is done annually (once a year), <m>n = 1</m>.
 	</p>
@@ -296,6 +317,7 @@
 		The most important thing to remember about using this formula is that it assumes that we put money in the account <em>once</em> and let it sit there earning interest.
 	</p>
   <example xml:id="ex-future-value-compound-interest">
+    <title>Finding the Future Value</title>
     <statement>
       <p>
         If $3,500 is invested at 9% compounded monthly, what will the future value be in four years?
@@ -319,6 +341,7 @@
     </solution>
     </example>
     <example>
+      <title>Finding the Present Value</title>
       <statement>
         <p>
           How much should be invested in an account paying 9% compounded daily for it to accumulate to $5,000 in five years?
@@ -349,6 +372,7 @@
       </solution>
       </example>
       <example>
+        <title>Finding the Time to Reach a Goal</title>
         <statement>
           <p>
             If $4,000 is invested at 4% compounded annually, how long will it take to accumulate to $6,000?
@@ -478,6 +502,13 @@
         </p>
       </assemblage>
       <example>
+        <title>Finding the Interest Earned and Its Percentage</title>
+        <statement>
+          <p>
+            $3,500 is invested at 9% compounded monthly and grows to $5,009.92 in four years. How much interest was earned, and what percentage of the final balance is interest?
+          </p>
+        </statement>
+        <solution>
         <p>
           To find the total amount of interest earned, we subtract the principal from the total balance.
         </p>
@@ -495,18 +526,30 @@
           <md>\frac{\$1{,}509.92}{\$5{,}009.92}\approx 0.3014\text{, or } 30.1\%.</md>
           That is, after 4 years, 30.1% of the account balance is due to interest.
         </p>
+        </solution>
       </example>
     </subsection>
     <subsection>
       <title>Effective Rate</title>
       <p>
         If you are shopping around for different investments, you might need to compare different rates that have different compounding periods. If the rate and period are different, it is hard to know which account will give the better result. 
-        Banks are required to state their interest rate in terms of an <q>effective yield</q> or <q>effective interest rate</q> for comparison purposes.  The effective rate is also called the <term>annual percentage yield (APY)</term>.<idx><h>APY</h><see>effective rate</see></idx><idx><h>annual percentage yield (APY)</h><see>effective rate</see></idx> 
+        Banks are required to state their interest rate in terms of an <q>effective yield</q> or <q>effective interest rate</q> for comparison purposes.  The effective rate is also called the annual percentage yield (APY).
       </p>
       <p>
-        The <term>effective rate</term> is the interest rate compounded annually that would be equivalent to the stated rate and compounding periods. To examine several investments to see which has the best rate, we find and compare the effective rate for each investment. The next example shows how to calculate the effective rate.
+        The effective rate is the interest rate compounded annually that would be equivalent to the stated rate and compounding periods. To examine several investments to see which has the best rate, we find and compare the effective rate for each investment. The next example shows how to calculate the effective rate.
       </p>
+      <definition xml:id="def-effective-rate">
+        <idx>effective rate</idx>
+        <idx><h>APY</h><see>effective rate</see></idx>
+        <idx><h>annual percentage yield (APY)</h><see>effective rate</see></idx>
+        <statement>
+          <p>
+            The <term>effective rate</term>, or <term>annual percentage yield (APY)</term>, is the percentage by which a balance actually grows in one year, once compounding is included.
+          </p>
+        </statement>
+      </definition>
       <example>
+        <title>Comparing Effective Rates</title>
         <p>
           If Bank A pays 7.2% interest compounded monthly, what is the effective interest rate? 
           If Bank B pays 7.25% interest compounded semiannually, what is the effective interest rate?  Which bank pays more interest?
@@ -529,32 +572,34 @@
           Bank A pays a slightly higher interest rate, with an effective rate of 7.44%, compared to Bank B's 7.38% effective rate.
         </p>
       </example>
-      <assemblage>
+      <fact xml:id="fact-effective-rate">
         <title>Effective Rate Formula</title>
         <idx>effective rate</idx>
         <idx><h>financial formulas</h><h>effective rate</h></idx>
-        <p>The <term>effective interest rate</term> or <term>annual percentage yield</term> is given by
-          <md>
-            r_{\text{eff}} = \left(1 + \frac{r}{n}\right)^n -1.
-          </md>
-        </p>
-        <p>
-          Glossary:
-        </p>
-        <p>
-          <ul>
-            <li>
-              <p><m>r_{\text{eff}}</m> is the effective interest rate (APY) in decimal form</p>
-            </li>
-            <li>
-              <p><m>r</m> is the annual interest rate (APR) in decimal form</p>
-            </li>
-            <li>
-              <p><m>n</m> is the number of compounding periods per year</p>
-            </li>
-          </ul>
-        </p>
-      </assemblage>
+        <statement>
+          <p>The effective interest rate or annual percentage yield is given by
+            <md>
+              r_{\text{eff}} = \left(1 + \frac{r}{n}\right)^n -1.
+            </md>
+          </p>
+          <p>
+            Glossary:
+          </p>
+          <p>
+            <ul>
+              <li>
+                <p><m>r_{\text{eff}}</m> is the effective interest rate (APY) in decimal form</p>
+              </li>
+              <li>
+                <p><m>r</m> is the annual interest rate (APR) in decimal form</p>
+              </li>
+              <li>
+                <p><m>n</m> is the number of compounding periods per year</p>
+              </li>
+            </ul>
+          </p>
+        </statement>
+      </fact>
     </subsection>
 
   <exercises>
