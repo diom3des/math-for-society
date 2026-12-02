@@ -22,8 +22,18 @@
 
   <introduction>
     <p>
-      It costs to borrow money.  The <q>rent</q> one pays for the use of money is called the <term>interest</term>.<idx>interest</idx> The amount of money that is being borrowed or loaned is called the <term>principal</term> or <term>present value</term>.<idx>principal</idx><idx>present value</idx>
+      It costs to borrow money.  The <q>rent</q> one pays for the use of money is called the interest. The amount of money that is being borrowed or loaned is called the principal or present value.
     </p>
+    <definition xml:id="def-interest-principal">
+      <idx>interest</idx>
+      <idx>principal</idx>
+      <idx>present value</idx>
+      <statement>
+        <p>
+          <term>Interest</term> is the cost of borrowing money, or the return earned for lending or saving it. The <term>principal</term> (or <term>present value</term>) is the amount of money borrowed, lent, or invested at the start.
+        </p>
+      </statement>
+    </definition>
   </introduction>
 
   <subsection xml:id="subsec-simple-interest">
@@ -31,6 +41,14 @@
     <p>
       Simple interest is interest paid only on the original amount borrowed.  In this scenario, the borrower pays a fixed interest rate on the principal for the entire time the money is held.
     </p>
+    <definition xml:id="def-simple-interest">
+      <idx>simple interest</idx>
+      <statement>
+        <p>
+          <term>Simple interest</term> is interest computed only on the principal, never on interest already earned.
+        </p>
+      </statement>
+    </definition>
     <p>
       Calculating interest starts with the principal, <m>P</m>, or the beginning amount in your account. This could be a starting investment or the starting amount of a loan. The <term>interest rate</term><idx>interest rate</idx>, <m>r</m>, in its most simple form, is a percentage of the principal.
     </p>
@@ -66,52 +84,55 @@
     <p>
       These ideas are summarized in the block below.
     </p>
-    <assemblage>
+    <fact xml:id="fact-simple-interest">
       <title>Simple Interest Formulas</title>
       <idx>simple interest</idx>
       <idx><h>financial formulas</h><h>simple interest</h></idx>
-      <p>
-        If an amount <m>P</m> is borrowed for a time <m>t</m> at an interest rate <m>r</m>, then the interest <m>I</m> is 
-      </p>
-      <p>
-        <md>I=Prt.</md>
-      </p>
-      <p>
-        The amount <m>A</m> owed at the end of time <m>t</m> is given by
-      </p>
-      <p>
-        <md>
-          <mrow>A =\amp P + I = P + Prt</mrow>
-          <mrow> =\amp P(1+rt).</mrow>
-        </md>
-      </p>
-      <p>
-        Glossary:
-      </p>
-      <p>
-        <ul>
-            <li>
-                <p><m>I</m> is the interest</p>
-            </li>
-            <li>
-                <p><m>P</m> is the principal, starting amount, or present value</p>
-            </li>
-            <li>
-                <p><m>r</m> is the interest rate in decimal form</p>
-            </li>
-            <li>
-                <p><m>t</m> is time, where the increment of time (years, months, etc.) matches the time period for the interest rate</p>
-            </li>
-            <li>
-                <p><m>A</m> is the end amount, principal plus interest, or future value</p>
-            </li>
-        </ul>
-      </p>
-    </assemblage>
+      <statement>
+        <p>
+          If an amount <m>P</m> is borrowed for a time <m>t</m> at an interest rate <m>r</m>, then the interest <m>I</m> is 
+        </p>
+        <p>
+          <md>I=Prt.</md>
+        </p>
+        <p>
+          The amount <m>A</m> owed at the end of time <m>t</m> is given by
+        </p>
+        <p>
+          <md>
+            <mrow>A =\amp P + I = P + Prt</mrow>
+            <mrow> =\amp P(1+rt).</mrow>
+          </md>
+        </p>
+        <p>
+          Glossary:
+        </p>
+        <p>
+          <ul>
+              <li>
+                  <p><m>I</m> is the interest</p>
+              </li>
+              <li>
+                  <p><m>P</m> is the principal, starting amount, or present value</p>
+              </li>
+              <li>
+                  <p><m>r</m> is the interest rate in decimal form</p>
+              </li>
+              <li>
+                  <p><m>t</m> is time, where the increment of time (years, months, etc.) matches the time period for the interest rate</p>
+              </li>
+              <li>
+                  <p><m>A</m> is the end amount, principal plus interest, or future value</p>
+              </li>
+          </ul>
+        </p>
+      </statement>
+    </fact>
     <p>
       Bonds are an example of a simple investment with a regular interest payout. Governments (federal, state, and local) and corporations issue bonds to raise money.
     </p>
     <example>
+      <title>Earning Simple Interest on a Bond</title>
       <statement>
         <p>
           Suppose your city is building a new park, and issues bonds to raise the money to build it. You buy a $1,000 bond that pays 5% simple interest annually and matures in 5 years. How much interest will you earn? What is the future value of the bond?
@@ -137,6 +158,7 @@
       Here are a couple more examples.
     </p>
     <example>
+      <title>Finding Interest and Amount Owed</title>
       <statement>
         <p>
           Ursula borrows $600 for 5 months at a simple interest rate of 15% per year.  Find the interest, and the total amount she is obligated to pay.
@@ -168,6 +190,7 @@
     </example>
 
     <example>
+      <title>Finding the Principal</title>
       <statement>
         <p>
           Darnel owes a total of $3,060, which includes 12% simple interest per year for the three years he borrowed the money.  How much did he originally borrow? 
@@ -190,51 +213,62 @@
   <subsection xml:id="subsec-simple-interest-discounts">
   <title>Discounts and Proceeds</title>
   <p>
-    Lenders sometimes deduct the simple interest from the loan amount at the time that the loan is made.  When this happens, we say the loan has been <term>discounted</term>.  The interest that is deducted is called the <term>discount</term><idx><h>discounted loans</h><h>discount</h></idx>, and the actual amount that is given to the borrower is called the <term>proceeds</term>.<idx><h>discounted loans</h><h>proceeds</h></idx>  The amount the borrower is obligated to repay is called the <term>maturity value</term>.<idx><h>discounted loans</h><h>maturity value</h></idx>
+    Lenders sometimes deduct the simple interest from the loan amount at the time that the loan is made.  When this happens, we say the loan has been discounted.  The interest that is deducted is called the <term>discount</term><idx><h>discounted loans</h><h>discount</h></idx>, and the actual amount that is given to the borrower is called the <term>proceeds</term>.<idx><h>discounted loans</h><h>proceeds</h></idx>  The amount the borrower is obligated to repay is called the <term>maturity value</term>.<idx><h>discounted loans</h><h>maturity value</h></idx>
   </p>
-  <assemblage>
+  <definition xml:id="def-discounted-loan">
+    <idx>discounted loans</idx>
+    <statement>
+      <p>
+        A <term>discounted loan</term> is a loan whose interest is subtracted from the loan amount when the loan is made.
+      </p>
+    </statement>
+  </definition>
+  <fact xml:id="fact-discount-proceeds">
     <title>Discount and Proceeds Formulas</title>
     <idx>discounted loans</idx>
     <idx><h>financial formulas</h><h>discounted loans</h></idx>
-    <p>
-      If a loan with maturity value <m>L</m> is discounted for a time <m>t</m> at a simple interest rate <m>r</m>, then the discount <m>D</m> is 
-    </p>
-    <p>
-      <md> D = Lrt. </md>
-    </p>
-    <p>
-      The proceeds <m>R</m> are given by
-    </p>
-    <p>
-      <md>
-        <mrow>R =\amp L - D = L - Lrt</mrow>
-        <mrow> =\amp L(1-rt).</mrow>
-      </md>
-    </p>
-    <p>
-      Glossary:
-    </p>
-    <p>
-      <ul>
-          <li>
-              <p><m>D</m> is the discount (interest)</p>
-          </li>
-          <li>
-              <p><m>R</m> is the proceeds (the actual amount the borrower gets)</p>
-          </li>
-          <li>
-              <p><m>r</m> is the interest rate in decimal form</p>
-          </li>
-          <li>
-              <p><m>t</m> is time, where the increment of time (years, months, etc.) matches the time period for the interest rate</p>
-          </li>
-          <li>
-              <p><m>L</m> is the amount of the loan that must be repaid, or the maturity value</p>
-          </li>
-      </ul>
-    </p>
-  </assemblage>
+    <statement>
+      <p>
+        If a loan with maturity value <m>L</m> is discounted for a time <m>t</m> at a simple interest rate <m>r</m>, then the discount <m>D</m> is 
+      </p>
+      <p>
+        <md> D = Lrt. </md>
+      </p>
+      <p>
+        The proceeds <m>R</m> are given by
+      </p>
+      <p>
+        <md>
+          <mrow>R =\amp L - D = L - Lrt</mrow>
+          <mrow> =\amp L(1-rt).</mrow>
+        </md>
+      </p>
+      <p>
+        Glossary:
+      </p>
+      <p>
+        <ul>
+            <li>
+                <p><m>D</m> is the discount (interest)</p>
+            </li>
+            <li>
+                <p><m>R</m> is the proceeds (the actual amount the borrower gets)</p>
+            </li>
+            <li>
+                <p><m>r</m> is the interest rate in decimal form</p>
+            </li>
+            <li>
+                <p><m>t</m> is time, where the increment of time (years, months, etc.) matches the time period for the interest rate</p>
+            </li>
+            <li>
+                <p><m>L</m> is the amount of the loan that must be repaid, or the maturity value</p>
+            </li>
+        </ul>
+      </p>
+    </statement>
+  </fact>
   <example>
+    <title>Finding the Discount and Proceeds</title>
     <statement>
       <p>
         Francisco borrows $1,200 from a bank for 10 months at a simple interest rate of 15% per year.  Determine the discount and the proceeds.
@@ -253,6 +287,7 @@
     </solution>
   </example>
   <example>
+    <title>Finding the Loan Amount for Given Proceeds</title>
     <statement>
       <p>
         If Francisco wants to receive $1,200 for 10 months at a simple interest rate of 15% per year, what amount of loan should he apply for?
