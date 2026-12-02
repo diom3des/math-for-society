@@ -25,56 +25,69 @@
       For most of us it is not practical to deposit a large sum of money in the bank. Instead, we save by depositing smaller amounts of money regularly. We might save in an IRA or 401(k) for retirement. We might also save for a down payment on a car or house, or in a college savings plan for our children, or make regular payments into an insurance account.
     </p>
     <p>
-      A sequence of equal periodic payments is called an <term>annuity</term>.<idx>annuities</idx> The payments (or deposits) can be made annually, quarterly, monthly, or at any other fixed interval of time. When the payments are made at the same time the interest is credited to the account, the annuity is called a <term>simple</term> annuity.<idx><h>annuities</h><h>simple</h></idx> When these payments are at the end of the payment period, the annuity is called <term>ordinary</term>.<idx><h>annuities</h><h>ordinary</h></idx>
-      There are many other types of annuities, but we will not consider them here. This text will only discuss simple, ordinary annuities with equal-sized payments. 
+      A sequence of equal periodic payments is called an annuity. The payments (or deposits) can be made annually, quarterly, monthly, or at any other fixed interval of time. When the payments are made at the same time the interest is credited to the account, the annuity is called a simple annuity. When these payments are at the end of the payment period, the annuity is called ordinary.
+      There are many other types of annuities, but we will not consider them here. This text will only discuss simple, ordinary annuities with equal-sized payments.
     </p>
-    <assemblage xml:id="assemblage-finance-compounding-tip">
-      <title>Tip</title>
-      <p>
-        If the compounding frequency is not explicitly stated in a problem, assume that the number of compounding periods per year is the same as the number of deposits per year.
-      </p>
-    </assemblage>
+    <definition xml:id="def-annuity">
+      <idx>annuities</idx>
+      <idx><h>annuities</h><h>ordinary</h></idx>
+      <idx><h>annuities</h><h>simple</h></idx>
+      <statement>
+        <p>
+          An <term>annuity</term> is a sequence of equal payments or deposits made at regular intervals. An annuity is <term>ordinary</term> if each payment is made at the end of its period, and <term>simple</term> if payments are made when interest is credited.
+        </p>
+      </statement>
+    </definition>
   </introduction>
   <subsection xml:id="subsec-annuities">
     <title>Future Value of an Annuity</title>
     <p>
       The mathematical formula needed to solve problems involving the future value of simple, ordinary annuities is shown below. If you want to know where the formula comes from, it is derived at the end of this section in <xref ref="subsec-derivation-future-value-of-annuity"/>.
     </p>
-    <assemblage>
+    <fact xml:id="fact-future-value-annuity">
       <title>Future Value of an Ordinary Annuity</title>
       <idx>future value of an annuity</idx>
       <idx><h>financial formulas</h><h>future value of an annuity</h></idx>
       <idx><h>annuities</h><h>future value</h></idx>
+      <statement>
+        <p>
+          If a regular payment of <m>d</m> dollars is made in an account <m>n</m> times a year, and the account earns an annual interest rate <m>r</m> compounded <m>n</m> times per year, then the future value <m>A</m> of the annuity after <m>t</m> years is
+          <md>
+            A = d \left[\frac{\left(1+\frac{r}{n}\right)^{nt}-1}{\frac{r}{n}}\right].
+          </md>
+        </p>
+        <p>
+          Glossary:
+        </p>
+        <p>
+          <ul>
+            <li>
+              <p><m>A</m> is the balance or amount in the account after <m>t</m> years (the future value)</p>
+            </li>
+            <li>
+              <p><m>d</m> is the regular deposit (or payment amount each month, quarter, year, etc.)</p>
+            </li>
+            <li>
+              <p><m>r</m> is the annual interest rate in decimal form</p>
+            </li>
+            <li>
+              <p><m>n</m> is the number of deposits (and compounding periods) per year</p>
+            </li>
+            <li>
+              <p><m>t</m> is the number of years</p>
+            </li>
+          </ul>
+        </p>
+      </statement>
+    </fact>
+    <assemblage xml:id="assemblage-finance-compounding-tip">
+      <title>Tip</title>
       <p>
-        If a regular payment of <m>d</m> dollars is made in an account <m>n</m> times a year, and the account earns an annual interest rate <m>r</m> compounded <m>n</m> times per year, then the future value <m>A</m> of the annuity after <m>t</m> years is
-        <md>
-          A = d \left[\frac{\left(1+\frac{r}{n}\right)^{nt}-1}{\frac{r}{n}}\right].
-        </md>
-      </p>
-      <p>
-        Glossary:
-      </p>
-      <p>
-        <ul>
-          <li>
-            <p><m>A</m> is the balance or amount in the account after <m>t</m> years (the future value)</p>
-          </li>
-          <li>
-            <p><m>d</m> is the regular deposit (or payment amount each month, quarter, year, etc.)</p>
-          </li>
-          <li>
-            <p><m>r</m> is the annual interest rate in decimal form</p>
-          </li>
-          <li>
-            <p><m>n</m> is the number of deposits (and compounding periods) per year</p>
-          </li>
-          <li>
-            <p><m>t</m> is the number of years</p>
-          </li>
-        </ul>
+        If the compounding frequency is not explicitly stated in a problem, assume that the number of compounding periods per year is the same as the number of deposits per year.
       </p>
     </assemblage>
     <example xml:id="ex-future-value-annuity-1">
+      <title>Finding the Future Value of an Annuity</title>
       <statement>
       <p>
         A traditional individual retirement account (IRA)<idx>individual retirement account (IRA)</idx> is a special type of retirement account in which income taxes on the money you invest and its earnings are deferred until you withdraw it. If you deposit $100 each month into an IRA earning 6% APR, how much will you have in the account after 20 years? 
@@ -108,6 +121,7 @@
       </p>
     </assemblage>
     <example>
+      <title>Finding the Interest Earned and Its Percentage</title>
       <statement>
         <p>
           If you deposit $100 each month into an IRA earning 6% APR for 20 years, how much will you have earned in interest? What percentage of the balance is interest? Use the result of <xref ref="ex-future-value-annuity-1"/> to find these values.
@@ -150,6 +164,7 @@
       Occasionally the problem is more complicated. For example, consider a scenario where a large initial deposit is made, followed by smaller monthly deposits.
     </p>
     <example>
+      <title>Combining a Lump Sum and an Annuity</title>
       <statement>
       <p>
         You want to jumpstart your saving by depositing $1,500 from your tax refund and then depositing $150 every month into an account that earns 5.5% APR compounded monthly. How much will you have in the account after 30 years?
@@ -192,11 +207,19 @@
   <subsection xml:id="subsec-sinking-funds">
     <title>Computing Payments and Sinking Funds</title>
     <p>
-      If a specific lump sum is needed in the future, the annuity formula can be used to determine the necessary deposit size to accumulate the required amount. When a business regularly deposits money into an account to save for future equipment purchases, this savings fund is called a <term>sinking fund</term>. To solve these problems, the annuity formula is used to solve for <m>d</m>, the deposit amount.
+      If a specific lump sum is needed in the future, the annuity formula can be used to determine the necessary deposit size to accumulate the required amount. When a business regularly deposits money into an account to save for future equipment purchases, this savings fund is called a sinking fund. To solve these problems, the annuity formula is used to solve for <m>d</m>, the deposit amount.
+    </p>
+    <definition xml:id="def-sinking-fund">
       <idx>sinking fund</idx>
       <idx><h>annuities</h><h>sinking fund</h></idx>
-    </p>
+      <statement>
+        <p>
+          A <term>sinking fund</term> is an account into which regular deposits are made in order to accumulate a specific amount by a future date.
+        </p>
+      </statement>
+    </definition>
   <example>
+    <title>Finding the Monthly Deposit</title>
     <statement>
       <p>
         Danielle needs $5,000 in three years.  How much should she deposit each month in an account that pays 8% compounded monthly to achieve her goal?
@@ -218,6 +241,7 @@
     </solution>
   </example>
   <example xml:id="ex-sinking-fund-1">
+    <title>Finding a Sinking Fund Payment</title>
     <statement>
       <p>
         A business needs $450,000 in five years to upgrade some equipment.  How much should be deposited each quarter in a sinking fund that earns 9% compounded quarterly to have this amount in five years?
@@ -245,6 +269,7 @@
     </solution>
   </example>
   <example>
+    <title>Finding the Interest Earned by a Sinking Fund</title>
     <statement>
       <p>
         How much interest did the business in <xref ref="ex-sinking-fund-1"/> earn on its sinking fund? What percentage of the final account balance is interest?
@@ -295,7 +320,7 @@
       Taking this equation from recursive form to explicit form is a bit trickier than with compound interest. It will be easiest to see by working with an example rather than working in general.
     </p>
     <p>
-      Suppose we will deposit $100 each month into an account paying 6% APR. The compounding frequency is not given, but as stated in the <xref ref="assemblage-finance-compounding-tip" text="custom">tip</xref> at the beginning of the section, since deposits are made monthly we assume that the compounding period is monthly too.
+      Suppose we will deposit $100 each month into an account paying 6% APR. The compounding frequency is not given, but as stated in the <xref ref="assemblage-finance-compounding-tip" text="custom">tip</xref> with the formula, since deposits are made monthly we assume that the compounding period is monthly too.
     </p>
     <p>
       In this example:
@@ -734,7 +759,7 @@
       </statement>
       <solution>
         <p>
-          The compounding is not stated, so by the <xref ref="assemblage-finance-compounding-tip" text="custom">tip</xref> at the start of this section, assume it is quarterly, like the deposits: <m>r/n = 0.0125</m> and <m>nt = 48</m>.
+          The compounding is not stated, so by the <xref ref="assemblage-finance-compounding-tip" text="custom">tip</xref> with the formula, assume it is quarterly, like the deposits: <m>r/n = 0.0125</m> and <m>nt = 48</m>.
           <md>
             A = \$200\left[\frac{(1.0125)^{48} - 1}{0.0125}\right] \approx \$13{,}045.68
           </md>
