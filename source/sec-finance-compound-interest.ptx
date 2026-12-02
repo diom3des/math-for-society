@@ -550,10 +550,13 @@
       </definition>
       <example>
         <title>Comparing Effective Rates</title>
+        <statement>
         <p>
-          If Bank A pays 7.2% interest compounded monthly, what is the effective interest rate? 
+          If Bank A pays 7.2% interest compounded monthly, what is the effective interest rate?
           If Bank B pays 7.25% interest compounded semiannually, what is the effective interest rate?  Which bank pays more interest?
         </p>
+        </statement>
+        <solution>
         <p>
           <alert>Bank A:</alert> If we deposit $1 in this bank and leave it for a year, we will have
           <md>
@@ -571,6 +574,7 @@
         <p>
           Bank A pays a slightly higher interest rate, with an effective rate of 7.44%, compared to Bank B's 7.38% effective rate.
         </p>
+        </solution>
       </example>
       <fact xml:id="fact-effective-rate">
         <title>Effective Rate Formula</title>
