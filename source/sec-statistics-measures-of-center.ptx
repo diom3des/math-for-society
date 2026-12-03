@@ -47,7 +47,7 @@
 			The <term>mode</term> is unique among our measures of center as it is the only one that applies to both <xref ref="def-quantitative-variable" text="custom">quantitative variables</xref> and <xref ref="def-qualitative-variable" text="custom">qualitative variables</xref>. Consider the following examples.
 		</p>
 		<example xml:id="ex-center-spread-mode-qualitative">
-			<!-- <title>The Mode of a Qualitative Variable</title> -->
+			<title>Finding the Mode of Qualitative Data</title>
 			<statement>
 				<p>
 					A breakout presentation at a business convention attracts 16 participants. The job title of each of these participants is as follows. Find the mode of this set of data.
@@ -110,7 +110,7 @@
 			</solution>
 		</example>
 		<example xml:id="ex-center-spread-mode-quantitative">
-			<!-- <title>The Mode of a Quantitative Variable</title> -->
+			<title>Finding the Mode of Quantitative Data</title>
 			<statement>
 				<p>
 					A survey of sixteen grocery store shoppers asked how many times a month these shoppers visit their favorite grocery store. Find the mode of the resulting data, shown below.
@@ -180,6 +180,7 @@
 			While the mode is an easy way to measure the center, and is in fact the only way we have to measure the center of a set of qualitative data, it is usually not the best choice for measuring the center of a set of quantitative data. To see why this may be so, consider the next example.
 		</p>
 		<example xml:id="ex-center-spread-mode-bad-example">
+			<title>When the Mode Misleads</title>
 			<statement>
 				<p>Find the mode of the following sets of numbers.
 					<ol marker="a)">
@@ -229,6 +230,7 @@
 			</statement>
 		</definition>
 		<example xml:id="ex-center-spread-midrange-computation">
+			<title>Finding the Midrange</title>
 			<statement>
 				<p>
 					A certain pond has been well stocked with fish for the upcoming fishing season. In order to keep a fish from this pond, it must be at least 13 inches long. To try to determine whether the fish in the pond are long enough to allow fishing, a fish and game warden randomly catches and releases 20 different fish, finding the following lengths, in inches. Find the midrange of these data.
@@ -292,7 +294,7 @@
 			To see how an outlier can affect the midrange, let's take another look at the fish-length data from the previous example.
 		</p>
 		<example xml:id="ex-center-spread-midrange-computation-outlier">
-			<!-- <title>The Effect of Outliers on the Midrange and Range</title> -->
+			<title>Removing an Outlier</title>
 			<statement>
 				<p>
 					The game warden believes that the 6.5-inch fish she caught in the <xref ref="table-center-spread-midrange-computation-data" text="custom">sample above</xref> is an outlier. She decides to redo the computation without that fish. Find the new midrange.</p>
@@ -317,6 +319,7 @@
 			To reinforce why we need a measure of center that is resistant to outliers, consider the following example.
 		</p>
 		<example xml:id="ex-center-spread-median-outlier">
+			<title>A Misleading Midrange</title>
 			<p>
 				The most expensive house in a certain market is a $2,500,000 mansion. The least expensive house is an $8,000 mobile home. Do you think that the midrange is an accurate measure of the <q>typical</q> home value in this market?
 			</p>
@@ -347,7 +350,7 @@
 			Let's practice finding the median.
 		</p>
 		<example xml:id="ex-center-spread-median">
-			<!-- <title>Computing the Median</title> -->
+			<title>Finding the Median</title>
 			<statement>
 				<p>Find the median of each set of data below.
 					<ol marker="a)">
@@ -417,6 +420,7 @@
 			The term <term>arithmetic mean</term> is important for two reasons. First, we avoid calling it the average because <q>average</q> simply means <q>typical,</q> and there are multiple ways to measure what's typical. Second, we specify <em>arithmetic</em> mean because other types of means exist, though we don't cover them here.
 		</p>
 		<example>
+			<title>Finding a Mean Test Score</title>
 			<statement>
 				<p>
 					Mirabel's exam scores for her last math class were 79, 86, 82, and 94. What is her mean test score?
@@ -438,6 +442,7 @@
 			It is reasonable to calculate the mean by hand when working with a small data set. However, if the data set is large or if you plan to compute additional statistics, using technology is a more efficient choice. Ask your instructor how to approach these types of problems. That said, when a large data set with repeated values is organized in a frequency table, it can still be practical to perform the calculation by hand as shown in the next example.
 		</p>
 		<example>
+			<title>Finding the Mean from a Frequency Table</title>
 			<statement>
 				<p>
 					One hundred families from a particular neighborhood are randomly selected and asked to give their annual household income rounded to the nearest $5,000. The results are shown in the frequency table below. Find the mean annual income for this neighborhood.
@@ -616,7 +621,7 @@
 			</p>
 		</observation>
 		<example xml:id="ex-center-spread-appropriate-identify">
-			<!-- <title>Picking Appropriate Measures</title> -->
+			<title>Choosing a Measure of Center</title>
 			<statement>
 				<p>
 					Determine which measure of center would be best for each of the following situations.
@@ -675,6 +680,7 @@
 			It is often helpful to compute multiple summary statistics for comparison. One useful comparison is between the mean and the median. If the mean is greater than the median, the data distribution is typically <xref ref="para-histogram-symmetry" text="custom">skewed right</xref>. If the mean is less than the median, the distribution is <xref ref="para-histogram-symmetry" text="custom">skewed left</xref>. When the mean and median are approximately equal, the distribution is roughly <xref ref="para-histogram-symmetry" text="custom">symmetric</xref>.
 		</p>
 		<example>
+			<title>Predicting Skew from the Mean and Median</title>
 			<statement>
 			<p>
 				Recent college graduates were asked how much student loan debt they have. The data have a mean of $46,265 and a median of $33,652. Based on this information, do you expect the distribution to be symmetric, skewed to the left, or skewed to the right?
