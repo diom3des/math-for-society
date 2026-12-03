@@ -71,7 +71,7 @@
 				In a typical set of data, one or more variables are identified, and the measurements are collected for each of those variables.
 			</p>
 			<example xml:id="ex-data-identifying-variables">
-				<!-- <title>Identifying Variables</title> -->
+				<title>Identifying Variables</title>
 				<statement>
 					<p>
 						A wildlife conservationist wishes to better understand the population of fish that live in a certain lake. To do this, she catches 100 fish and records the species, length, and weight of each fish. What are the variables in this set of data?
@@ -120,7 +120,7 @@
 				Let's look at an example.
 			</p>
 			<example xml:id="ex-data-classifying-datasets">
-				<!-- <title>Classifying Datasets</title> -->
+				<title>Classifying Data Sets</title>
 				<statement>
 					<p>
 						Identify each of the following data sets based on the number of variables being measured.
@@ -253,7 +253,7 @@
 				The following example motivates the need to organize data before they can be understood and will be used throughout this section.
 			</p>
 			<example xml:id="ex-graphs-organizing-data">
-				<!-- <title>Organizing Data</title> -->
+				<title>Making Sense of Raw Data</title>
 				<statement>
 					<p>
 						To better understand their customers, a pizza parlor decides to collect a list of favorite pizza toppings. They choose an appropriate sampling technique and gather the following data from 96 customers. What do these data tell you?
@@ -444,7 +444,7 @@
 				To understand how this works, let's use a frequency table to summarize the pizza topping data from our first example.
 			</p>
 			<example xml:id="ex-graphs-frequency-table">
-				<!-- <title>A Frequency Table</title> -->
+				<title>Constructing a Frequency Table</title>
 				<statement>
 					<p>
 						Construct a frequency table for the pizza topping data seen in <xref ref="ex-graphs-organizing-data" text="custom">the example above</xref>. Does this table give you a better picture of the data set?
@@ -546,7 +546,7 @@
 				Let's revisit the pizza topping data once again, this time constructing a relative frequency table.
 			</p>
 			<example xml:id="ex-graphs-relative-frequency-table">
-				<!-- <title>A Relative Frequency Table</title> -->
+				<title>Constructing a Relative Frequency Table</title>
 				<statement>
 					<p>
 						Construct a relative frequency table for the pizza topping data seen in <xref ref="ex-graphs-organizing-data"/>.
@@ -655,7 +655,7 @@
 				Note that you can also make a bar graph using a relative frequency table. This type of graph is technically called a <term>relative frequency bar graph</term><idx>relative frequency bar graph</idx><idx><h>graphs</h><h>relative frequency bar graph</h></idx>, but it looks just like a regular bar graph. The only difference is that the vertical scale represents percentages instead of raw frequencies.
 			</p>
 			<example xml:id="ex-graphs-bar-graph">
-				<!-- <title>Constructing a Bar Graph</title> -->
+				<title>Constructing a Bar Graph</title>
 				<statement>
 					<p>
 						Construct a bar graph for the pizza topping data seen in <xref ref="ex-graphs-organizing-data"/>.
@@ -743,7 +743,7 @@
 				</statement>
 			</definition>
 			<example xml:id="ex-graphs-pie-graph">
-				<!-- <title>Constructing a Pie Graph</title> -->
+				<title>Constructing a Pie Graph</title>
 				<statement>
 					<p>Construct a pie graph for the pizza topping data seen in <xref ref="ex-graphs-organizing-data"/>.</p>
 				</statement>
@@ -876,7 +876,7 @@
 				Remember that although a frequency distribution and a frequency table may look similar, they are used for different types of data. A <term>frequency table</term> is typically used to organize and summarize <em>qualitative (categorical)</em> data<mdash/>like colors, brands, or types. In contrast, a <term>frequency distribution</term> is used for <em>quantitative (numerical)</em> data<mdash/>like heights, weights, or test scores. Creating a frequency distribution requires dividing the range of numerical values into classes or intervals before organizing the data.
 			</p>
 			<example xml:id="ex-graphs-frequency-distribution">
-				<!-- <title>Constructing a Frequency Distribution</title> -->
+				<title>Constructing a Frequency Distribution</title>
 				<statement>
 					<p>
 						Daisy is particularly interested in the height of tomato plants. Over the summer, she collects data from various randomly selected gardens in her hometown. Summarize the heights she recorded (rounded to the nearest tenth of an inch) using a frequency distribution with five classes.
@@ -1062,7 +1062,7 @@
 				In a histogram, the order of the bars is important because the classes are arranged from the smallest to the largest values. The bars touch each other to show that the classes are contiguous, meaning there are no gaps between them. These two features (ordered classes and touching bars) are not present when making bar graphs. Now, let's construct a histogram for the tomato plant heights from the previous example using a spreadsheet, just as we did when creating a bar graph.
 			</p>
 			<example xml:id="ex-graphs-histogram">
-				<!-- <title>Constructing a Histogram</title> -->
+				<title>Constructing a Histogram</title>
 				<statement>
 					<p>Construct a histogram for the frequency distribution found in <xref ref="ex-graphs-frequency-distribution"/>.</p>
 				</statement>
@@ -1140,7 +1140,7 @@
 				Stem-and-leaf plots are typically created by hand, making them most useful for relatively small data sets when we want a quick visual impression of the data's shape. To ensure accuracy, each <q>leaf</q> should take up the same amount of space. If you're typing a stem-and-leaf plot on a computer, use a monospaced font like Courier so that narrower digits (like 1) don't take up less space than wider ones (like 8). Consider the following example.
 			</p>
 			<example xml:id="ex-graphs-stem-and-leaf">
-				<!-- <title>Constructing a Stem-and-Leaf Plot</title> -->
+				<title>Constructing a Stem-and-Leaf Plot</title>
 				<statement>
 					<p>
 						The following is a list of the number of quarter credits taken by 30 different college students. Construct a stem-and-leaf plot for these data.
@@ -1236,7 +1236,7 @@ Stem | Leaf
 				</statement>
 			</definition>
 			<example xml:id="ex-graphs-expanded-stem-and-leaf">
-				<!-- <title>Constructing an Expanded Stem-and-Leaf Plot</title> -->
+				<title>Constructing an Expanded Stem-and-Leaf Plot</title>
 				<statement>
 					<p>
 						Construct an expanded stem-and-leaf plot for the credits data from <xref ref="ex-graphs-stem-and-leaf"/> using two rows per stem.
@@ -1301,7 +1301,7 @@ Stem | Leaf
 				We can tell a lot about the distribution of values of a single quantitative variable by describing the histogram in these terms. Consider the following example.
 			</p>
 			<example xml:id="ex-graphs-describing-histograms">
-				<!-- <title>Describing Histograms</title> -->
+				<title>Describing Histograms</title>
 				<statement>
 					<p>
 						Locate the center of each histogram and then classify it by number of modes and symmetry.
