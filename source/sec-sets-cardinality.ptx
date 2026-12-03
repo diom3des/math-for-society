@@ -35,6 +35,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Counting with a Two-Set Venn Diagram</title>
 			<p>
 				A survey asks 200 people <q>What beverage do you drink in the morning?</q>, and offers choices:
 				<ul>
@@ -96,6 +97,7 @@
 			The next example illustrates again how to deal with overlapping counts and develops an important counting formula.
 		</p>
 		<example>
+			<title>Developing the Inclusion-Exclusion Rule</title>
 			<p>
 				Suppose a survey asks participants <q>Which online services have you used in the last month?</q> and offers a choice of
 				<ul>
@@ -186,6 +188,7 @@
 			A two-set Venn diagram can be solved for any of the four regions found in such a diagram, as illustrated by the next example.
 		</p>
 		<example>
+			<title>Counting Elements in One Set but Not Another</title>
 			<statement>
 				<p>
 					At a movie theater, 200 people bought popcorn and 150 bought soda. If 90 people bought both popcorn and soda, how many people bought popcorn but no soda?
@@ -235,6 +238,7 @@
 			Using these values, determine how many elements belong uniquely to each individual set. Finally, add all these regions together and verify that they match the given total, or use the total to compute any missing values. The following examples demonstrate this approach.
 		</p>
 		<example>
+			<title>Filling In a Three-Set Venn Diagram</title>
 			<statement>
 				<p>
 					Suppose that fifty students are surveyed and asked if they would be taking a science <m>(S)</m>, a humanities <m>(H)</m>, or a religion <m>(R)</m> course next quarter. The results are:
@@ -385,6 +389,7 @@
 			</solution>
 		</example>
 		<example>
+			<title>Answering Questions with a Three-Set Venn Diagram</title>
 			<statement>
 				<p>
 					In a survey of 75 consumers, 12 indicated they were going to buy a new couch, 18 said they were going to buy a new rug, and 24 said they were going to buy a new lamp. Of these, 6 were going to buy both a couch and a rug, 4 were going to buy a couch and a lamp, and 10 were going to buy a lamp and a rug. One person indicated they were going to buy all three.
@@ -508,6 +513,7 @@
 			In this case, we represent the unknown region by a variable such as <m>x</m>, write the neighboring regions in terms of <m>x</m>, and use the total number of elements to set up an equation and solve for <m>x</m>.
 		</p>
 		<example>
+			<title>Finding a Missing Count in a Three-Set Venn Diagram</title>
 			<statement>
 				<p>
 					A farmers market surveyed 75 shoppers about what they bought that morning. The results are:
