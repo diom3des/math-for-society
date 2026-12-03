@@ -81,6 +81,7 @@
 			</md>.
 		</p>
 		<example xml:id="ex-counting-multiplication-2-step">
+			<title>Using the Multiplication Rule</title>
 			<statement>
 				<p>
 					A college student has two pairs of clean pants and three clean shirts. How many outfits are possible, where an <q>outfit</q> is a pair of pants and a shirt?
@@ -99,6 +100,7 @@
 			</solution>
 		</example>
 		<example xml:id="ex-counting-multiplication-3-step">
+			<title>Using the Multiplication Rule with Three Steps</title>
 			<statement>
 				<p>
 					At a lunch buffet, you can choose from 4 types of sandwiches, 5 types of drinks, and 3 types of desserts. How many different meal combinations can you create by selecting one item from each category?
@@ -129,6 +131,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Drawing a Tree Diagram</title>
 			<statement>
 				<p>
 					Construct a tree diagram to illustrate the solution to <xref ref="ex-counting-multiplication-2-step"/>.
@@ -175,6 +178,7 @@
 			The next example demonstrates that while a tree diagram faithfully represents a counting problem that uses the multiplication rule, it can be very large and unwieldy to use!
 		</p>
 		<example>
+			<title>Drawing a Larger Tree Diagram</title>
 			<statement>
 				<p>
 					Construct a tree diagram to illustrate the solution to <xref ref="ex-counting-multiplication-3-step"/>.
@@ -346,6 +350,7 @@
 			There are some instances where the number of choices we have at a given step depends on the choice we made at the previous step. In these cases, the multiplication rule will not work. However, as shown in the next example, a tree diagram can still be a useful tool for counting the total number of ways to complete such a process.
 		</p>
 		<example xml:id="ex-counting-multiplication-unbalanced-tree">
+			<title>Counting When Choices Depend on Earlier Choices</title>
 			<statement>
 				<p>
 					A travel agency offers a vacation package where you select one destination and one resort. You can choose from three destinations: Hawaii, Florida, and Alaska. In Hawaii, you can stay at one of two resorts. In Florida, you can choose from three different resorts. In Alaska, only one resort is available. How many different vacation packages are possible in total?
