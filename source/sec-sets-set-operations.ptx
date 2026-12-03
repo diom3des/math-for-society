@@ -55,6 +55,7 @@
 			To say that an object <m>x</m> is an element of a set <m>A</m>, we write <m>x \in A</m>; if it is not, we write <m>x \notin A</m>. For example, <m>4 \in \{0,2,4,6,8\}</m>, but <m>5 \notin \{0,2,4,6,8\}</m>.
 		</p>
 		<example>
+			<title>Describing a Set in Two Notations</title>
 			<p>
 				Describing a set by its contents:
 				<ol marker="a)">
@@ -102,6 +103,7 @@
 			</p>
 		</example>
 		<example>
+			<title>Listing the Elements of a Set</title>
 			<statement>
 			<p>
 				Julia, Keenan, Jae, and Colin took a test. They received the following scores: 70, 95, 85, and 70. Let <m>P</m> be the set of test takers and <m>S</m> be the set of test scores. List the elements of each set using roster notation.
@@ -131,6 +133,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Comparing Sets</title>
 			<p>
 				Consider the three sets
 				<md>
@@ -175,6 +178,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Choosing a Universal Set</title>
 			<p>
 				What the universal set contains depends on context and is sometimes subject to interpretation. Here are some examples.
 			</p>
@@ -313,6 +317,7 @@
   		</statement>
   	</definition>
 		<example>
+			<title>Finding Intersections, Unions, and Complements</title>
 			<statement>
 			<p>
 				Consider the sets: <m>A = \{\text{red, green, blue}\}</m>, <m>B = \{\text{red, yellow, orange}\}</m>, and <m>C = \{\text{red, orange, yellow, green, blue, indigo, violet}\}</m>.
@@ -480,6 +485,7 @@
 			</solution>
 		</example>
 		<example>
+			<title>Shading a Region in a Venn Diagram</title>
 			<statement>
 				<p>
 					Create a Venn diagram to illustrate <m>A^C \cap B</m>.
