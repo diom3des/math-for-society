@@ -134,6 +134,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Identifying the Population</title>
 			<statement>
 				<p>
 					A newspaper website contains a poll asking people their opinion on a recent news article. What is the population?
@@ -173,6 +174,7 @@
 			</statement>
 		</definition>
 		<example>
+			<title>Identifying Population, Parameter, Sample, and Statistic</title>
 			<statement>
 				<p>
 					A researcher wants to know how the citizens of Walla Walla feel about a voter initiative. To study this, they go downtown to Land Title Plaza and survey 500 pedestrians. Sixty percent indicate they are supportive of the initiative. Identify the population, parameter, sample, and statistic. 
@@ -206,6 +208,7 @@
 			Defining a <q>likely voter</q> isn't straightforward, however, and the challenges don't end there. The following example highlights some of the difficulties that arise in political polling.
 		</p>
 		<example>
+			<title>When Polls Miss</title>
 			<p>
 				In November 1998, former professional wrestler Jesse <q>The Body</q> Ventura was elected governor of Minnesota. Up until right before the election, most polls showed he had little chance of winning. There were several contributing factors to the polls not reflecting the actual intent of the electorate:
 				<ul>
@@ -256,6 +259,7 @@
 				</statement>
 			</definition>
 			<example>
+				<title>A Simple Random Sample</title>
 				<p>
 					Imagine that each student currently enrolled at Walla Walla University has their ID number written on a slip of paper and placed in a basket. After mixing the slips thoroughly, 100 are randomly selected. This process creates a simple random sample.
 				</p>
@@ -277,6 +281,7 @@
 				</statement>
 			</definition>
 			<example>
+				<title>A Systematic Sample</title>
 				<p>
 					ASWWU is conducting a survey to find out whether WWU students would prefer different operating hours at the Atlas. To gather responses, student workers stand outside the Caf, randomly choose one of the first ten students to exit the building (say, the third), and then survey every tenth student after that.
 				</p>
@@ -313,6 +318,7 @@
 				</statement>
 			</definition>
 			<example>
+				<title>A Stratified Sample</title>
 				<p>
 					Suppose voter registration data for the state shows that the electorate consists of 39% Democrats, 37% Republicans, and 24% Independents. A political action group wishes to survey 1,000 people about a particular initiative. To ensure the sample reflects this composition, a stratified sampling method is used. From a total sample of 1,000 voters, researchers randomly select 390 Democrats, 370 Republicans, and 240 Independents from their respective groups. This approach guarantees that each political affiliation is proportionally represented in the sample.
 				</p>
@@ -378,6 +384,7 @@
 				</statement>					
 			</definition>
 			<example>
+				<title>A Cluster Sample</title>
 				<p>
 					Your eccentric uncle is convinced there's a government cover-up of UFO sightings. To investigate, he decides to conduct a study. Instead of trying to gather data from all 50 states, he randomly selects 10 states and collects data on every UFO sighting reported in those 10 states. Unfortunately, before he can finish, some mysterious individuals in black SUVs show up and take him away.
 				</p>
@@ -435,6 +442,7 @@
 				</statement>
 			</definition>
 			<example>
+				<title>A Convenience Sample</title>
 				<p>
 					A pollster stands outside of Walmart and interviews the first 100 people who agree to speak to them. This is a convenience sample.
 				</p>
@@ -450,6 +458,7 @@
 			The second reason is to perform an <alert>experiment</alert>, where a <alert>treatment</alert> is applied to subjects to observe their response. In experiments, isolating the effect of the treatment is crucial to ensure valid results. The following examples describe treatments.
 		</p>
 		<example>
+			<title>Treatments in Experiments</title>
 			<p>
 				<ol marker="a)">
 					<li>
@@ -543,6 +552,7 @@
 			Sources of bias may be conscious or unconscious. They may be innocent, or as intentional as a pollster pressuring respondents. Here are some examples of the types of bias.
 		</p>
 		<example>
+			<title>Sources of Bias</title>
 			<p>
 				<ol marker="a)">
 					<li>
@@ -582,6 +592,7 @@
 			Loaded questions can occur intentionally by pollsters with an agenda, or accidentally through poor question wording. A related concern is question order, where the order of questions changes the results. Here is an example from a psychology researcher:<fn>Schwarz, Norbert. <url href="https://web.archive.org/web/20050413172152/http://www.umich.edu/~newsinfo/MT/01/Fal01/mt6f01.html" visual="umich.edu"/> Retrieved May 27, 2025.</fn>
 		</p>
 		<example>
+			<title>Question Order</title>
 			<p>
 				<q>My favorite finding is this: we did a study where we asked students, <q>How satisfied are you with your life? How often do you have a date?</q> The two answers were not statistically related; you would conclude that there is no relationship between dating frequency and life satisfaction. But when we reversed the order and asked, <q>How often do you have a date? How satisfied are you with your life?</q> the statistical relationship was a strong one. You would now conclude that there is nothing as important in a student's life as dating frequency.</q>      
 			</p>
@@ -599,6 +610,7 @@
 			The most common <term>confidence level</term><idx><h>confidence interval</h><h>confidence level</h></idx> is 95%, which means if the poll were conducted repeatedly, and we made a confidence interval each time, we would expect about 95 out of every 100 of those intervals to contain the true percentage, or parameter. You can learn more on how to calculate the margin of error for different confidence levels in a statistics class.
 		</p>
 		<example>
+			<title>Writing a Confidence Interval</title>
 			<statement>
 				<p>
 					Let's say we asked a random sample of 100 students at Walla Walla University and found that they spent an average of $451.32 on textbooks last year, plus or minus $85.63. Write this as a confidence interval, assuming a 95% confidence level.
