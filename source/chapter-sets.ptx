@@ -60,8 +60,10 @@
 
 	<introduction>
 		<p>
-			Sets, counting, and probability are fundamental concepts in mathematics that are deeply interconnected. Sets provide a structured way to group objects, forming the basis for understanding collections and relationships. Counting techniques, such as permutations and combinations, allow us to determine the number of ways elements can be arranged or selected from sets.
-			Probability builds on these principles by quantifying how likely an event is, using the set of all possible outcomes. Expected value then combines probabilities with payoffs to measure what happens on average over many repetitions, such as whether a game is fair. Taken together, these topics form a cohesive framework for analyzing and predicting outcomes in various scenarios, from simple games to complex scientific experiments.
+			How many different pizzas can you build from a menu of toppings? What are your chances of winning the lottery? If a medical test comes back positive, how likely is it that you actually have the disease? Is any casino game a good bet? Questions like these come down to counting carefully and then comparing what can happen with what we care about.
+		</p>
+		<p>
+			We start this chapter with sets, which give us a precise way to describe groups of things, such as the people in a survey who answered yes to one question but not another. Next we develop counting techniques, including permutations and combinations, for situations where listing every possibility would take far too long. Probability builds on both: the probability of an event compares the number of outcomes we care about with the total number of possible outcomes. We close with expected value, which combines probabilities with payoffs to show what happens on average over many repetitions, and why the casino and the insurance company always come out ahead.
 		</p>
 	</introduction>
 
