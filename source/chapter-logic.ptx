@@ -45,10 +45,13 @@
 
 	<introduction>
 		<p>
-			Symbolic logic emerged from ancient Greek foundations and was revolutionized in the nineteenth and early twentieth centuries when mathematicians like Boole, Frege, and Russell transformed philosophical reasoning into precise mathematical systems. By replacing ambiguous language with clear symbols and operations, they created a universal framework for analyzing arguments with unprecedented rigor.
+			Every day someone tries to convince you of something: an ad, a politician, a coworker, a stranger in an online comment section. Some of those arguments are good and many are not, but in everyday language it can be hard to tell the difference. Logic gives us a way to strip an argument down to its structure and check whether the conclusion really follows from the premises.
 		</p>
 		<p>
-			Symbolic logic lets us check whether an argument is valid without the ambiguity of everyday language. It is used throughout computer science, mathematics, philosophy, and linguistics, and the habits it builds, such as stating claims clearly and checking whether a conclusion really follows from its premises, are useful in any field. In this chapter we start with propositions and the connectors that join them, use truth tables to decide when compound statements are true, identify logically equivalent statements, and then evaluate arguments, ending with some common fallacies.
+			People have studied logic since the ancient Greeks, but the symbolic logic in this chapter took shape in the nineteenth and early twentieth centuries, when mathematicians such as George Boole, Gottlob Frege, and Bertrand Russell replaced ambiguous words with symbols and rules. That work turned out to matter far beyond philosophy. Symbolic logic is used throughout mathematics, computer science, and linguistics, and the circuits in every computer and phone are built on Boole's algebra of true and false. Even if you never write a proof or a line of code, studying formal logic teaches you to state claims clearly and to check whether a conclusion really follows. Those skills are useful in any field.
+		</p>
+		<p>
+			We start this chapter with propositions and the connectors that join them, then use truth tables to decide when compound statements are true. Next we identify statements that are logically equivalent and use these tools to decide whether an argument is valid. We finish with common logical fallacies, the bad arguments that show up most often in ads, political speeches, and everyday disagreements.
 		</p>
 	</introduction>
 
