@@ -15,6 +15,11 @@
 					Find the quartiles of a data set.
 				</p>
 			</li>
+			<li>
+				<p>
+					Choose an appropriate measure of spread for a data set.
+				</p>
+			</li>
 		</ul>
 	</objectives>
 
@@ -610,6 +615,127 @@
 						s=\sqrt{\frac{0.2733}{4}} \approx \$0.2614
 					</md>.
 					Since the units are dollars, we round to two decimal places. This gives us a standard deviation of $0.26. This means that, roughly speaking, the price of a typical pint of peanut butter in our data set is about $0.26 away from the mean price of $3.68.
+				</p>
+			</solution>
+		</example>
+	</subsection>
+
+	<subsection xml:id="subsec-dispersion-appropriate">
+		<!-- Adapted from Jonathan Duncan, OPTIMA Statistics, "Selecting Appropriate
+		Summaries" (table and observation); example is new. -->
+		<title>Which Measure of Spread Should I Use?</title>
+		<p>
+			We have now seen three numerical measures of spread: the <xref ref="def-range" text="custom">range</xref>, the <xref ref="def-iqr" text="custom">interquartile range</xref>, and the <xref ref="def-std-dev" text="custom">standard deviation</xref>. None of them applies to qualitative data, since there is no way to measure the distance between two hair colors or two job titles. For quantitative data, we ask the same questions we asked about measures of center in the previous section: Are there outliers? Do we want every value to count?
+		</p>
+		<table>
+			<title>Comparison of Measures of Spread</title>
+			<tabular>
+				<col right="medium"></col>
+				<col halign="center"></col>
+				<col halign="center"></col>
+				<col halign="center"></col>
+				<row>
+					<cell></cell>
+					<cell>Sensitive</cell>
+					<cell>Considers</cell>
+					<cell>Paired</cell>
+				</row>
+				<row bottom="medium">
+					<cell></cell>
+					<cell>to Outliers</cell>
+					<cell>Every Value</cell>
+					<cell>With</cell>
+				</row>
+				<row>
+					<cell><term>Range</term></cell>
+					<cell>yes</cell>
+					<cell>no</cell>
+					<cell>midrange</cell>
+				</row>
+				<row>
+					<cell><term>IQR</term></cell>
+					<cell>no</cell>
+					<cell>no</cell>
+					<cell>median</cell>
+				</row>
+				<row>
+					<cell><term>Standard Deviation</term></cell>
+					<cell>yes</cell>
+					<cell>yes</cell>
+					<cell>mean</cell>
+				</row>
+			</tabular>
+		</table>
+		<p>
+			Each measure of spread goes naturally with a measure of center. The range is the distance between the same two extreme values the midrange averages, the IQR describes the middle 50% of the data around the median, and the standard deviation measures distance from the mean. When we summarize a data set, we usually report a matching pair.
+		</p>
+		<observation xml:id="obs-dispersion-appropriate">
+			<p>
+				<ul>
+					<li>
+						<title>Range</title>
+						<p>
+							The range may be used for a quick estimate of spread, but should not be used if there are any indications of outliers.
+						</p>
+					</li>
+					<li>
+						<title>Interquartile Range</title>
+						<p>
+							Use the IQR, together with the median, if there are indications of strong outliers in your data, such as income or housing price data.
+						</p>
+					</li>
+					<li>
+						<title>Standard Deviation</title>
+						<p>
+							The standard deviation, together with the mean, is the best all-purpose measure of spread for quantitative data. Unless your data set has strong outliers, this is the summary value you should use.
+						</p>
+					</li>
+				</ul>
+			</p>
+		</observation>
+		<example xml:id="ex-dispersion-appropriate-identify">
+			<title>Choosing a Measure of Spread</title>
+			<statement>
+				<p>
+					Determine which measure of spread would be best for each of the following situations.
+					<ol marker="a)">
+						<li>
+							<p>
+								The sale prices of all homes sold in a county last year
+							</p>
+						</li>
+						<li>
+							<p>
+								A quick sense of how much the daily high temperature varied over one week
+							</p>
+						</li>
+						<li>
+							<p>
+								The weights of cereal boxes filled by a machine at a factory
+							</p>
+						</li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<ol marker="a)">
+						<li>
+							<p>
+								Home prices usually include a few very expensive homes that are outliers; one lakefront mansion can stretch the range by a million dollars without telling us anything about a typical house. The IQR is resistant to outliers, so it is the best choice, reported along with the median price.
+							</p>
+						</li>
+						<li>
+							<p>
+								The range is a reasonable choice. With only seven values and no reason to expect outliers, the range is quick to find and easy to explain: the daily high varied by that many degrees over the week.
+							</p>
+						</li>
+						<li>
+							<p>
+								A machine filling boxes should produce weights clustered around a target with no extreme values, and there are likely to be many boxes. The standard deviation, reported along with the mean, is the best choice here.
+							</p>
+						</li>
+					</ol>
 				</p>
 			</solution>
 		</example>
