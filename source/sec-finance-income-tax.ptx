@@ -59,7 +59,7 @@
         <term>Income tax</term><idx>income tax</idx> is a tax that is levied on earned income or profit. Income taxes are collected by the federal government, states, and even some municipalities. Income taxes are an important source of funding and are used to finance social programs, maintain and expand infrastructure, and provide foreign aid, among other things.
       </p>
       <p>
-        <alert>Federal Income Tax:</alert> Anyone who earns income over a certain amount (for tax year 2024, $14,600 for a single filer under 65) must file a federal tax return. The amount of federal tax owed is determined by your <term>filing status</term><idx>filing status</idx> and <term>taxable income</term>.
+        <alert>Federal Income Tax:</alert> Anyone who earns income over a certain amount (for tax year 2024, $14,600 for a single filer under 65) must file a federal tax return. The amount of federal tax owed is determined by your <term>filing status</term><idx>filing status</idx> and taxable income.
       </p>
       <p>
         <alert>State Income Tax:</alert> Forty-one states and the District of Columbia tax wage income. Nine states<mdash/>Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, and Wyoming<mdash/>do not tax wages, although Washington does tax some capital gains. The amount of tax collected varies widely by state.
@@ -108,21 +108,35 @@
         </image>
       </figure>
       <p>
-        <term>Gross income</term><idx>gross income</idx> includes all wages, tips, earned interest, dividends, rents and royalties, alimony (for divorces finalized before 2019), property gains, some state income tax refunds, etc. Note that this includes all forms of income. Even income from illegal activities must be reported.
+        Gross income includes all wages, tips, earned interest, dividends, rents and royalties, alimony (for divorces finalized before 2019), property gains, some state income tax refunds, etc. Note that this includes all forms of income. Even income from illegal activities must be reported.
       </p>
       <p>
-        <term>Adjustments</term><idx>adjustments (to income)</idx> are eligible expenses that reduce your gross income. Eligible expenses include contributions to tax-deferred savings plans (such as a 401(k) or an individual retirement account (IRA)), student loan interest, moving expenses for members of the military, business expenses for the self-employed, flexible spending accounts, and health savings account contributions.
+        Adjustments are eligible expenses that reduce your gross income. Eligible expenses include contributions to tax-deferred savings plans (such as a 401(k) or an individual retirement account (IRA)), student loan interest, moving expenses for members of the military, business expenses for the self-employed, flexible spending accounts, and health savings account contributions.
       </p>
       <p>
-        <term>Taxable income</term><idx>taxable income</idx> is determined by subtracting your <term>deductions</term><idx>deductions</idx> from your adjusted gross income. You may choose to take <em>either</em> a <term>standard deduction</term><idx><h>deductions</h><h>standard</h></idx><idx><h>standard deduction</h><see>deductions, standard</see></idx>, which is determined by your filing status, or you may choose to <term>itemize</term><idx><h>deductions</h><h>itemized</h></idx><idx><h>itemized deductions</h><see>deductions, itemized</see></idx> your deductions. Itemized deductions may include state and local income taxes, property taxes, medical expenses, mortgage interest, and charitable donations.
+        Taxable income is determined by subtracting your deductions from your adjusted gross income. You may choose to take <em>either</em> a <term>standard deduction</term><idx><h>deductions</h><h>standard</h></idx><idx><h>standard deduction</h><see>deductions, standard</see></idx>, which is determined by your filing status, or you may choose to <term>itemize</term><idx><h>deductions</h><h>itemized</h></idx><idx><h>itemized deductions</h><see>deductions, itemized</see></idx> your deductions. Itemized deductions may include state and local income taxes, property taxes, medical expenses, mortgage interest, and charitable donations.
       </p>
+      <definition xml:id="def-income-chain">
+        <idx>gross income</idx>
+        <idx>adjustments (to income)</idx>
+        <idx>adjusted gross income (AGI)</idx>
+        <idx><h>AGI</h><see>adjusted gross income (AGI)</see></idx>
+        <idx>deductions</idx>
+        <idx>taxable income</idx>
+        <statement>
+          <p>
+            <term>Gross income</term> is all income you receive, from every source. Subtracting <term>adjustments</term> (eligible expenses such as IRA contributions) gives your <term>adjusted gross income (AGI)</term>. Subtracting <term>deductions</term> (standard or itemized) from AGI gives your <term>taxable income</term>, the income that is actually taxed.
+          </p>
+        </statement>
+      </definition>
       <p>
         Prior to the 2018 tax year, you could also claim <term>personal exemptions</term><idx>personal exemptions</idx>. Exemptions of $4,050 for each member of the household were subtracted from the adjusted gross income along with either the standard or itemized deduction to determine taxable income. Starting in 2018, however, the standard deduction was doubled, and personal exemptions were eliminated.
       </p>
       <p>
-        The following example illustrates how to calculate gross income and adjusted gross income (AGI).<idx>adjusted gross income (AGI)</idx><idx><h>AGI</h><see>adjusted gross income (AGI)</see></idx>
+        The following example illustrates how to calculate gross income and adjusted gross income (AGI).
       </p>
       <example>
+        <title>Finding Adjusted Gross Income</title>
         <statement>
         <p>
           Sasha received $45,000 in wages and earned $1,300 in interest from his savings plan. He paid $1,400 in student loan interest, and put $4,000 into his individual retirement account (IRA). Determine Sasha's adjusted gross income.
@@ -212,6 +226,7 @@
       </p>
         
       <example>
+        <title>Finding Taxable Income</title>
         <statement>
         <p>
           Maria earned wages of $32,400 from her job as a server. She also earned $8,300 in tips, and received $95 in interest from a savings account. In trying to save for retirement, Maria has put $3,500 into a 401(k) tax-deferred savings plan. She is unmarried and lives with her six-year-old daughter. Determine Maria's gross income, adjusted gross income, and taxable income.
@@ -244,7 +259,7 @@
     <subsection>
       <title>Tax Tables</title>
       <p>
-        The United States has a <term>progressive</term><idx>progressive tax</idx> federal income tax system: the more income you have, the more you generally pay in taxes. There are <term>marginal tax rates</term><idx>marginal tax rate</idx> that go up according to our income. However, we don't pay the same rate on all of our income. The ranges of income are called <term>tax brackets</term><idx>tax brackets</idx> and the buckets in the illustration below can help us visualize the brackets.
+        The United States has a progressive federal income tax system: the more income you have, the more you generally pay in taxes. There are marginal tax rates that go up according to our income. However, we don't pay the same rate on all of our income. The ranges of income are called tax brackets and the buckets in the illustration below can help us visualize the brackets.
       </p>
       
       <p>
@@ -256,6 +271,16 @@
         <shortdescription>A drawing that shows the tax brackets as buckets being filled from a hose labeled taxable income. The buckets vary in size because the width of the tax brackets varies. The cutoffs shown are for married couples filing jointly, from $0 to $23,200 at 10% up to over $731,200 at 37%. The cutoff values for all filing statuses are given in the next table.</shortdescription>
         </image>
       </figure>
+      <definition xml:id="def-tax-brackets">
+        <idx>progressive tax</idx>
+        <idx>tax brackets</idx>
+        <idx>marginal tax rate</idx>
+        <statement>
+          <p>
+            In a <term>progressive</term> tax system, income is divided into ranges called <term>tax brackets</term>, and each bracket has its own <term>marginal tax rate</term>, which rises from one bracket to the next. Each rate applies only to the income within its bracket.
+          </p>
+        </statement>
+      </definition>
     
       <p>
          Here is a table with cutoff values for each filing status. Everyone pays a tax of 10% on any income in the first tax bracket. Then we all pay 12% of the next bracket of income, 22% of the next bracket, and so on. This keeps going up to the 37% tax bracket.
@@ -326,6 +351,7 @@
       </p>
     
       <example>
+        <title>Calculating Tax Bracket by Bracket</title>
         <statement>
         <p>
           If Avery is filing single and has $55,100 in taxable income, calculate her tax.
@@ -511,6 +537,7 @@
     </table>
 
     <example>
+      <title>Using the Simplified Tax Table</title>
       <statement>
       <p>
         Suppose Adira is filing as head of household and has a taxable income of $106,450. Calculate her taxes using the individual tax brackets and with the simplified table.
@@ -544,6 +571,7 @@
     </example>
   
     <example xml:id="ex-taylor-casey">
+      <title>Finding Tax on a Joint Return</title>
       <statement>
         <p>
           Taylor and Casey are married and filing jointly. Together their taxable income is $132,000. Use the simplified 2024 tax tables from this section to determine how much they owe in taxes.
@@ -569,14 +597,23 @@
   <subsection>
     <title>Tax Credits</title>
     <p>
-      <term>Tax credits</term><idx>tax credits</idx> are different from deductions in that they reduce the amount of tax you owe by the full amount of the credit, not just a percentage. This makes credits much more valuable than deductions.
+      Tax credits are different from deductions in that they reduce the amount of tax you owe by the full amount of the credit, not just a percentage. This makes credits much more valuable than deductions.
     </p>
+    <definition xml:id="def-tax-credit">
+      <idx>tax credits</idx>
+      <statement>
+        <p>
+          A <term>tax credit</term> is an amount subtracted directly from the tax you owe. A deduction, by contrast, is subtracted from your income, so it lowers your tax by only your marginal tax rate times the deduction.
+        </p>
+      </statement>
+    </definition>
   
     <p>
       Common tax credits include child tax credits, earned income credits, child and dependent care credits, American opportunity tax credits, lifetime learning credits, and various federal energy credits.
     </p>
   
     <example>
+      <title>Comparing a Deduction and a Credit</title>
       <statement>
         <p>
           Shiro is in the 22% tax bracket and itemizes his deductions. How much will his tax bill be reduced if he makes a $1,000 contribution to charity? How much will his bill be reduced if he gets a $1,000 tax credit?
@@ -595,6 +632,7 @@
       Employers are required to take out an estimated amount for taxes from each of our paychecks. These withholdings<idx>withholdings</idx> are taken out so that we don't all have huge tax bills at the end of the year, and so the government has the income it needs to run. When you file your taxes, you compare the amount of tax you actually owe with the withholdings from your paycheck. If you had more withheld during the year than you owe, you will file for a refund. If your withholdings were less, though, you must pay the difference. Let's look at a couple of examples with tax credits and withholdings.
     </p>
     <example>
+      <title>Finding a Refund</title>
       <statement>
         <p>
           John's taxes are $4,342.50. He can claim an American opportunity tax credit of $2,300, and he had $3,135 withheld from his paychecks. Determine whether John will owe money or get a refund.
@@ -614,6 +652,7 @@
     </example>
   
     <example>
+      <title>Finding an Amount Owed</title>
       <statement>
         <p>
           As we discovered in <xref ref="ex-taylor-casey"/>, Taylor and Casey owe $19,146 in taxes. Their employers withheld $9,905, and they received a $7,500 credit for their purchase of an electric car. Will they receive a refund, or will they need to make a payment?
