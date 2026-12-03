@@ -102,6 +102,7 @@
 			While simple to compute, the range is not a very useful measure of variation because it is heavily influenced by extreme values, or <xref ref="def-outlier" text="custom">outliers</xref>. For example, consider the distribution of incomes of full-time workers in the United States. While many people earn near minimum wage, a few individuals<mdash/>such as CEOs of major corporations<mdash/>earn tens of millions of dollars or more. This creates an enormous range that reveals little about where most incomes actually fall or how they are distributed around the typical (<q>center</q>) value.
 		</p>
 		<example xml:id="ex-center-spread-range-computation">
+			<title>Finding the Range</title>
 			<statement>
 				<p>
 					A certain pond has been well stocked with fish for the upcoming fishing season. A fish caught in this pond may be kept only if it is at least 13 inches long. To try to determine whether the fish in the pond are long enough to allow fishing, a fish and game warden randomly catches and releases 20 different fish, finding the following lengths, in inches. Find the range of these data.
@@ -209,6 +210,7 @@
 			Note that there are different methods for computing quartiles, so your results may vary when using spreadsheets or computer algebra systems. The following examples demonstrate how we will compute <m>Q_1</m> and <m>Q_3</m> in this book. If you obtain different values using technology, consult your instructor.
 		</p>
 		<example>
+			<title>Finding the Interquartile Range</title>
 			<statement>
 				<p>
 					Suppose we have measured the height, in inches, of 12 women. The data values are listed below. Find the interquartile range.
@@ -268,6 +270,7 @@
 			</solution>
 		</example>
 		<example>
+			<title>An Odd Number of Values</title>
 			<statement>
 				<p>
 					Suppose we added one more height (68 inches) to the data set from the previous example. Find the interquartile range of the heights.
@@ -330,6 +333,7 @@
 			The following example walks through the whole process of computing a standard deviation.
 		</p>
 		<example>
+			<title>Computing the Standard Deviation by Hand</title>
 			<p>
 				Returning to the quiz example used in the introduction of this section as motivation, let's suppose there is a fourth set of quiz scores for a 10-point quiz. The mean quiz score for Section D, like Sections A, B, and C, is 5 points.
 			</p>
@@ -547,6 +551,7 @@
 			</p>
 		</assemblage>	
 		<example>
+			<title>Using the Steps</title>
 			<statement>
 				<p>
 					The price of a pint of peanut butter at 5 stores was $3.29, $3.59, $3.79, $3.75, and $3.99. Find the sample standard deviation of these data.
