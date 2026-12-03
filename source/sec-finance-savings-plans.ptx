@@ -117,7 +117,8 @@
     <assemblage>
       <title>Key Idea</title>
       <p>
-        Total interest is always the difference between the account balance and the amount deposited (or paid).
+        Total interest is the difference between the final balance and the total of all your deposits:
+        <md>\text{Total interest} = \text{final balance} - (\text{deposit} \times \text{number of deposits})</md>
       </p>
     </assemblage>
     <example>
