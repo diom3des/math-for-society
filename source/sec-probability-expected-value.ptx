@@ -75,12 +75,25 @@
 		<p>
 			Think of the expected value as a weighted average. In the Block Party example above, we could take the average of $10, $3, and $0, but they are not all equally likely. It is much more likely to win $0 than it is to win $10. So, to find the average, we multiply each outcome by the chance it will happen and add the products together. This is the expected value of the game.
 		</p>
-		<assemblage xml:id="assemblage-expected-value">
-			<title>Expected Value</title>
-			<p>
-				To find the <term>expected value</term><idx>expected value</idx><idx><h>probability</h><h>expected value</h></idx> of an experiment, multiply each possible outcome by its probability and sum the products.
-			</p>
-		</assemblage>
+		<definition xml:id="def-expected-value">
+			<statement>
+				<p>
+					The <term>expected value</term><idx>expected value</idx><idx><h>probability</h><h>expected value</h></idx> of an experiment is found by multiplying each possible outcome by its probability and adding the products.
+				</p>
+			</statement>
+		</definition>
+		<fact xml:id="fact-expected-value-formula">
+			<title>Expected Value Formula</title>
+			<idx><h>probability</h><h>formula</h><h>expected value formula</h></idx>
+			<statement>
+				<p>
+					If <m>x_1, x_2, \ldots, x_n</m> are the possible outcomes of an experiment, then
+					<md>
+						\text{Expected value} = x_1 \cdot P(x_1) + x_2 \cdot P(x_2) + \cdots + x_n \cdot P(x_n).
+					</md>
+				</p>
+			</statement>
+		</fact>
 		<p>
 			For the Block Party example we have:
 			<md>
@@ -101,6 +114,7 @@
 			This means that, over the long run, players can expect to lose an average of $2.92 per game, while the organizers can expect to raise an average of $2.92 per game.
 		</p>
 		<example>
+			<title>Finding Expected Net Winnings</title>
 			<statement>
 				<p>
 					A state lottery sells a $1 ticket with the prizes and probabilities shown below. (This game is made up, but its payouts are similar to those of real lottery games.) Determine the player's expected net winnings.
@@ -202,6 +216,7 @@
 			Expected value is used not only to determine the average amount won and lost at casinos and carnivals but also in business and insurance. Let's look at an example of each.
 		</p>
 		<example>
+			<title>Finding an Expected Number</title>
 			<statement>
 				<p>
 					For 3 months, a coffee shop tracked its morning sales of coffee between 6 a.m. and 10 a.m. The following results were recorded:
@@ -247,6 +262,7 @@
 			</solution>
 		</example>
 		<example>
+			<title>Finding an Insurer's Expected Net Revenue</title>
 			<statement>
 				<p>
 					On average, a 40-year-old man in the US has a 0.3115% chance of dying in the next year<fn>According to the Social Security Administration's Actuarial Life Table, <url href="https://www.ssa.gov/oact/STATS/table4c6.html" visual="ssa.gov/oact/STATS/table4c6.html"/>.</fn>. An insurance company charges $350 annually for a life insurance policy that pays a $100,000 death benefit. What is the expected value for the insurance company on this policy?
