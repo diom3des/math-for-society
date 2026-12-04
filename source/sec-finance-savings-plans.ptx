@@ -14,7 +14,17 @@
       </li>
       <li>
         <p>
-          Determine the payment needed to create a sinking fund with a specified value.
+          Find the future value of a lump sum combined with an annuity.
+        </p>
+      </li>
+      <li>
+        <p>
+          Find the deposit needed for a sinking fund to reach a given value.
+        </p>
+      </li>
+      <li>
+        <p>
+          Find the total interest earned by an annuity or sinking fund.
         </p>
       </li>
     </ul>
@@ -26,7 +36,7 @@
     </p>
     <p>
       A sequence of equal periodic payments is called an annuity. The payments (or deposits) can be made annually, quarterly, monthly, or at any other fixed interval of time. When the payments are made at the same time the interest is credited to the account, the annuity is called a simple annuity. When these payments are at the end of the payment period, the annuity is called ordinary.
-      There are many other types of annuities, but we will not consider them here. This text will only discuss simple, ordinary annuities with equal-sized payments.
+      There are many other types of annuities, but this book covers only simple, ordinary annuities with equal payments.
     </p>
     <definition xml:id="def-annuity">
       <idx>annuities</idx>
@@ -38,6 +48,9 @@
         </p>
       </statement>
     </definition>
+    <p>
+      We start with how much an annuity grows to, then turn the question around: how much do we need to deposit each period to reach a savings goal? An account built this way is called a sinking fund.
+    </p>
   </introduction>
   <subsection xml:id="subsec-annuities">
     <title>Future Value of an Annuity</title>

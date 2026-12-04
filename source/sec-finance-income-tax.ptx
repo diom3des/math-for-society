@@ -4,8 +4,8 @@
   <title>Income Taxes</title>
 
   <!-- Adapted from PCC (Lee et al.). Changes: corrections and updated dated facts,
-       original graphics (tax buckets, flowchart), definition boxes, and example titles.
-       Exercises are from PCC. See git log for details. -->
+       original graphics (tax buckets, flowchart), definition boxes, example titles,
+       and a revised intro and objectives. Exercises are from PCC. See git log for details. -->
 
   <objectives>
       <ul>
@@ -26,12 +26,17 @@
         </li>
         <li>
           <p>
-            Calculate income tax from tables.
+            Calculate income tax using marginal tax brackets and tax tables.
           </p>
         </li>
         <li>
           <p>
-            Compare taxes owed to withholdings to determine whether a refund is due or a payment is required.
+            Compare the effect of a tax deduction and a tax credit.
+          </p>
+        </li>
+        <li>
+          <p>
+            Compare taxes owed (after credits) to withholdings to determine whether a refund is due or a payment is required.
           </p>
         </li>
       </ul>
@@ -39,7 +44,7 @@
 
   <introduction>
     <p>
-      Income tax is one of the largest expenses most households face. In this section we look at how federal income tax is calculated, from gross income through deductions and tax tables to the final refund or amount owed. All figures are for the 2024 tax year.
+      Every spring, millions of Americans sit down (some more willingly than others) to figure out what they owe in federal income tax. This section follows that calculation step by step, from gross income through adjustments, deductions, and tax brackets to the final refund or amount owed. All figures are for the 2024 tax year.
     </p>
   </introduction>
 

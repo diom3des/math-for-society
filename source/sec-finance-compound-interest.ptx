@@ -9,17 +9,27 @@
     <ul>
       <li>
         <p>
+          Convert an annual percentage rate (APR) to a periodic interest rate.
+        </p>
+      </li>
+      <li>
+        <p>
           Find the future value of a lump sum growing by compound interest.
         </p>
       </li>
       <li>
         <p>
-          Determine the present value of a lump sum of money.
+          Find the present value of a lump sum.
         </p>
       </li>
       <li>
         <p>
           Solve for the time needed for an investment to reach a goal.
+        </p>
+      </li>
+      <li>
+        <p>
+          Find the total interest earned and the percentage of the balance that is interest.
         </p>
       </li>
       <li>
@@ -32,7 +42,7 @@
 
   <introduction>
     <p>
-      In the previous section, we examined problems involving simple interest.  Simple interest is generally charged when the lending period is short (often less than a year).   When the money is loaned or borrowed for a longer time period, interest is paid (or charged) not only on the principal, but also on the past interest. In this case, we say the interest is compounded.
+      Simple interest is usually charged only when the lending period is short, often less than a year. When money is borrowed or invested for longer, interest is paid (or charged) not only on the principal but also on the interest already earned. We say the interest is compounded.
     </p>
     <definition xml:id="def-compound-interest">
       <idx>compound interest</idx>

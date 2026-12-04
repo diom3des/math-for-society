@@ -14,7 +14,7 @@
       </li>
       <li>
         <p>
-          Find the payment, total interest, and remaining balance on an installment loan.
+          Find the loan amount you can afford, the payment, the total interest, and the remaining balance on an installment loan.
         </p>
       </li>
       <li>
@@ -27,13 +27,13 @@
 
   <introduction>
     <p>
-      In the previous section, we studied savings plans. In this section, we turn to payout annuities and conventional loans. These two financial concepts use the same formula: the present value of an annuity formula.
+      Savings plans build up to an amount in the future. Payout annuities and conventional loans run the other way: they start with a lump sum and draw it down, or pay it off, in equal payments. Both use the same formula: the present value of an annuity formula.
     </p>
     <p>
-      In a payout annuity, the account is opened with a lump sum, and money is withdrawn from the account at regular intervals.  The money remaining in the account earns interest.  After a fixed amount of time, the account will be empty. 
+      In a payout annuity, the account is opened with a lump sum, and money is withdrawn from the account at regular intervals. The money remaining in the account earns interest. After a fixed amount of time, the account will be empty. 
     </p>
     <p>
-      Conventional loans are also called amortized loans or installment loans. They are designed so that the payment amount remains the same over the life (term) of the loan. Examples include student loans, car loans, and home mortgages. The techniques we use to analyze these loans do not apply to payday loans, add-on loans, or other loan types where the interest is calculated up front.
+      Conventional loans are also called amortized loans or installment loans. They are designed so that the payment amount remains the same over the life (term) of the loan. Examples include student loans, car loans, and home mortgages. The techniques we use to analyze these loans do not apply to payday loans, add-on loans, or other loan types where the interest is calculated up front. We finish the section with a short look at credit cards.
     </p>
     <definition xml:id="def-payout-annuity-amortized-loan">
       <idx><h>annuities</h><h>payout</h></idx>
@@ -426,8 +426,7 @@
   <subsection>
     <title>Credit Cards</title>
       <p>
-        In this section we will also briefly cover credit cards.<idx>credit cards</idx>
-        Credit cards are useful to many people. They can be used to build a credit score, as a short-term loan, and as an alternative to physical cash. It is highly advisable to fully pay off a credit card each month because the interest rates are much higher than the conventional installment loans we discussed earlier. There can also be many expensive fees applied when carrying a balance. Because of these higher rates, it can be very easy to get into a lot of debt quickly.
+        Credit cards are useful to many people.<idx>credit cards</idx> They can be used to build a credit score, as a short-term loan, and as an alternative to physical cash. It is highly advisable to fully pay off a credit card each month because the interest rates are much higher than the conventional installment loans we discussed earlier. There can also be many expensive fees applied when carrying a balance. Because of these higher rates, it can be very easy to get into a lot of debt quickly.
       </p>
       <p>
         Credit cards are a common source of loan money, and therefore a common source of debt which must be repaid.  There are fewer and lower barriers to obtaining and using a credit card than there are to obtaining, for example, a mortgage.  As such, there are some drawbacks both in terms of typically higher interest rates, as well as some structural differences.

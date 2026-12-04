@@ -22,7 +22,7 @@
 
   <introduction>
     <p>
-      It costs to borrow money.  The <q>rent</q> one pays for the use of money is called the interest. The amount of money that is being borrowed or loaned is called the principal or present value.
+      It costs money to borrow money. The <q>rent</q> we pay for the use of someone else's money is called interest, and the amount borrowed or lent is called the principal, or present value. This section starts with simple interest, the most basic way to charge it, and then looks at discounted loans, where the lender takes the interest out up front.
     </p>
     <definition xml:id="def-interest-principal">
       <idx>interest</idx>
