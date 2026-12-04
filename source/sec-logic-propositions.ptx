@@ -12,22 +12,22 @@
 			</li>
 			<li>
 				<p>
-					Compose and interpret the negation of a statement.
+					Write and interpret negations, including negations of statements with <em>all</em>, <em>some</em>, and <em>no</em>.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use logical connectors (and/or) and conditional statements (if, then) in context.
+					Find the truth value of <em>and</em>, <em>or</em>, and <em>if, then</em> statements.
 				</p>
 			</li>
 			<li>
 				<p>
-					Evaluate the truth value of compound statements in context.
+					Decide whether an <em>or</em> is inclusive or exclusive.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use mathematical symbols for logical operations.
+					Recognize the common symbols for logical operators.
 				</p>
 			</li>
 		</ul>
@@ -35,7 +35,7 @@
 
 	<introduction>
 		<p>
-			Logic begins with statements (or propositions) that are either true or false. In this section we define propositions, see how to negate them, and combine them using the connectors <em>and</em>, <em>or</em>, and <em>if, then</em>. We end with the mathematical notation used throughout the rest of the chapter.
+			Logic begins with propositions: statements that are either true or false, with no wiggle room. We'll see how to negate them and how to combine them with <em>and</em>, <em>or</em>, and <em>if, then</em>, and we'll finish with the symbols the next three sections use as shorthand.
 		</p>
 	</introduction>
 

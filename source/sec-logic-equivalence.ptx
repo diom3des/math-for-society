@@ -7,24 +7,34 @@
 		<ul>
 			<li>
 				<p>
-					Determine whether statements are logically equivalent.
+					Use truth tables to decide whether two statements are logically equivalent.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use equivalent forms of the conditional interchangeably.
+					Rewrite a conditional as an <em>or</em> statement, and negate a conditional.
 				</p>
 			</li>
 			<li>
 				<p>
-					Show that statements are equivalent using truth tables.
+					Write the converse, inverse, and contrapositive of a conditional, and identify which are equivalent.
+				</p>
+			</li>
+			<li>
+				<p>
+					Interpret biconditional (<em>if and only if</em>) statements.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use De Morgan's laws to negate <em>and</em> and <em>or</em> statements.
 				</p>
 			</li>
 		</ul>
 	</objectives>
 	<introduction>
 		<p>
-			Two statements are logically equivalent if they have the same truth value in every possible situation. In other words, no matter the circumstances, both statements are either simultaneously true or simultaneously false. We write this relationship as <m>P \equiv Q</m>. It means that statements <m>P</m> and <m>Q</m> are interchangeable in logical arguments.
+			Two statements are logically equivalent when they always agree. Whenever one is true, so is the other, and whenever one is false, so is the other. When two statements <m>P</m> and <m>Q</m> are equivalent, we write <m>P \equiv Q</m>. This means we can swap one statement for the other in any logical argument. We'll use truth tables to check equivalences and find several ways to write a conditional, including its contrapositive. Then we'll meet the biconditional and finish with De Morgan's laws.
 		</p>
 		<definition xml:id="def-logic-equivalent">
 			<idx>logical equivalence</idx>

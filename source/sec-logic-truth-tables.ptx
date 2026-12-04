@@ -12,12 +12,17 @@
 			</li>
 			<li>
 				<p>
-					Use truth tables to find truth values of basic statements.
+					Build truth tables for <em>not</em>, <em>and</em>, <em>or</em>, and <em>if, then</em>.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use truth tables to find truth values of complex statements.
+					Build truth tables for compound statements, working from the inside of the parentheses out.
+				</p>
+			</li>
+			<li>
+				<p>
+					Find the number of rows a truth table needs, and build tables with three propositions.
 				</p>
 			</li>
 		</ul>
@@ -25,7 +30,7 @@
 
 	<introduction>
 		<p>
-			In the previous section, we decided whether compound statements were true by thinking through each case. A truth table organizes that work by listing every possible combination of truth values, so that we can find the truth value of even a complicated statement. In this section we build truth tables first for the basic connectors and then for more complex statements.
+			In <xref ref="sec-logic-propositions"/> we decided whether a compound statement was true by thinking through each case. A truth table does that work systematically: it lists every possible combination of truth values, so nothing gets missed, even in a complicated statement. We'll start with tables for the basic connectors, then build up to longer statements and statements with three propositions.
 		</p>
 	</introduction>
 <subsection>
