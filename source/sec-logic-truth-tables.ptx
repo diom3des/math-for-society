@@ -32,8 +32,17 @@
 	<title>Basic Truth Tables</title>
 	<introduction>
 		<p>
-			In logic, we can use a <term>truth table</term><idx>truth table</idx> to analyze a complex statement by summarizing all its possibilities and their <term>truth values</term><idx>truth value</idx> (true or false). To do this, we break the statement down into its smallest elements, the propositions. We can then see the outcome of the complex statement for all possible combinations of true and false for the propositions.
+			In logic, we can use a truth table to analyze a complex statement by summarizing all its possibilities and their truth values (true or false). To do this, we break the statement down into its smallest elements, the propositions. We can then see the outcome of the complex statement for all possible combinations of true and false for the propositions.
 		</p>
+		<definition xml:id="def-logic-truth-table">
+			<idx>truth table</idx>
+			<idx>truth value</idx>
+			<statement>
+				<p>
+					A <term>truth table</term> lists every possible combination of truth values for the propositions in a statement, along with the statement's resulting <term>truth value</term> (true or false) in each case.
+				</p>
+			</statement>
+		</definition>
 		<p>
 			For example, suppose we have the following two propositions:
 			<ul>
@@ -262,6 +271,7 @@
 			Each intermediate statement (and hence column) should require only a single logical operation to compute. This can be tedious for long problems but guards against error.
 		</p>
 		<example>
+			<title>Creating a Truth Table with a Negation</title>
 			<statement>
 			<p>
 				Create a truth table for the statement <m>A \lor (\neg B)</m>.
@@ -346,6 +356,7 @@
 		</solution>
 		</example>
 		<example xml:id="ex-logic-xor">
+			<title>Creating a Truth Table for the Exclusive <em>or</em></title>
 			<statement>
 				<p>
 					In <xref ref="sec-logic-propositions"/>, an offer of soup <em>or</em> salad meant one or the other, but not both. Let <m>A</m> be <q>You get soup</q> and <m>B</m> be <q>You get salad.</q> Create a truth table for the statement <m>(A \lor B) \land \neg(A \land B)</m>.
@@ -408,7 +419,20 @@
 		<p>
 			To create a truth table with three propositions we need eight rows to list all possible truth combinations. Each new proposition doubles the number of rows, so three propositions need <m>2^3 = 8</m> rows. First, we will determine the columns we need to get to our final statement. Next, we will fill in the first three columns using the same method as before. Start with half true, half false, then cut the pattern in half each time.
 		</p>
+		<fact xml:id="fact-logic-truth-table-rows">
+			<title>Number of Rows in a Truth Table</title>
+			<idx><h>truth table</h><h>number of rows</h></idx>
+			<statement>
+				<p>
+					Each proposition doubles the number of rows, so a truth table for <m>n</m> propositions has
+					<md>
+						\text{number of rows} = 2^n.
+					</md>
+				</p>
+			</statement>
+		</fact>
 		<example>
+			<title>Creating a Truth Table with Three Propositions</title>
 			<statement>
 				<p>
 					Create a truth table for the statement <m>A \land \neg(B \lor C)</m>.
@@ -586,6 +610,7 @@
 			As we saw above, TFF (<m>A=</m> T, <m>B=</m> F, and <m>C=</m> F) is the only scenario in which Anaheim will make the playoffs.
 		</p>
 		<example>
+			<title>Creating a Truth Table for a Conditional</title>
 			<statement>
 				<p>
 					Construct a truth table for the statement <m>(m \land\neg\,p)\rightarrow r</m>.
