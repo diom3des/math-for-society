@@ -35,9 +35,18 @@
 
 	<introduction>
 		<p>
-			A <term>logical argument</term><idx>argument</idx><idx><h>logical argument</h><see>argument</see></idx> is a claim that a set of propositions, called <term>premises</term>, supports a proposition called the <term>conclusion</term>.
+			A logical argument is a claim that a set of propositions, called premises, supports a proposition called the conclusion.
 			In this section we will look at inductive and deductive arguments and how to determine the strength, validity, and/or soundness of each. We will use truth tables as our primary tool for determining the validity of deductive arguments, but will also list several standard argument forms.
 		</p>
+		<definition xml:id="def-logic-argument">
+			<idx>argument</idx>
+			<idx><h>logical argument</h><see>argument</see></idx>
+			<statement>
+				<p>
+					A <term>logical argument</term> consists of a set of propositions, called <term>premises</term>, and a proposition, called the <term>conclusion</term>, that the premises are claimed to support.
+				</p>
+			</statement>
+		</definition>
 	</introduction>
 	<subsection>
 		<title>Inductive and Deductive Arguments</title>
@@ -51,6 +60,7 @@
 			</p>
 		</note>
 		<example>
+			<title>An Argument from Specific Instances</title>
 			<p>
 				Consider the following argument:
 			</p>
@@ -84,6 +94,7 @@
 			Now let's consider a different argument. As you read it, think about how it differs from the previous example.
 		</p>
 		<example>
+			<title>An Argument from a General Rule</title>
 			<p>
 				Argument:
 			</p>
@@ -117,7 +128,7 @@
 			We can determine whether an argument is inductive or deductive by looking at which part of the argument is general and which part is specific. In the first example, the premises were specific and the conclusion was more general. This is an example of an inductive argument. In the second example, it was the premises that were more general and the conclusion that was specific. This is an example of a deductive argument.
 		</p>
 		<p>
-			In general, an <term>inductive argument</term><idx><h>argument</h><h>inductive</h></idx><idx><h>inductive argument</h><see>argument, inductive</see></idx> uses a collection of <em>specific</em> examples (e.g., observations or data) as its premises and uses them to propose a <em>general</em> conclusion. This is shown in the image on the left below, where the argument moves from the narrow specific premises at the bottom up to the wide general conclusion at the top. A <term>deductive argument</term><idx><h>argument</h><h>deductive</h></idx><idx><h>deductive argument</h><see>argument, deductive</see></idx> uses a collection of <em>general statements</em> (e.g., definitions or rules) as its premises and uses them to propose a <em>specific conclusion</em>. This is shown in the image to the right below, where the argument moves from the wide general premises at the bottom to the narrow specific conclusion at the top.
+			In general, an inductive argument uses a collection of <em>specific</em> examples (e.g., observations or data) as its premises and uses them to propose a <em>general</em> conclusion. This is shown in the image on the left below, where the argument moves from the narrow specific premises at the bottom up to the wide general conclusion at the top. A deductive argument uses a collection of <em>general statements</em> (e.g., definitions or rules) as its premises and uses them to propose a <em>specific conclusion</em>. This is shown in the image to the right below, where the argument moves from the wide general premises at the bottom to the narrow specific conclusion at the top.
 		</p>
 		<sidebyside widths="40% 40%">
 			<image xml:id="img-inductive-argument">
@@ -153,7 +164,22 @@
 				</latex-image>
 			</image>
 		</sidebyside>
+		<definition xml:id="def-logic-inductive-deductive">
+			<idx><h>argument</h><h>inductive</h></idx>
+			<idx><h>inductive argument</h><see>argument, inductive</see></idx>
+			<idx><h>argument</h><h>deductive</h></idx>
+			<idx><h>deductive argument</h><see>argument, deductive</see></idx>
+			<statement>
+				<p>
+					An <term>inductive argument</term> claims only that its premises make its conclusion likely, not certain. Typically it reasons from specific examples, such as observations or data, to a general conclusion.
+				</p>
+				<p>
+					A <term>deductive argument</term> claims that its conclusion must be true if its premises are true. Typically it reasons from general statements, such as definitions or rules, to a specific conclusion.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Classifying Arguments</title>
 			<statement>
 			<p>
 				Rewrite the following arguments in a precise <q>premise, premise, conclusion</q> form, and determine whether the argument is inductive or deductive.
@@ -220,12 +246,21 @@
 	<subsection>
 		<title>Evaluating Arguments</title>
 		<p>
-			Inductive arguments cannot be proven. The best we can do is evaluate the <term>strength</term><idx><h>argument</h><h>strength of</h></idx> of the argument based on the evidence it provides.
+			Inductive arguments cannot be proven. The best we can do is evaluate the strength of the argument based on the evidence it provides.
 		</p> 
 		<p>
 			A strong inductive argument is one that is well supported by its premises, while a weak inductive argument is one whose premises do a poor job of supporting the conclusion. The strength of an inductive argument is subjective, because where one person sees a strong argument, another may see a weak argument. Additionally, the strength and truth of an argument are not necessarily related; it is possible to have a weak argument whose conclusion is true, and a strong argument whose conclusion is false.
 		</p>
+		<definition xml:id="def-logic-strength">
+			<idx><h>argument</h><h>strength of</h></idx>
+			<statement>
+				<p>
+					An inductive argument is <term>strong</term> if its premises give good support for its conclusion, and <term>weak</term> if they do not.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Judging the Strength of an Inductive Argument</title>
 			<statement>
 				<p>
 					Determine the strength of the inductive argument. 
@@ -243,9 +278,24 @@
 			</solution>
 		</example>
 		<p>
-			Deductive arguments, on the other hand, are evaluated by their validity and soundness. A deductive argument is <term>valid</term><idx><h>argument</h><h>valid</h></idx><idx><h>validity</h><see>argument, valid</see></idx> if its conclusion must be true whenever its premises are true; that is, the conclusion follows logically from the premises. A valid argument is <term>sound</term><idx><h>argument</h><h>sound</h></idx><idx><h>soundness</h><see>argument, sound</see></idx> if, in addition, its premises are actually true. An argument cannot be sound if it is not valid, even if the premises appear reasonable.
+			Deductive arguments, on the other hand, are evaluated by their validity and soundness. A deductive argument is valid if its conclusion must be true whenever its premises are true; that is, the conclusion follows logically from the premises. A valid argument is sound if, in addition, its premises are actually true. An argument cannot be sound if it is not valid, even if the premises appear reasonable.
 		</p>
+		<definition xml:id="def-logic-valid-sound">
+			<idx><h>argument</h><h>valid</h></idx>
+			<idx><h>validity</h><see>argument, valid</see></idx>
+			<idx><h>argument</h><h>sound</h></idx>
+			<idx><h>soundness</h><see>argument, sound</see></idx>
+			<statement>
+				<p>
+					A deductive argument is <term>valid</term> if its conclusion must be true whenever its premises are true.
+				</p>
+				<p>
+					A valid argument is <term>sound</term> if its premises are actually true.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Testing Validity and Soundness</title>
 			<statement>
 				<p>
 					Determine whether the following argument is valid and whether it is sound.
@@ -284,6 +334,7 @@
 				The advantage of this method is that it requires no knowledge of logical forms. However, it can be tedious for complicated problems, especially those requiring more than 2 or 3 propositions.
 			</p>
 			<example>
+				<title>Proving an Argument Valid</title>
 				<statement>
 					<p>
 						Suppose each of the following statements is true:
@@ -363,6 +414,7 @@
 				Here is an example requiring three propositions.
 			</p>
 			<example>
+				<title>An Argument with Three Propositions</title>
 				<statement>
 					<p>
 						Suppose each of the following statements is true:
@@ -503,7 +555,7 @@
 				</solution>
 			</example>
 			<assemblage xml:id="assemblage-logic-tabular-proof">
-				<title>Summary: Tabular Method</title>
+				<title>Testing Validity with a Truth Table</title>
 				<p>
 					To test the validity of an argument (i.e., prove or disprove it):
 					<ol>
@@ -518,6 +570,7 @@
 				Even one instance where the premises are true and the conclusion is false invalidates an argument. It does not matter if there is another row in the table where the premises are true and the conclusion is true. The next example illustrates an invalid argument.
 			</p>
 			<example xml:id="ex-logic-invalid-argument-table">
+				<title>Showing an Argument Is Invalid</title>
 				<statement>
 					<p>
 						Evaluate the validity of the following argument.
@@ -662,10 +715,32 @@
 				</solution>
 			</example>
 			<p>
-				<xref ref="ex-logic-invalid-argument-table"/> is invalid because it commits the fallacy of <term>denying the antecedent</term><idx><h>fallacy</h><h>denying the antecedent</h></idx><idx><h>denying the antecedent</h><see>fallacy, denying the antecedent</see></idx> (or <term>fallacy of the inverse</term><idx><h>fallacy of the inverse</h><see>fallacy, denying the antecedent</see></idx>), which is based on the mistaken assumption that a conditional and its inverse are equivalent, as described in <xref ref="fact-logic-equivalence-contrapositive"/>.
-				Even with the premises being true, the economy could still improve for reasons completely unrelated to tax cuts and retail sales. A closely related mistake is <term>affirming the consequent</term><idx><h>fallacy</h><h>affirming the consequent</h></idx><idx><h>affirming the consequent</h><see>fallacy, affirming the consequent</see></idx> (or the <term>fallacy of the converse</term><idx><h>fallacy of the converse</h><see>fallacy, affirming the consequent</see></idx>): reasoning from <m>p \to q</m> and <m>q</m> to the conclusion <m>p</m>. This assumes that a conditional and its converse are equivalent, which they are not. For example, <q>If it rained, then the grass is wet. The grass is wet. Therefore, it rained.</q> is invalid, since a sprinkler could have watered the grass.
+				<xref ref="ex-logic-invalid-argument-table"/> is invalid because it commits the fallacy of denying the antecedent (or fallacy of the inverse), which is based on the mistaken assumption that a conditional and its inverse are equivalent, as described in <xref ref="fact-logic-equivalence-contrapositive"/>.
+				Even with the premises being true, the economy could still improve for reasons completely unrelated to tax cuts and retail sales. A closely related mistake is affirming the consequent (or the fallacy of the converse): reasoning from <m>p \to q</m> and <m>q</m> to the conclusion <m>p</m>. This assumes that a conditional and its converse are equivalent, which they are not. For example, <q>If it rained, then the grass is wet. The grass is wet. Therefore, it rained.</q> is invalid, since a sprinkler could have watered the grass.
 				If you are interested in learning more about common logical fallacies, consider reading the next section of this chapter, <xref ref="sec-logic-fallacies"/>.
 			</p>
+			<fact xml:id="fact-logic-denying-antecedent">
+				<title>Denying the Antecedent</title>
+				<idx><h>fallacy</h><h>denying the antecedent</h></idx>
+				<idx><h>denying the antecedent</h><see>fallacy, denying the antecedent</see></idx>
+				<idx><h>fallacy of the inverse</h><see>fallacy, denying the antecedent</see></idx>
+				<statement>
+					<p>
+						If the conditional <m>p \to q</m> is true and <m>\lnot p</m> is true, then <m>\lnot q</m> need not be true. An argument of the form <m>p \to q</m>, <m>\lnot p</m>, therefore <m>\lnot q</m>, is invalid.
+					</p>
+				</statement>
+			</fact>
+			<fact xml:id="fact-logic-affirming-consequent">
+				<title>Affirming the Consequent</title>
+				<idx><h>fallacy</h><h>affirming the consequent</h></idx>
+				<idx><h>affirming the consequent</h><see>fallacy, affirming the consequent</see></idx>
+				<idx><h>fallacy of the converse</h><see>fallacy, affirming the consequent</see></idx>
+				<statement>
+					<p>
+						If the conditional <m>p \to q</m> is true and <m>q</m> is true, then <m>p</m> need not be true. An argument of the form <m>p \to q</m>, <m>q</m>, therefore <m>p</m>, is invalid.
+					</p>
+				</statement>
+			</fact>
 	</subsection>
 	<subsection>
 		<title>Forms of Valid Arguments (Optional)</title>
@@ -706,6 +781,7 @@
 				</statement>
 			</fact>
 			<example>
+				<title>An Argument by Detachment</title>
 				<blockquote>
 					<p>
 						If you bought bread, then you went to the store. You bought bread. Therefore, you went to the store.
@@ -749,6 +825,7 @@
 				Notice that the second premise and the conclusion look like the contrapositive of the first premise, <m>\neg q \to \neg p</m>, but they have been detached. Think of the law of contraposition as a combination of the law of detachment and the fact that the contrapositive is logically equivalent to the original statement.
 			</p>
 			<example>
+				<title>An Argument by Contraposition</title>
 				<blockquote>
 					<p>
 						If I drop my phone into the swimming pool, my phone will be ruined. My phone isn't ruined. Therefore, I didn't drop my phone into the swimming pool.
@@ -791,6 +868,7 @@
 				</statement>
 			</fact>
 			<example>
+				<title>A Chain of Conditionals</title>
 				<blockquote>
 					<p>
 						If Hayley commits a reckless foul, she will receive a yellow card. If Hayley receives a yellow card, she will be suspended for the next match. Therefore, if Hayley commits a reckless foul, she will be suspended for the next match.
