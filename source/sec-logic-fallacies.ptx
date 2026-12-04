@@ -20,8 +20,16 @@
       In the previous section, we saw that logical arguments are invalid when the premises are not sufficient to guarantee the conclusion. Even if an argument is valid, it may be unsound if the premises are not true. There are other ways that a logical argument may be invalid or unsound. One of the more common ways this can occur is if the argument is a fallacy.
     </p>
     <p>
-      A <term>fallacy</term><idx>fallacy</idx> is a type of argument that appears valid but uses a logical error to persuade or deceive. Fallacious arguments are especially common in advertising and politics, so it is important as informed citizens to recognize when we are being presented with a fallacious argument and to not be persuaded by it.
-    </p> 
+      A fallacy is a type of argument that appears valid but uses a logical error to persuade or deceive. Fallacious arguments are especially common in advertising and politics, so it is important as informed citizens to recognize when we are being presented with a fallacious argument and to not be persuaded by it.
+    </p>
+    <definition xml:id="def-logic-fallacy">
+      <idx>fallacy</idx>
+      <statement>
+        <p>
+          A <term>fallacy</term> is an argument that relies on faulty reasoning, even though it may appear convincing.
+        </p>
+      </statement>
+    </definition>
   </introduction>
 
   <subsection xml:id="subsec-logical-fallacies">
@@ -30,13 +38,27 @@
       <p>
         There are many logical fallacies, and some go by more than one name. Below we introduce a few of the more common fallacies that you will be asked to recognize by name, but there are many others.
       </p>
+      <assemblage xml:id="assemblage-logic-six-fallacies">
+        <title>Six Common Fallacies</title>
+        <p>
+          <ul>
+            <li><p><xref ref="subsubsec-logic-fallacy-personal-attack" text="custom">Personal attack</xref>: attacks the person instead of the argument.</p></li>
+            <li><p><xref ref="subsubsec-logic-fallacy-ignorance" text="custom">Appeal to ignorance</xref>: treats a lack of proof as proof of the opposite.</p></li>
+            <li><p><xref ref="subsubsec-logic-fallacy-authority" text="custom">Appeal to authority</xref>: rests a claim on who said it, not on the evidence.</p></li>
+            <li><p><xref ref="subsubsec-logic-fallacy-false-dilemma" text="custom">False dilemma</xref>: offers two choices when there are more.</p></li>
+            <li><p><xref ref="subsubsec-logic-fallacy-straw-man" text="custom">Straw man</xref>: distorts an opponent's argument to make it easier to attack.</p></li>
+            <li><p><xref ref="subsubsec-logic-fallacy-post-hoc" text="custom">Post hoc</xref>: assumes that because one thing came first, it caused the other.</p></li>
+          </ul>
+        </p>
+      </assemblage>
     </introduction>   
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-personal-attack">
       <title>Personal Attack (<foreign>Ad Hominem</foreign>)</title>
         <p>
           A <term>personal attack</term><idx><h>fallacy</h><h>personal attack</h></idx><idx><h>personal attack</h><see>fallacy, personal attack</see></idx><idx><h>ad hominem</h><see>fallacy, personal attack</see></idx> argument attacks the person making the argument while ignoring the argument itself. A personal attack is not the same as an insult; rather, it claims there is something wrong with the person or group in order to cast doubt on their character and discredit their argument.
         </p>
         <example>
+          <title>Dismissing a Claim by Age</title>
           <p>
             <q>Jane says that whales are fish, but she's only in the second grade so she can't be right.</q>
           </p>
@@ -45,6 +67,7 @@
           </p>
         </example>
         <example>
+          <title>An Insult That Isn't a Personal Attack</title>
           <p>
             <q>Jane says that whales are fish, but everyone knows that they're really mammals. She's so stupid.</q>
           </p>
@@ -53,6 +76,7 @@
           </p>
         </example>
         <example>
+          <title>Dismissing an Opinion by Background</title>
           <p>
             <q>Mr. Smith is a college dropout, so his stance on education reform cannot be trusted.</q> 
           </p>
@@ -61,12 +85,13 @@
           </p>
         </example> 
     </subsubsection>
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-ignorance">
       <title>Appeal to Ignorance</title> 
       <p>
         An <term>appeal to ignorance</term><idx><h>fallacy</h><h>appeal to ignorance</h></idx><idx><h>appeal to ignorance</h><see>fallacy, appeal to ignorance</see></idx> argument assumes a claim is true because it hasn't been proven false, or false because it hasn't been proven true.
       </p>
       <example>
+        <title>No Proof Against It</title>
         <p>
           <q>Nobody has proven that photo isn't of Bigfoot, so it must be Bigfoot.</q>
         </p>
@@ -75,12 +100,13 @@
         </p>
       </example>  
     </subsubsection>
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-authority">
       <title>Appeal to Authority</title>
       <p>
         An <term>appeal to authority</term><idx><h>fallacy</h><h>appeal to authority</h></idx><idx><h>appeal to authority</h><see>fallacy, appeal to authority</see></idx> argument attempts to use the authority of a person to prove a claim. An authority could be an expert such as a doctor or scholar, or someone who is admired like a celebrity or sports figure. While an authority can provide strength to an argument, problems can occur when the person's opinion is not shared by other experts, or when the authority is irrelevant to the claim.
       </p>
       <example>
+        <title>An Authority Against Expert Opinion</title>
         <p>
           <q>A diet high in bacon can be healthy; Dr. Atkins said so.</q>
         </p>
@@ -89,6 +115,7 @@
         </p>
       </example>
       <example>
+        <title>A Celebrity Endorsement</title>
         <p>
           <q>A famous tennis player says this protein powder helped her recover faster, so it must work.</q>
         </p>
@@ -97,12 +124,13 @@
         </p>
       </example>
     </subsubsection>
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-false-dilemma">
       <title>False Dilemma</title>
       <p>
         A <term>false dilemma</term><idx><h>fallacy</h><h>false dilemma</h></idx><idx><h>false dilemma</h><see>fallacy, false dilemma</see></idx> argument falsely frames an argument as an <q>either/or</q> choice without allowing for additional options. 
       </p>
       <example>
+        <title>Ignoring Other Options</title>
         <p>
           <q>Either those lights in the sky were an airplane or aliens. There are no airplanes scheduled for tonight, so it must be aliens.</q>
         </p>
@@ -111,12 +139,13 @@
         </p> 
       </example>
     </subsubsection>
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-straw-man">
       <title>Straw Man</title>
       <p>
         A <term>straw man</term><idx><h>fallacy</h><h>straw man</h></idx><idx><h>straw man</h><see>fallacy, straw man</see></idx> argument involves misrepresenting an opponent's argument in an oversimplified, distorted, and less favorable way to make it easier to attack. 
       </p>
       <example>
+        <title>Distorting a Proposal</title>
         <p>
           <q>Senator Khouri has proposed reducing military spending by 10%. Apparently, she wants to leave us defenseless against attacks by terrorists.</q>
         </p>
@@ -125,12 +154,13 @@
         </p> 
       </example>
     </subsubsection>
-    <subsubsection>
+    <subsubsection xml:id="subsubsec-logic-fallacy-post-hoc">
       <title>Post Hoc</title>
       <p>
         A <term>post hoc</term><idx><h>fallacy</h><h>post hoc</h></idx><idx><h>post hoc</h><see>fallacy, post hoc</see></idx> argument (short for <foreign>post hoc ergo propter hoc</foreign>, <q>after this, therefore because of this</q>) claims that because two things happened sequentially, the first must have <em>caused</em> the second.
       </p>
       <example>
+        <title>A Sequence Mistaken for a Cause</title>
         <p>
           <q>Every morning the rooster crows just before dawn. It must be his crow that makes the sun rise.</q>
         </p>
@@ -139,6 +169,7 @@
         </p>
       </example>
       <example>
+        <title>A Lucky Shirt</title>
         <p>
           <q>Today I wore a red shirt and my football team won! I need to wear a red shirt every time they play to make sure they keep winning.</q>
         </p>
@@ -147,14 +178,21 @@
         </p>
       </example>
     </subsubsection>
-    <conclusion>
+    <subsubsection xml:id="subsubsec-logic-fallacy-overlap">
+      <title>When Fallacies Overlap</title>
       <p>
         Sometimes there may be more than one fallacy that seems reasonable. Consider this argument: <q>Emma Watson says she's a feminist, but she posed for these racy pictures. I'm a feminist and no self-respecting feminist would do that.</q> Could this be a personal attack, saying that Emma Watson has no self-respect? Could it be appealing to authority because the person making the argument claims to be a feminist? Could it be a false dilemma because the argument assumes that a woman must choose between being a feminist and posing for revealing photos?
       </p>
+      <assemblage xml:id="assemblage-logic-fallacy-overlap-tip">
+        <title>Tip</title>
+        <p>
+          A single argument can fit more than one fallacy.
+        </p>
+      </assemblage>
       <p>
         We have described just six of the many types of logical fallacies. Once you learn to recognize these you will also likely become aware of many others. There are many lists of logical fallacies online.
       </p>
-    </conclusion>
+    </subsubsection>
   </subsection>
   <exercises>
     <title>Exercises</title>
