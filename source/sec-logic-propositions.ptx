@@ -416,7 +416,7 @@
 			<idx>consequent</idx>
 			<statement>
 				<p>
-					A <term>conditional statement</term> has the form <em>if</em> <m>p</m>, <em>then</em> <m>q</m>. The proposition <m>p</m> that follows <em>if</em> is the <term>hypothesis</term> (or <term>antecedent</term>), and the proposition <m>q</m> that follows <em>then</em> is the <term>conclusion</term> (or <term>consequent</term>).
+					A <term>conditional statement</term> has the form if <m>p</m>, then <m>q</m>. The proposition <m>p</m> that follows <q>if</q> is the <term>hypothesis</term> (or <term>antecedent</term>), and the proposition <m>q</m> that follows <q>then</q> is the <term>conclusion</term> (or <term>consequent</term>).
 				</p>
 			</statement>
 		</definition>
