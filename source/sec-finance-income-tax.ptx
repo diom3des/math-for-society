@@ -3,7 +3,9 @@
 <section xml:id="sec-finance-income-tax" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Income Taxes</title>
 
-  <!-- This section is almost entirely unchanged from PCC source, apart from light edits for consistency. -->
+  <!-- Adapted from PCC (Lee et al.). Changes: corrections and updated dated facts,
+       original graphics (tax buckets, flowchart), definition boxes, and example titles.
+       Exercises are from PCC. See git log for details. -->
 
   <objectives>
       <ul>
