@@ -42,11 +42,21 @@
 	<subsection>
 		<title>Propositions</title>
 		<p>  
-			The basic building block of symbolic logic is the <term>proposition</term> or <term>statement</term>.
-			A <term>proposition</term><idx>proposition</idx> is a declarative sentence that can be meaningfully classified as either true or false. Such statements are unlike everyday sentences, which can be questions, commands, or expressions with unclear meanings. 
+			The basic building block of symbolic logic is the proposition or statement.
+			A proposition is a declarative sentence that can be meaningfully classified as either true or false. Such statements are unlike everyday sentences, which can be questions, commands, or expressions with unclear meanings. 
 			Propositions are used in symbolic logic because they remove any vagueness or implied meanings that might confuse the application of logical principles.
 		</p>
+		<definition xml:id="def-logic-proposition">
+			<idx>proposition</idx>
+			<idx>statement</idx>
+			<statement>
+				<p>
+					A <term>proposition</term> (or <term>statement</term>) is a sentence that is either true or false, but not both.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Identifying Propositions</title>
 			<statement>
 			<p>
 				Which of the following are propositions?
@@ -88,9 +98,18 @@
 		<title>Negation: <em>not</em></title>
 		<introduction>
 			<p>
-				One way to change a proposition is to use its <term>negation</term><idx>negation</idx>, or opposite meaning. The word <q><term>not</term></q> is often used to negate a statement.
+				One way to change a proposition is to use its negation, or opposite meaning. The word <q><term>not</term></q> is often used to negate a statement.
 			</p>
+			<definition xml:id="def-logic-negation">
+				<idx>negation</idx>
+				<statement>
+					<p>
+						The <term>negation</term> of a proposition is a proposition with the opposite truth value: when the original is true, its negation is false, and when the original is false, its negation is true.
+					</p>
+				</statement>
+			</definition>
 			<example>
+				<title>Writing Negations</title>
 				<statement>
 				<p>
 					Write the negation of the following propositions.
@@ -156,6 +175,7 @@
 				It only takes one counterexample to negate an all-or-nothing statement, and the phrases <alert>some do</alert> and <alert>some don't</alert> are often used for this purpose. The same concept applies to similar words like everyone, nobody, always, and never.
 			</p>
 			<example>
+				<title>Negating Quantified Statements</title>
 				<statement>
 				<p>
 					Write two different negations of each statement.
@@ -206,6 +226,7 @@
 				In the media and in ballot measures we often see multiple negations and it can be confusing to figure out what a statement means.
 			</p>
 			<example>
+				<title>Interpreting a Double Negation</title>
 				<statement>
 				<p>
 					Read the statement and determine the outcome of a yes vote.
@@ -221,6 +242,7 @@
 				</solution>
 			</example>
 			<example>
+				<title>Interpreting a Triple Negation</title>
 				<statement>
 				<p>
 					Read the statement and determine the outcome on mandatory minimum sentencing.
@@ -240,12 +262,22 @@
 	<subsection>
 		<title>Logical Connectors: <em>and</em> and <em>or</em></title>
 		<p>
-			When we use the word <q><term>and</term></q> between two propositions, it connects them to create a new statement that is also a proposition. For example, if you said <q>To finish this project, I need a screwdriver <alert>and</alert> a wrench,</q> then you are expressing the need for both tools. For an <q>and</q> statement to be true, the connected propositions must both be true. If even one proposition is false (for instance, you didn't need a wrench), then the entire connected statement is false.
+			When we use the word <q>and</q> between two propositions, it connects them to create a new statement that is also a proposition. For example, if you said <q>To finish this project, I need a screwdriver <alert>and</alert> a wrench,</q> then you are expressing the need for both tools. For an <q>and</q> statement to be true, the connected propositions must both be true. If even one proposition is false (for instance, you didn't need a wrench), then the entire connected statement is false.
 		</p>
 		<p>
-			The word <q><term>or</term></q> between two propositions similarly connects the propositions to create a new statement. In this case, if you said <q>To finish this project, I need a screwdriver <alert>or</alert> a wrench,</q> then you are expressing the need for one of the tools (but probably not both). For an <q>or</q> statement to be true, at least one of the propositions must be true (or both could be true).
+			The word <q>or</q> between two propositions similarly connects the propositions to create a new statement. In this case, if you said <q>To finish this project, I need a screwdriver <alert>or</alert> a wrench,</q> then you are expressing the need for one of the tools (but probably not both). For an <q>or</q> statement to be true, at least one of the propositions must be true (or both could be true).
 		</p>
+		<definition xml:id="def-logic-and-or">
+			<idx><h>logical connector</h><h>and</h></idx>
+			<idx><h>logical connector</h><h>or</h></idx>
+			<statement>
+				<p>
+					A compound statement joining two propositions with <term>and</term> is true only when both propositions are true. A compound statement joining them with <term>or</term> is true when at least one of the propositions is true.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Finding Truth Values of <em>and</em> and <em>or</em> Statements</title>
 			<statement>
 			<p>
 				Determine whether each compound statement is true or false.
@@ -321,11 +353,21 @@
 			</solution>
 		</example>
 		<p>
-			In English we often mean for <em>or</em> to be <term>exclusive</term><idx>exclusive or</idx>: one or the other, but not both. 
+			In English we often mean for <em>or</em> to be exclusive: one or the other, but not both. 
 			For example, when you order at a restaurant and are offered a soup <em>or</em> salad with your meal, you understand the <q>or</q> to be exclusive: you may choose a salad or a soup with your meal, but not both.
-			In math, however, <em>or</em> is usually <term>inclusive</term><idx>inclusive or</idx>: one or the other, or both. The thing we are including or excluding is the <q>both</q> option.
+			In math, however, <em>or</em> is usually inclusive: one or the other, or both. The thing we are including or excluding is the <q>both</q> option.
 		</p>
+		<definition xml:id="def-logic-inclusive-exclusive-or">
+			<idx>inclusive or</idx>
+			<idx>exclusive or</idx>
+			<statement>
+				<p>
+					An <term>inclusive or</term> is true when one or both of the propositions are true. An <term>exclusive or</term> is true when exactly one of the propositions is true, but not both.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Deciding Whether <em>or</em> Is Inclusive or Exclusive</title>
 			<statement>
 			<p>
 				Determine whether each <em>or</em> statement is inclusive or exclusive.
@@ -363,9 +405,21 @@
 	<subsection>
 		<title>Conditional Statements: <em>if, then</em></title>
 		<p>
-			A <term>conditional</term><idx>conditional statement</idx> statement connects two propositions using <em>if, then</em>. An example of a conditional statement is <q><em>If</em> it is raining, <em>then</em> we'll go to the mall.</q>
-			The first part of the statement following <q><em>if</em></q> is called the <term>hypothesis</term><idx>hypothesis</idx> or the <term>antecedent</term><idx>antecedent</idx>. The second part following <q><em>then</em></q> is called the <term>conclusion</term><idx><h>conclusion</h><h>of a conditional</h></idx> or the <term>consequent</term><idx>consequent</idx>.
+			A conditional statement connects two propositions using <em>if, then</em>. An example of a conditional statement is <q><em>If</em> it is raining, <em>then</em> we'll go to the mall.</q>
+			The first part of the statement following <q><em>if</em></q> is called the hypothesis or the antecedent. The second part following <q><em>then</em></q> is called the conclusion or the consequent.
 		</p>
+		<definition xml:id="def-logic-conditional">
+			<idx>conditional statement</idx>
+			<idx>hypothesis</idx>
+			<idx>antecedent</idx>
+			<idx><h>conclusion</h><h>of a conditional</h></idx>
+			<idx>consequent</idx>
+			<statement>
+				<p>
+					A <term>conditional statement</term> has the form <em>if</em> <m>p</m>, <em>then</em> <m>q</m>. The proposition <m>p</m> that follows <em>if</em> is the <term>hypothesis</term> (or <term>antecedent</term>), and the proposition <m>q</m> that follows <em>then</em> is the <term>conclusion</term> (or <term>consequent</term>).
+				</p>
+			</statement>
+		</definition>
 		<p>
 			The statement, <q>It is raining,</q> may be true or false for any given day. If the hypothesis is true, then we will follow the course of action and go to the mall. If the hypothesis is false, though, we haven't said anything about what we will or won't do.
 		</p>
@@ -439,7 +493,17 @@
 		<p>
 			If the hypothesis (the <q>if</q> part) is false, we cannot say that the statement is a lie, so the result of the third and fourth rows is true. Notice that we are using a double negation in this explanation.
 		</p>
+		<fact xml:id="fact-logic-conditional-false">
+			<title>When a Conditional Is False</title>
+			<idx><h>conditional statement</h><h>truth value</h></idx>
+			<statement>
+				<p>
+					A conditional statement is false only when its hypothesis is true and its conclusion is false. Otherwise it is true.
+				</p>
+			</statement>
+		</fact>
 		<example>
+			<title>Finding Truth Values of Conditionals</title>
 			<statement>
 			<p>
 				Determine whether each conditional statement is true or false.
