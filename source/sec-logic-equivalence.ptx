@@ -24,17 +24,27 @@
 	</objectives>
 	<introduction>
 		<p>
-			Two statements are <term>logically equivalent</term><idx>logical equivalence</idx> if they have the same truth value in every possible situation. In other words, no matter the circumstances, both statements are either simultaneously true or simultaneously false. We write this relationship as <m>P \equiv Q</m>. It means that statements <m>P</m> and <m>Q</m> are interchangeable in logical arguments.
+			Two statements are logically equivalent if they have the same truth value in every possible situation. In other words, no matter the circumstances, both statements are either simultaneously true or simultaneously false. We write this relationship as <m>P \equiv Q</m>. It means that statements <m>P</m> and <m>Q</m> are interchangeable in logical arguments.
 		</p>
+		<definition xml:id="def-logic-equivalent">
+			<idx>logical equivalence</idx>
+			<statement>
+				<p>
+					Two statements are <term>logically equivalent</term> if they have the same truth value in every possible situation, that is, if their columns in a truth table match in every row.
+				</p>
+			</statement>
+		</definition>
 	</introduction>
 	<subsection xml:id="subsec-logic-conditional-equivalence">
 		<title>Logical Equivalence and the Conditional</title>
 		<p>
 			It may seem counterintuitive at first, but the conditional statement <em>if</em> <m>p</m>, <em>then</em> <m>q</m> <m>(p \to q)</m> can be written using negation and an OR statement. To be precise,
 		</p>
-		<fact>
+		<fact xml:id="fact-logic-conditional-or">
+			<title>A Conditional as an <em>or</em> Statement</title>
 			<statement>
 				<p>
+					A conditional statement is equivalent to the statement that its hypothesis is false or its conclusion is true:
 					<md>
 						p \to q \equiv \neg p \lor q.
 					</md>
@@ -46,6 +56,7 @@
 			(For a review of the conditional, see <xref text="global" ref="subsubsec-conditional-truth-table"/>.)
 		</p>
 		<example>
+			<title>An Everyday <em>or</em> Form</title>
 			<p>
 				You are told, <q>If the cookie contains nuts, then Alex cannot eat it.</q> With some thought, you should see that this is equivalent to saying, <q>Either the cookie does not contain nuts, or Alex cannot eat it.</q>
 			</p>
@@ -54,6 +65,7 @@
 			While verbal examples such as the one above illustrate our intuitive understanding that two statements are equivalent, equivalence is definitively demonstrated with a truth table. One advantage of a truth table is that the result can be shown independently of a problem's specific details.
 		</p>
 		<example>
+			<title>Verifying an Equivalence with a Truth Table</title>
 			<statement>
 				<p>
 					Use a truth table to show that <m>p \to q \equiv \neg p \lor q</m>.
@@ -108,10 +120,12 @@
 		<p>
 			The negation of a conditional also has an equivalent form written using AND. That is,
 		</p>
-		<fact>
+		<fact xml:id="fact-logic-negation-conditional">
+			<title>Negation of a Conditional</title>
 			<idx><h>negation</h><h>of a conditional</h></idx>
 			<statement>
 				<p>
+					The negation of a conditional statement is equivalent to the statement that its hypothesis is true and its conclusion is false:
 					<md>
 						\neg(p \to q) \equiv p \land \neg q.
 					</md>
@@ -122,6 +136,7 @@
 			You can demonstrate this equivalence using a truth table, much like the previous example; try it in <xref ref="exer-logic-equivalence-negation"/>. The intuitive sense of the above logical statement is illustrated by the following example.
 		</p>
 		<example>
+			<title>Negating a Conditional</title>
 			<statement>
 				<p>
 					Consider the statement <q>If you park here, then you will get a ticket.</q> What set of conditions would prove this statement false?
@@ -162,34 +177,42 @@
 		<p>
 			<em>And</em> and <em>or</em> statements can have their propositions reversed without affecting the truth value of the statement. If you need to buy beans <em>and</em> eggs, that's the same as buying eggs <em>and</em> beans. The order does matter for a conditional statement, however. Sometimes during an argument, an <em>if, then</em> statement will be reversed or combined with <em>not</em> in different ways. There are names for these combinations, and it is helpful to look at which statements are equivalent to each other. Here are the names for the different combinations of <em>if, then</em> and <em>not</em> statements.
 		</p>
-		<p>
-			<ul>
-				<li>
-					<p>
-						<term>Original Conditional</term>: <m>p\to q</m> (<em>if</em> <m>p</m>, <em>then</em> <m>q</m>)
-					</p>
-				</li>
-				<li>
-					<p>
-						<term>Converse</term><idx>converse</idx>: <m>q\to p</m> (<em>if</em> <m>q</m>, <em>then</em> <m>p</m>)
-					</p>
-				</li>
-				<li>
-					<p>
-						<term>Inverse</term><idx>inverse</idx>: <m>\neg p\to \neg q</m> (<em>if not</em> <m>p</m>, <em>then not</em> <m>q</m>)
-					</p>
-				</li>
-				<li>
-					<p>
-						<term>Contrapositive</term><idx>contrapositive</idx>: <m>\neg q\to \neg p</m> (<em>if not</em> <m>q</m>, <em>then not</em> <m>p</m>)
-					</p>
-				</li>
-			</ul>
-		</p>
+		<definition xml:id="def-logic-converse-inverse-contrapositive">
+			<idx>converse</idx>
+			<idx>inverse</idx>
+			<idx>contrapositive</idx>
+			<statement>
+				<p>
+					<ul>
+						<li>
+							<p>
+								Original Conditional: <m>p\to q</m> (if <m>p</m>, then <m>q</m>)
+							</p>
+						</li>
+						<li>
+							<p>
+								<term>Converse</term>: <m>q\to p</m> (if <m>q</m>, then <m>p</m>)
+							</p>
+						</li>
+						<li>
+							<p>
+								<term>Inverse</term>: <m>\neg p\to \neg q</m> (if not <m>p</m>, then not <m>q</m>)
+							</p>
+						</li>
+						<li>
+							<p>
+								<term>Contrapositive</term>: <m>\neg q\to \neg p</m> (if not <m>q</m>, then not <m>p</m>)
+							</p>
+						</li>
+					</ul>
+				</p>
+			</statement>
+		</definition>
 		<p>
 			The meaning of each of these forms is examined in the following example.
 		</p>
 		<example>
+			<title>Writing the Converse, Inverse, and Contrapositive</title>
 			<statement>
 			<p>
 				Assume this original conditional statement is true: <q>If you take your dog to the park, they will be happy.</q> Write the converse, inverse, and contrapositive of the original statement and determine which are equivalent to each other.
@@ -239,6 +262,7 @@
 			</statement>
 		</fact>
 		<example>
+			<title>Verifying the Contrapositive with a Truth Table</title>
 			<statement>
 				<p>
 					Use a truth table to demonstrate the equivalence of a conditional statement and its contrapositive, and the equivalence of its converse and inverse. That is, verify that
@@ -314,7 +338,7 @@
 		<title>The Biconditional</title>
 		<p>
 			In everyday life, we often have a stronger meaning in mind when we use a conditional statement. Consider the statement <q>If you submit your timesheet today, then you will be paid next Friday.</q> What the payroll representative really means is <q>If you submit your timesheet today, then you will be paid next Friday, and if you don't submit your timesheet today, then you won't be paid next Friday.</q>
-			Let <m>t</m> be <q>You submit your timesheet today,</q> and let <m>p</m> be <q>You will be paid next Friday.</q> The conditional <em>if</em> <m>t</m>, <em>then</em> <m>p</m> also includes the (unspoken!) inverse: <em>if not</em> <m>t</m>, <em>then not</em> <m>p</m>. Because the inverse is equivalent to the converse (<xref ref="fact-logic-equivalence-contrapositive"/>), this is the same as <em>if</em> <m>p</m>, <em>then</em> <m>t</m>. A more compact way to express this statement is <q>You will be paid next Friday if and only if you submit your timesheet today.</q> A statement of this form is called a <term>biconditional</term>.
+			Let <m>t</m> be <q>You submit your timesheet today,</q> and let <m>p</m> be <q>You will be paid next Friday.</q> The conditional <em>if</em> <m>t</m>, <em>then</em> <m>p</m> also includes the (unspoken!) inverse: <em>if not</em> <m>t</m>, <em>then not</em> <m>p</m>. Because the inverse is equivalent to the converse (<xref ref="fact-logic-equivalence-contrapositive"/>), this is the same as <em>if</em> <m>p</m>, <em>then</em> <m>t</m>. A more compact way to express this statement is <q>You will be paid next Friday if and only if you submit your timesheet today.</q> A statement of this form is called a biconditional.
 		</p>
 		<sidebyside widths="60% 34%" margins="0% 0%" valign="middle">
 			<p>
@@ -349,21 +373,17 @@
 				</row>
 			</tabular>
 		</sidebyside>
-		<assemblage xml:id="assemblage-logic-biconditional">
-			<title>Biconditional</title>
+		<definition xml:id="def-logic-biconditional">
 			<idx>biconditional</idx>
-			<p>
-				A biconditional is a logical conditional statement in which the antecedent and consequent are interchangeable.
-			</p>
-			<p>
-				A biconditional is written as 
-				<md>
-					p \leftrightarrow q
-				</md>
-			and is read as <q><m>p</m> if and only if <m>q</m>.</q><idx>if and only if</idx>
-			</p>
-		</assemblage>
+			<idx>if and only if</idx>
+			<statement>
+				<p>
+					A <term>biconditional</term> is a statement of the form <m>p</m> if and only if <m>q</m>, written <m>p \leftrightarrow q</m>. It means both if <m>p</m>, then <m>q</m>, and if <m>q</m>, then <m>p</m>.
+				</p>
+			</statement>
+		</definition>
 		<example>
+			<title>Interpreting a Biconditional</title>
 			<statement>
 			<p>
 				Suppose this statement is true: <q>The garbage truck comes down my street if and only if it is Thursday morning.</q> Which of the following statements could be true?
@@ -413,6 +433,7 @@
 			The biconditional can also appear in larger truth tables like those in <xref ref="sec-logic-truth-tables"/>, as the next example shows.
 		</p>
 		<example>
+			<title>Creating a Truth Table with a Biconditional</title>
 			<statement>
 				<p>
 					Create a truth table for the statement <m>(A\lor B)\leftrightarrow \neg C</m>.
