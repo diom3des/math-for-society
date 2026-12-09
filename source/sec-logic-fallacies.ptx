@@ -3,13 +3,23 @@
 <section xml:id="sec-logic-fallacies" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Logical Fallacies</title>
 
-  <!-- This section is basically PCC's work with a few edits. -->
+  <!-- This section is basically PCC's work with a few edits; intro and objectives revised. -->
 
   <objectives>
     <ul>
       <li>
         <p>
-          Identify common logical fallacies and their use in arguments.
+          Explain what makes an argument a fallacy.
+        </p>
+      </li>
+      <li>
+        <p>
+          Identify six common fallacies by name: personal attack, appeal to ignorance, appeal to authority, false dilemma, straw man, and post hoc.
+        </p>
+      </li>
+      <li>
+        <p>
+          Recognize when a single argument fits more than one fallacy.
         </p>
       </li>
     </ul>
@@ -17,10 +27,10 @@
 
   <introduction>
     <p>
-      In the previous section, we saw that logical arguments are invalid when the premises are not sufficient to guarantee the conclusion. Even if an argument is valid, it may be unsound if the premises are not true. There are other ways that a logical argument may be invalid or unsound. One of the more common ways this can occur is if the argument is a fallacy.
+      In <xref ref="sec-logic-arguments"/> we saw two ways an argument can go wrong. It is invalid if its premises don't guarantee its conclusion, and it is unsound if one of its premises is false. A fallacy is an argument built on faulty reasoning that can still sound convincing. We've already met two of them: denying the antecedent and affirming the consequent.
     </p>
     <p>
-      A fallacy is a type of argument that appears valid but uses a logical error to persuade or deceive. Fallacious arguments are especially common in advertising and politics, so it is important as informed citizens to recognize when we are being presented with a fallacious argument and to not be persuaded by it.
+      Fallacies show up all the time in advertising and politics, often on purpose, so learning to spot them makes us harder to fool. We'll look at six common fallacies, then see how a single argument can commit more than one.
     </p>
     <definition xml:id="def-logic-fallacy">
       <idx>fallacy</idx>

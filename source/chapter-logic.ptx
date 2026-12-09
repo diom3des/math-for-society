@@ -12,32 +12,27 @@
 		<ul>
 			<li>
 				<p>
-					Evaluate the truth of logical statements using symbolic logic and truth tables.
+					Identify propositions, write negations, and find the truth value of <em>and</em>, <em>or</em>, and <em>if, then</em> statements.
 				</p>
 			</li>
 			<li>
 				<p>
-					Translate between symbolic logic and natural language.
+					Translate between English and symbols, and build truth tables for compound statements.
 				</p>
 			</li>
 			<li>
 				<p>
-					Determine whether two statements are logically equivalent.
+					Decide whether two statements are logically equivalent, and negate compound statements.
 				</p>
 			</li>
 			<li>
 				<p>
-					Distinguish between deductive and inductive arguments.
+					Distinguish inductive from deductive arguments, and decide whether a deductive argument is valid and sound.
 				</p>
 			</li>
 			<li>
 				<p>
-					Determine the validity and soundness of a deductive argument.
-				</p>
-			</li>
-			<li>
-				<p>
-					Identify common logical fallacies and their use in arguments.
+					Identify six common logical fallacies by name.
 				</p>
 			</li>
 		</ul>
