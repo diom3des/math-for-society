@@ -7,27 +7,32 @@
 		<ul>
 			<li>
 				<p>
-					Understand the structure of logical arguments by identifying the premise(s) and conclusion.
+					Identify the premises and conclusion of an argument.
 				</p>
 			</li>
 			<li>
 				<p>
-					Translate between symbolic logic and natural language.
+					Distinguish between inductive and deductive arguments.
 				</p>
 			</li>
 			<li>
 				<p>
-					Distinguish between deductive and inductive arguments.
+					Judge the strength of an inductive argument.
 				</p>
 			</li>
 			<li>
 				<p>
-					Determine the validity and soundness of a deductive argument.
+					Decide whether a deductive argument is valid and whether it is sound.
 				</p>
 			</li>
 			<li>
 				<p>
-					Recognize valid logical forms.
+					Use a truth table to test whether an argument is valid, and recognize denying the antecedent and affirming the consequent as invalid forms.
+				</p>
+			</li>
+			<li>
+				<p>
+					Recognize common valid argument forms (optional).
 				</p>
 			</li>
 		</ul>
@@ -35,8 +40,10 @@
 
 	<introduction>
 		<p>
-			A logical argument is a claim that a set of propositions, called premises, supports a proposition called the conclusion.
-			In this section we will look at inductive and deductive arguments and how to determine the strength, validity, and/or soundness of each. We will use truth tables as our primary tool for determining the validity of deductive arguments, but will also list several standard argument forms.
+			Every argument tries to convince us of something. It offers reasons, called premises, in support of a final claim, called the conclusion.
+		</p>
+		<p>
+			Not all arguments work the same way. An inductive argument uses evidence to make its conclusion likely, so we ask how strong it is. A deductive argument claims its conclusion must follow, so we ask whether it is valid and whether it is sound. We'll test validity with truth tables, then finish with a few common argument forms we can recognize without one.
 		</p>
 		<definition xml:id="def-logic-argument">
 			<idx>argument</idx>
