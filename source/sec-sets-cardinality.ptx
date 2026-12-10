@@ -7,19 +7,27 @@
 		<ul>
 			<li>
 				<p>
-					Use the inclusion-exclusion rule to count the number of elements in the union of two sets.
+					Use a two-set Venn diagram to find the number of elements in each region.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use a Venn diagram to find the number of elements in each region of a three-set problem.
+					Use the inclusion-exclusion rule to count the elements in the union of two sets, and recognize when sets are mutually exclusive.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use a three-set Venn diagram to find the number of elements in each region, including a missing count.
 				</p>
 			</li>
 		</ul>
 	</objectives>
 	<introduction>
 		<p>
-			Counting is a core idea in mathematics, practiced since the dawn of history. Finite sets, with a specific number of distinct elements, are essential to this process. When dealing with two or three sets, we need to track elements that occur in multiple sets. Set operations<mdash/>intersections, unions, and complements<mdash/>are crucial tools for solving these counting problems.
+			In <xref ref="sec-sets-set-operations"/> we used sets to sort objects into groups. Often we don't need the elements themselves, just how many there are. A survey might tell us how many people drink coffee and how many drink tea without listing anyone's name. The tricky part is overlap: a person who drinks both shouldn't be counted twice.
+		</p>
+		<p>
+			We'll start with two sets, where a Venn diagram and the inclusion-exclusion rule keep the overlap straight. Then we'll move to three sets, where the same ideas work but there are more regions to track.
 		</p>
 	</introduction>
 	<subsection>

@@ -12,47 +12,37 @@
 		<ul>
 			<li>
 				<p>
-					Perform basic set operations (union, intersection, and complement).
+					Describe sets in set notation, find unions, intersections, and complements, and draw Venn diagrams.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use the inclusion-exclusion rule (also called the addition law) to count the number of elements in the union of two sets.
+					Use Venn diagrams and the inclusion-exclusion rule to count elements in problems with two or three sets.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use a Venn diagram to solve counting problems involving three sets.
+					Use the addition and multiplication rules and tree diagrams to count outcomes.
 				</p>
 			</li>
 			<li>
 				<p>
-					Identify and use counting techniques such as the addition rule, multiplication rule, combinations, and permutations to count the number of outcomes in an event.
+					Use factorials, permutations, and combinations, and combine counting rules to solve problems.
 				</p>
 			</li>
 			<li>
 				<p>
-					Compute basic probabilities as a ratio of the number of outcomes in an event to the total number of outcomes possible.
+					Find theoretical probabilities, using the general addition rule, the complement rule, and counting rules.
 				</p>
 			</li>
 			<li>
 				<p>
-					Illustrate, compute, and interpret conditional probabilities, including Bayesian problems.
+					Find conditional probabilities, test for independence, and use tree diagrams and Bayes' theorem.
 				</p>
 			</li>
 			<li>
 				<p>
-					Distinguish between mutually exclusive and independent events.
-				</p>
-			</li>
-			<li>
-				<p>
-					Solve counting problems using combined methods.
-				</p>
-			</li>
-			<li>
-				<p>
-					Construct a probability model and compute its expected value.
+					Build a probability model, find its expected value, and decide whether a game is fair.
 				</p>
 			</li>
 		</ul>

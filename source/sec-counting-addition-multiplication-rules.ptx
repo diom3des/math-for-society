@@ -7,12 +7,17 @@
 		<ul>
 			<li>
 				<p>
-					Apply the addition rule to counting problems.
+					Use the addition rule when the things being counted fall into separate cases that don't overlap.
 				</p>
 			</li>
 			<li>
 				<p>
-					Apply the multiplication rule to counting problems.
+					Use the multiplication rule when a task happens in steps.
+				</p>
+			</li>
+			<li>
+				<p>
+					Draw a tree diagram to count the outcomes of a multi-step process, including one where later choices depend on earlier ones.
 				</p>
 			</li>
 		</ul>
@@ -20,13 +25,16 @@
 
 	<introduction>
 		<p>
-			In the previous section, we explored the art of counting by examining the number of elements in finite sets. Building on that foundation, particularly the inclusion-exclusion rule, we now introduce our first result: the addition rule. Following our discussion of the addition rule, we will further expand our counting techniques by introducing and applying another foundational tool, the multiplication rule.
+			In <xref ref="sec-sets-cardinality"/> we used the inclusion-exclusion rule so that we wouldn't count the overlap between two sets twice. When the things we're counting fall into cases that don't overlap, the rule gets simpler: we just add. This is the addition rule.
+		</p>
+		<p>
+			Many counting problems involve steps instead of cases, like choosing a pair of pants and then a shirt. For these we'll use the multiplication rule. We'll also draw tree diagrams, which show why the rule works and handle problems where it doesn't apply.
 		</p>
 	</introduction>
 	<subsection>
 		<title>The Addition Rule</title>
 		<p>
-			The <term>addition rule</term> is a reformulation of the <xref text="custom" ref="fact-sets-inclusion-exclusion-rule">inclusion-exclusion rule</xref> for <xref text="custom" ref="def-mutually-exclusive">mutually exclusive</xref> sets.
+			The addition rule is a reformulation of the <xref text="custom" ref="fact-sets-inclusion-exclusion-rule">inclusion-exclusion rule</xref> for <xref text="custom" ref="def-mutually-exclusive">mutually exclusive</xref> sets.
 		</p>
 		<principle xml:id="principle-counting-rule-addition-informal">
 			<title>Addition Rule</title>
@@ -62,7 +70,7 @@
 	<subsection xml:id="subsec-counting-multiplication">
 		<title>The Multiplication Rule</title>
 		<p>
-			Some processes have two or more steps, rather than cases, each of which can happen in several different ways. To determine the total number of ways a multi-step process can occur, we use a new rule called the <term>multiplication rule</term>.
+			Some processes have two or more steps, rather than cases, each of which can happen in several different ways. To determine the total number of ways a multi-step process can occur, we use a new rule called the multiplication rule.
 		</p>
 		<principle xml:id="principle-counting-rule-multiplication">
 			<title>Multiplication Rule</title>
@@ -120,7 +128,7 @@
 			</solution>
 		</example>
 		<p>
-			Both examples above can be represented using a <term>tree diagram</term>. Tree diagrams are helpful tools for visualizing the multiplication rule and solving multi-step problems. They work well when each step in a process leads to a set of possible outcomes. However, when a process involves many steps or numerous options at each stage, tree diagrams can become cumbersome to create and use.
+			Both examples above can be represented using a tree diagram. Tree diagrams are helpful tools for visualizing the multiplication rule and solving multi-step problems. They work well when each step in a process leads to a set of possible outcomes. However, when a process involves many steps or numerous options at each stage, tree diagrams can become cumbersome to create and use.
 		</p>
 		<definition xml:id="def-tree-diagram">
 			<idx>tree diagram</idx>

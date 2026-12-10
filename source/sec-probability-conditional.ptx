@@ -4,40 +4,60 @@
 	<title>Conditional Probability and Independent Events</title>
 
 	<objectives>
-			<ul>
-				<li>
-					<p>
-						Identify independent and dependent events.
-					</p>
-				</li>
-				<li>
-					<p>
-						Compute and interpret conditional probabilities.
-					</p>
-				</li>
-				<li>
-					<p>
-						Calculate probabilities using tree diagrams, including <q>Bayesian</q> problems.
-					</p>
-				</li>
-			</ul>
+		<ul>
+			<li>
+				<p>
+					Decide from the context whether two events are independent or dependent.
+				</p>
+			</li>
+			<li>
+				<p>
+					Find conditional probabilities from a list of outcomes, a table, or the formula.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use the general multiplication rule to find the probability that two events both happen.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use the test of independence to decide whether two events are independent.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use a tree diagram to find probabilities in a multi-stage experiment.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use Bayes' theorem to find a <q>backwards</q> conditional probability.
+				</p>
+			</li>
+		</ul>
 	</objectives>
 	<introduction>
 		<p>
-			In the previous section, we explored how calculating probabilities can become more complex when dealing with multiple events. In this section, we turn our attention to how the probability of an event can change when additional information becomes available. Sometimes, we calculate the probability of an event based solely on the overall sample space. Other times, we calculate the probability of an event given that another event has already occurred. Understanding which approach to use is essential for analyzing dependent and independent events.
+			New information can change a probability. The chance that a randomly chosen person has the flu is fairly low, but if we learn that the person has a fever, the chance goes up. A probability that takes extra information like this into account is called a conditional probability.
+		</p>
+		<p>
+			We'll start by deciding when one event changes the probability of another, and when it doesn't. Then we'll find conditional probabilities, use them to find the probability that two events both happen, and organize the work with tree diagrams. We'll finish with Bayes' theorem, which lets us work backwards from a result to its likely cause.
 		</p>
 	</introduction>
 	<subsection xml:id="subsec-probability-conditional-independence">
 		<title>Independence</title>
 		<p>
-			Sometimes, knowing about one event can change the probability of another. When the occurrence of one event changes the probability of another, the events are called <term>dependent</term><idx>dependent events</idx><idx><h>probability</h><h>dependence</h></idx>. When knowledge about one event makes no difference in the probability of another event happening, the events are called <term>independent</term>.
+			Sometimes, knowing about one event can change the probability of another. When the occurrence of one event changes the probability of another, the events are called dependent. When knowledge about one event makes no difference in the probability of another event happening, the events are called independent.
 		</p>
 		<definition xml:id="def-independent">
 			<idx><h>independent events</h></idx>
 			<idx><h>probability</h><h>independence</h></idx>
+			<idx>dependent events</idx>
+			<idx><h>probability</h><h>dependence</h></idx>
 			<statement>
 				<p>
-					Two events, <m>A</m> and <m>B</m>, are called <term>independent</term> if the occurrence of <m>A</m> has no influence on the probability of <m>B</m>.
+					Two events, <m>A</m> and <m>B</m>, are called <term>independent</term> if the occurrence of <m>A</m> has no influence on the probability of <m>B</m>. Otherwise, they are called <term>dependent</term>.
 				</p>
 			</statement>
 		</definition>
@@ -91,22 +111,22 @@
 					<ol marker="a)">
 						<li>
 							<p>
-								Does knowing if the first flip was heads or tails change the probability that the third flip will be heads? Coins do not have memories. Anything we know about the first flip has no effect on what happens on the third flip, so <m>A</m> and <m>B</m> are <term>independent</term>.
+								Does knowing if the first flip was heads or tails change the probability that the third flip will be heads? Coins do not have memories. Anything we know about the first flip has no effect on what happens on the third flip, so <m>A</m> and <m>B</m> are independent.
 							</p>
 						</li>
 						<li>
 							<p>
-								This experiment is different from the previous one. Knowing that the first flip came up heads does have an effect on whether all three flips come up heads. After all, if <m>A</m> did not happen, then <m>B</m> cannot possibly happen either. Therefore, <m>A</m> and <m>B</m> are <term>dependent</term>.
+								This experiment is different from the previous one. Knowing that the first flip came up heads does have an effect on whether all three flips come up heads. After all, if <m>A</m> did not happen, then <m>B</m> cannot possibly happen either. Therefore, <m>A</m> and <m>B</m> are dependent.
 							</p>
 						</li>
 						<li>
 							<p>
-								Since we are replacing the marbles after we draw them, the probability of getting a white marble on the first draw and on the second draw is the same: <m>\frac{1}{3}</m>. What happens on the first draw does not affect the probability of getting a white marble on the second draw. Because of this, <m>A</m> and <m>B</m> are <term>independent</term>.
+								Since we are replacing the marbles after we draw them, the probability of getting a white marble on the first draw and on the second draw is the same: <m>\frac{1}{3}</m>. What happens on the first draw does not affect the probability of getting a white marble on the second draw. Because of this, <m>A</m> and <m>B</m> are independent.
 							</p>
 						</li>
 						<li>
 							<p>
-								In our final question, we are again drawing marbles, but this time what happens on the first draw does make a difference. Since we do not replace the marbles we draw, if <m>A</m> does not happen (we draw red), there are two marbles left: 1 red and 1 white. So <m>P(B) = \frac{1}{2}</m>. However, if <m>A</m> does happen (we draw a white), then there are two marbles left, both of which are red. So <m>P(B) = 0</m>. Since <m>P(B)</m> changes depending on whether <m>A</m> happens or not, <m>A</m> and <m>B</m> are <term>dependent</term>.
+								In our final question, we are again drawing marbles, but this time what happens on the first draw does make a difference. Since we do not replace the marbles we draw, if <m>A</m> does not happen (we draw red), there are two marbles left: 1 red and 1 white. So <m>P(B) = \frac{1}{2}</m>. However, if <m>A</m> does happen (we draw a white), then there are two marbles left, both of which are red. So <m>P(B) = 0</m>. Since <m>P(B)</m> changes depending on whether <m>A</m> happens or not, <m>A</m> and <m>B</m> are dependent.
 							</p>
 						</li>
 					</ol>
@@ -117,7 +137,7 @@
 	<subsection xml:id="subsec-probability-conditional-formula">
 		<title>Conditional Probability</title>
 		<p>
-			As we saw above, the probability of one event can change depending on the occurrence of another. Because these probabilities can be different, we need a way to denote the probability of one event given that another has occurred. This is called the <term>conditional probability</term> of the first event, given that the second event happens. The formal definition is given below.
+			As we saw above, the probability of one event can change depending on the occurrence of another. Because these probabilities can be different, we need a way to denote the probability of one event given that another has occurred. This is called the conditional probability of the first event, given that the second event happens. The formal definition is given below.
 		</p>
 		<definition xml:id="def-conditional-probability">
 			<idx>conditional probability</idx>

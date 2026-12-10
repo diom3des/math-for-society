@@ -4,28 +4,33 @@
 	<title>Expected Value</title>
 
 	<objectives>
-			<ul>
-				<li>
-					<p>
-						Make a probability model.
-					</p>
-				</li>
-				<li>
-					<p>
-						Calculate the expected value for a probability model.
-					</p>
-				</li>
-				<li>
-					<p>
-						Determine whether a game is fair.
-					</p>
-				</li>
-			</ul>
+		<ul>
+			<li>
+				<p>
+					Make a probability model: a table of outcomes and their probabilities.
+				</p>
+			</li>
+			<li>
+				<p>
+					Calculate the expected value of a probability model, and interpret it as a long-run average.
+				</p>
+			</li>
+			<li>
+				<p>
+					Find expected net winnings, and decide whether a game is fair.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use expected value in other settings, such as insurance.
+				</p>
+			</li>
+		</ul>
 	</objectives>
 
 	<introduction>
 		<p>
-			Expected value is one of the most useful ideas in probability. It has many applications, from insurance policies to making financial decisions, and it's a topic that the casinos and government agencies that run gambling operations and lotteries may hope most people never learn about!
+			Expected value is one of the most useful ideas in probability. It has many applications, from insurance policies to making financial decisions, and it's a topic that the casinos and government agencies that run gambling operations and lotteries may hope most people never learn about! We'll build a probability model for a simple game, use it to find the game's expected value, and see how to tell whether a game is fair.
 		</p>
 	</introduction>
 

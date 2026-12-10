@@ -7,22 +7,27 @@
 		<ul>
 			<li>
 				<p>
-					Use set notation and understand the empty set.
+					Describe a set in roster and set-builder notation, and use the symbols for <q>is an element of</q>.
 				</p>
 			</li>
 			<li>
 				<p>
-					Determine the universal set for a given context.
+					Decide whether one set is a subset of another and whether two sets are equal.
 				</p>
 			</li>
 			<li>
 				<p>
-					Perform basic set operations (union, intersection, and complement).
+					Recognize the empty set, and choose a universal set for a given context.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use Venn diagrams and set notation to illustrate the intersection, union, and complements of sets.
+					Find the union, intersection, and complement of sets.
+				</p>
+			</li>
+			<li>
+				<p>
+					Draw Venn diagrams and shade the regions for unions, intersections, and complements.
 				</p>
 			</li>
 		</ul>
@@ -30,11 +35,11 @@
 
 	<introduction>
 		<p>
-			The idea of a <term>set</term> allows us to treat a group of distinct objects as a single entity. For example, we could use <m>S</m> to represent the four seasons: spring, summer, fall, and winter.  That is,
+			The idea of a set lets us treat a group of distinct objects as a single thing. For example, we could use <m>S</m> to represent the four seasons: spring, summer, fall, and winter.  That is,
 			<md>
 				S = \left\{\text{spring, summer, fall, winter} \right\}.
 			</md>
-			By classifying items as groups (sets), we can also investigate relationships between groups, or consider overlap between groups when counting items.
+			Once we sort items into sets, we can compare groups and see where they overlap, which will matter when we start counting in <xref ref="sec-sets-cardinality"/>. We'll start with the notation for sets, then combine sets using union, intersection, and complement, and picture the results with Venn diagrams.
 		</p>
 		<definition>
 			<statement>
@@ -154,7 +159,7 @@
 			</p>
 		</example>
 		<p>
-			It is possible to have a set with nothing in it. This set is called the <term>null set</term><idx><h>null set</h><see>empty set</see></idx> or <term>empty set</term>. It is like going to the grocery store to buy your favorite foods and realizing you left your wallet at home. 
+			It is possible to have a set with nothing in it. This set is called the <term>null set</term><idx><h>null set</h><see>empty set</see></idx> or empty set. It is like going to the grocery store to buy your favorite foods and realizing you left your wallet at home. 
 			You walk away with an empty bag. The set of items that you bought at the grocery store would be written in set notation as <m>\emptyset</m>. The empty set is a subset of every set.
 		</p>
 		<definition>
@@ -165,7 +170,7 @@
 			</statement>
 		</definition>
 		<p>
-			In applications of sets, the elements that may be considered are often limited to some context, or <term>universe of discourse</term><idx><h>universe of discourse</h><see>universal set</see></idx>. This context is called the <term>universal set</term> and is the set containing every possible element of the described context. Every set is thus a subset of the universal set.
+			In applications of sets, the elements that may be considered are often limited to some context, or <term>universe of discourse</term><idx><h>universe of discourse</h><see>universal set</see></idx>. This context is called the universal set and is the set containing every possible element of the described context. Every set is thus a subset of the universal set.
 		</p>
 		<p>
 			When represented visually, the universal set is often illustrated by a rectangle labeled with a capital letter <m>U</m>. Subsets of the universal set are usually illustrated with circles for simplicity, but other shapes can be used. The visual representation of sets is further discussed in <xref text="title" ref="subsec-sets-venn-diagrams"/>.
@@ -269,7 +274,7 @@
 			Suppose you and your roommate decide to have a house party, and you each invite your circle, or set, of friends. When you combine your two sets of friends, you discover that you have some friends in common.
 		</p>
 		<p>
-			The set of friends that you have in common is called the <term>intersection</term>. The intersection of two sets contains only the elements that are in both sets. An element must be in both set <m>A</m> <alert>and</alert> set <m>B</m> to be in their intersection.
+			The set of friends that you have in common is called the intersection. The intersection of two sets contains only the elements that are in both sets. An element must be in both set <m>A</m> <alert>and</alert> set <m>B</m> to be in their intersection.
 		</p>
 		<definition xml:id="def-intersection">
 	  	<idx>intersection</idx>
@@ -284,7 +289,7 @@
 	  	</statement>
 	  </definition>
 		<p>
-			The set of all friends that you and your roommate have invited is called the <term>union</term>. The union of two sets contains all the elements contained in either set (or both). To be in the union of set <m>A</m> and set <m>B</m>, an element must be contained in just set <m>A</m>, just set <m>B</m>, <alert>or</alert> in the intersection of sets <m>A</m> and <m>B</m>. Notice that in this case the <q>or</q> is <alert>inclusive</alert>.
+			The set of all friends that you and your roommate have invited is called the union. The union of two sets contains all the elements contained in either set (or both). To be in the union of set <m>A</m> and set <m>B</m>, an element must be contained in just set <m>A</m>, just set <m>B</m>, <alert>or</alert> in the intersection of sets <m>A</m> and <m>B</m>. Notice that in this case the <q>or</q> is <alert>inclusive</alert>.
 		</p>
 		<definition xml:id="def-union">
 	  	<idx>union</idx>
@@ -299,7 +304,7 @@
 	  	</statement>
 	  </definition>
 		<p>
-			What about the people who were <em>not</em> invited to the party and showed up anyway? They are not elements of your set of invited friends. Nor are they elements of your roommate's set of invited friends. These uninvited party crashers are in the <term>complement</term> of the set of all invited friends. The complement of a set <m>A</m> contains everything that is <em>not</em> in the set <m>A</m>. To be in the complement of set <m>A</m>, an element <alert>cannot</alert> be in set <m>A</m>, but it will be an element of the universal set.
+			What about the people who were <em>not</em> invited to the party and showed up anyway? They are not elements of your set of invited friends. Nor are they elements of your roommate's set of invited friends. These uninvited party crashers are in the complement of the set of all invited friends. The complement of a set <m>A</m> contains everything that is <em>not</em> in the set <m>A</m>. To be in the complement of set <m>A</m>, an element <alert>cannot</alert> be in set <m>A</m>, but it will be an element of the universal set.
 		</p>
 		<definition xml:id="def-complement">
   		<idx>complement</idx>
@@ -366,14 +371,14 @@
 	<subsection xml:id="subsec-sets-venn-diagrams">
 		<title>Venn Diagrams</title>
 		<p>
-			<term>Venn diagrams</term> are used to illustrate the relationships between two or more sets. To create a Venn diagram, start by drawing a rectangle to represent the universal set. Next draw and label overlapping circles to represent each of your sets. Most often there will be two or three sets illustrated in a Venn diagram. Finally, if elements are given, fill in each region with its corresponding elements. Venn diagrams are also a great way to illustrate intersections, unions, and complements of sets, as shown below.
+			Venn diagrams are used to illustrate the relationships between two or more sets. To create a Venn diagram, start by drawing a rectangle to represent the universal set. Next draw and label overlapping circles to represent each of your sets. Most often there will be two or three sets illustrated in a Venn diagram. Finally, if elements are given, fill in each region with its corresponding elements. Venn diagrams are also a great way to illustrate intersections, unions, and complements of sets, as shown below.
 		</p>
 		<definition xml:id="def-venn-diagram">
 	  	<idx>Venn diagram</idx>
 	  	<idx><h>sets</h><h>Venn diagram</h></idx>
 	  	<statement>
 	  		<p>
-					A <term>Venn diagram</term> is a picture used to represent sets and their relationships.  Each set is represented by a circle, with the area inside the circle representing the elements that are in the set.  The entire diagram is enclosed in a rectangle representing the set of all possible elements, called the <term>universal set</term>.
+					A <term>Venn diagram</term> is a picture used to represent sets and their relationships.  Each set is represented by a circle, with the area inside the circle representing the elements that are in the set.  The entire diagram is enclosed in a rectangle representing the set of all possible elements, called the universal set.
 				</p>
 	  	</statement>
 	  </definition>

@@ -7,12 +7,22 @@
 		<ul>
 			<li>
 				<p>
-					Use permutations to solve counting problems.
+					Compute factorials, and use them to count the ways to arrange a whole group.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use combinations to solve counting problems.
+					Use permutations to count arrangements when order matters.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use combinations to count selections when order doesn't matter.
+				</p>
+			</li>
+			<li>
+				<p>
+					Combine counting rules to solve problems, including ones that ask for <q>at least</q> some number.
 				</p>
 			</li>
 		</ul>
@@ -20,13 +30,16 @@
 
 	<introduction>
 		<p>
-			In this section, we build on the multiplication rule discussed in the previous section. We start with factorials, which establish the mathematical foundation for the second topic: permutations. Permutations are in turn the building blocks of combinations.
+			The multiplication rule from <xref ref="sec-counting-addition-multiplication-rules"/> works for any task that happens in steps. One kind of task comes up so often that it gets its own tools: choosing items from a group without putting any back. Arranging collectibles on a shelf, awarding prizes in a race, and inviting friends to a movie all work this way.
+		</p>
+		<p>
+			We'll start with factorials, which count the ways to arrange a whole group. Permutations count arrangements of part of a group when order matters, and combinations count selections when it doesn't. We'll finish by mixing these tools with the rules from <xref ref="sec-counting-addition-multiplication-rules"/>.
 		</p>
 	</introduction>
 	<subsection xml:id="subsec-counting-factorial">
 		<title>Factorials</title>
 		<p>
-			The following example shows how the <term>factorial</term> is a special case of the <xref ref="principle-counting-rule-multiplication" text="custom">multiplication rule</xref>.
+			The following example shows how the factorial is a special case of the <xref ref="principle-counting-rule-multiplication" text="custom">multiplication rule</xref>.
 		</p>
 		<example xml:id="ex-counting-factorial-dolls">
 			<title>Arranging Items</title>
@@ -137,7 +150,7 @@
 			</solution>
 		</example>
 		<p>
-			While the solution to the above problem started off looking like a factorial, <m>10 \times 9 \times 8</m>, it stopped after 8 because we didn't need to order the remaining seven runners in this race. In general, when we need to count the number of ways to order or arrange <m>r</m> items chosen from <m>n</m> possible items, we are using a <term>permutation</term>.
+			While the solution to the above problem started off looking like a factorial, <m>10 \times 9 \times 8</m>, it stopped after 8 because we didn't need to order the remaining seven runners in this race. In general, when we need to count the number of ways to order or arrange <m>r</m> items chosen from <m>n</m> possible items, we are using a permutation.
 		</p>
 		<definition xml:id="def-permutation-in-words">
 			<statement>
