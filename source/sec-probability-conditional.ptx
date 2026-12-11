@@ -832,7 +832,88 @@
 	<subsection xml:id="subsec-probability-conditional-bayes">
 		<title>Bayesian Probability</title>
 		<p>
-			Tree diagrams provide a powerful visual tool for working with conditional probabilities, particularly when events occur in sequence. In multi-stage experiments, tree diagrams clearly illustrate the probability of outcomes at each stage, given what happened in previous stages. However, as we saw in the last example, sometimes we need to find conditional probabilities that run <q>backwards</q> through the diagram<mdash/>asking about earlier events given later ones. For these situations, we use Bayes' theorem, developed by Thomas Bayes, a British mathematician and Presbyterian minister. The theorem, named in his honor after his death, is presented below for the special case where the sample space is split into two cases, an event <m>A</m> and its complement.
+			Tree diagrams provide a powerful visual tool for working with conditional probabilities, particularly when events occur in sequence. In multi-stage experiments, tree diagrams clearly illustrate the probability of outcomes at each stage, given what happened in previous stages. However, as we saw in <xref ref="ex-conditional-probability-tree-2"/>, sometimes we need to find conditional probabilities that run <q>backwards</q> through the diagram<mdash/>asking about earlier events given later ones. The next example is another problem of this type.
+		</p>
+		<example xml:id="ex-conditional-bayes-voters">
+			<title>Voter Turnout by Age</title>
+			<statement>
+				<p>
+					In a certain county, 35% of registered voters are under 40. In a recent local election, 48% of registered voters under 40 voted, compared with 71% of those 40 and older.
+					<ol marker="a)">
+						<li><p>What is the probability that a randomly selected registered voter voted?</p></li>
+						<li><p>A registered voter who voted is chosen at random. What is the probability that this voter is under 40?</p></li>
+					</ol>
+				</p>
+			</statement>
+			<solution>
+				<p>
+					Let <m>Y =</m> <q>the voter is under 40</q> and <m>V =</m> <q>the voter voted.</q> Then <m>Y^C</m> is <q>the voter is 40 or older,</q> and <m>V^C</m> is <q>the voter did not vote.</q> In the tree diagram below, the number at the end of each path is the product of the probabilities along that path.
+				</p>
+				<figure xml:id="fig-conditional-bayes-voters-tree">
+					<caption>Tree diagram</caption>
+					<image xml:id="img-conditional-bayes-voters-tree" width="60%">
+						<shortdescription>
+							A tree with two branches from the root. The top branch is labeled Y, for under 40, with probability 0.35. The bottom branch is labeled Y complement, for 40 or older, with probability 0.65. The Y node has two children: V with probability 0.48 and V complement with probability 0.52. The Y complement node has two children: V with probability 0.71 and V complement with probability 0.29. The path products are 0.168 for Y and V, 0.182 for Y and V complement, 0.4615 for Y complement and V, and 0.1885 for Y complement and V complement.
+						</shortdescription>
+						<latex-image>
+							\begin{tikzpicture}[
+								grow=right,
+								level distance=2.0cm,
+								level 1/.style={sibling distance=2.cm},
+								level 2/.style={sibling distance=1.2cm},
+								edge from parent/.style={draw},
+								every node/.style={font=\figfont},
+								edge label/.style={midway, auto, font=\footnotesize},
+								parent anchor=east,
+								child anchor=west
+							]
+								% Root node; children are listed bottom to top
+								\node {}
+										child {node {$\comp{Y}$}
+												child {node[label=right:{$0.1885$}] {$\comp{V}$} edge from parent node[edge label, below] {$0.29$}}
+												child {node[label=right:{$0.4615$}] {$V$} edge from parent node[edge label, above] {$0.71$}}
+												edge from parent node[edge label, below] {$0.65$}
+										}
+										child {node {$Y$}
+												child {node[label=right:{$0.182$}] {$\comp{V}$} edge from parent node[edge label, below] {$0.52$}}
+												child {node[label=right:{$0.168$}] {$V$} edge from parent node[edge label, above] {$0.48$}}
+												edge from parent node[edge label, above] {$0.35$}
+										};
+							\end{tikzpicture}
+						</latex-image>
+					</image>
+				</figure>
+				<p>
+					<ol marker="a)">
+						<li>
+							<p>
+								A voter can vote in two ways: by being under 40 and voting, or by being 40 or older and voting. These are two different paths through the tree, so we add their probabilities:
+								<md>
+									<mrow>P(V) \amp= P(Y\cap V) + P(Y^C\cap V)</mrow>
+									<mrow>\amp= (0.35)(0.48) + (0.65)(0.71)</mrow>
+									<mrow>\amp= 0.168 + 0.4615</mrow>
+									<mrow>\amp= 0.6295</mrow>
+								</md>.
+								About 63% of registered voters voted.
+							</p>
+						</li>
+						<li>
+							<p>
+								We are told that the voter voted, so we want <m>P(Y\mid V)</m>. The tree shows <m>P(V\mid Y) = 0.48</m>, but that is the probability in the other direction. Instead, apply the <xref ref="fact-conditional-probability-formula" text="custom">conditional probability formula</xref> and the answer from (a):
+								<md>
+									<mrow>P(Y\mid V) \amp= \frac{P(Y\cap V)}{P(V)}</mrow>
+									<mrow>\amp= \frac{0.168}{0.6295}</mrow>
+									<mrow>\amp\approx 0.2669</mrow>
+								</md>.
+								Voters under 40 make up 35% of registered voters but only about 27% of the people who actually voted, because they vote at a lower rate.
+							</p>
+						</li>
+					</ol>
+				</p>
+			</solution>
+		</example>
+		<p>
+			The computation in (b) has the same shape in every problem of this kind. The numerator is the probability of a single path through the tree (under 40, then voted). The denominator adds the probabilities of every path that ends in the event we were told happened (voted). Written in general symbols, this is Bayes' theorem, developed by Thomas Bayes, a British mathematician and Presbyterian minister. The theorem, named in his honor after his death, is presented below for the special case where the sample space is split into two cases, an event <m>A</m> and its complement.
 		</p>
 		<fact xml:id="fact-bayes">
 			<title>Bayes' Theorem (Special Case)</title>
@@ -848,7 +929,15 @@
 			</statement>
 		</fact>
 		<p>
-			While this theorem formally states the rule we use to solve problems such as the one above, it is not something you should memorize. Instead, use a tree diagram and the conditional probability formula to solve these problems as we did in <xref ref="ex-conditional-probability-tree-2"/>. Note that the denominator in Bayes' theorem is just the sum of the probabilities of all cases that result in event <m>B</m>. As shown in the next example, this realization means we can easily solve <q>backwards</q> problems even if they involve more than two cases.
+			To read the formula, match it to <xref ref="ex-conditional-bayes-voters"/>, with <m>A = Y</m> (under 40) and <m>B = V</m> (voted). Each product in the formula is one path through the tree: <m>P(A)P(B\mid A)</m> is the path through <m>A</m> and then <m>B</m>, and <m>P(A^C)P(B\mid A^C)</m> is the path through <m>A^C</m> and then <m>B</m>. Putting in the numbers from the tree gives exactly the computation in (b):
+			<md>
+				<mrow>P(Y\mid V) \amp= \frac{P(Y)P(V\mid Y)}{P(Y)P(V\mid Y) + P(Y^C)P(V\mid Y^C)}</mrow>
+				<mrow>\amp= \frac{(0.35)(0.48)}{(0.35)(0.48) + (0.65)(0.71)}</mrow>
+				<mrow>\amp\approx 0.2669</mrow>
+			</md>.
+		</p>
+		<p>
+			While this theorem formally states the rule we use to solve problems such as the one above, it is not something you should memorize. Instead, use a tree diagram and the conditional probability formula to solve these problems as we did in <xref ref="ex-conditional-bayes-voters"/>. Because the denominator is just the sum of the probabilities of all paths that end in event <m>B</m>, we can easily solve <q>backwards</q> problems even if they involve more than two cases, as the next example shows.
 		</p>
 		<example xml:id="ex-conditional-bayes">
 			<title>Computing <q>Backwards</q> Probabilities</title>
