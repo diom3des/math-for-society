@@ -757,13 +757,13 @@
 										% Level 1 nodes in reverse order: W, R, B
 										child {node {$W$}
 												% Children of W in reverse order: R, B
-												child {node {$V^C$} edge from parent node[edge label, below] {$3/4$}}
+												child {node {$\comp{V}$} edge from parent node[edge label, below] {$3/4$}}
 												child {node {$V$} edge from parent node[edge label, above] {$1/4$}}
 												edge from parent node[edge label, below] {$1/2$}
 										}
 										child {node {$M$}
 												% Children of B in reverse order: W, R, B
-												child {node {$V^C$} edge from parent node[edge label, below] {$6/7$}}
+												child {node {$\comp{V}$} edge from parent node[edge label, below] {$6/7$}}
 												child {node {$V$} edge from parent node[edge label, above] {$1/7$}}
 												edge from parent node[edge label, above] {$1/2$}
 										};
@@ -1363,7 +1363,7 @@
 						    level 2/.style={level distance=2.4cm, sibling distance=1.2cm},
 						    edge label/.style={midway, font=\footnotesize}]
 						    \node {}
-						        child { node {$U^C$}
+						        child { node {$\comp{U}$}
 						            child { node {$-$} edge from parent node[edge label, below] {$0.96$} }
 						            child { node {$+$} edge from parent node[edge label, above] {$0.04$} }
 						            edge from parent node[edge label, below] {$0.98$} }
@@ -1407,12 +1407,12 @@
 						    level 2/.style={level distance=2.4cm, sibling distance=1.2cm},
 						    edge label/.style={midway, font=\footnotesize}]
 						    \node {}
-						        child { node {$A^C$}
-						            child { node {$L^C$} edge from parent node[edge label, below] {$0.3$} }
+						        child { node {$\comp{A}$}
+						            child { node {$\comp{L}$} edge from parent node[edge label, below] {$0.3$} }
 						            child { node {$L$} edge from parent node[edge label, above] {$0.7$} }
 						            edge from parent node[edge label, below] {$0.1$} }
 						        child { node {$A$}
-						            child { node {$L^C$} edge from parent node[edge label, below] {$0.9$} }
+						            child { node {$\comp{L}$} edge from parent node[edge label, below] {$0.9$} }
 						            child { node {$L$} edge from parent node[edge label, above] {$0.1$} }
 						            edge from parent node[edge label, above] {$0.9$} };
 						\end{tikzpicture}
@@ -1452,15 +1452,15 @@
 						    edge label/.style={midway, font=\footnotesize}]
 						    \node {}
 						        child { node {$C$}
-						            child { node {$S^C$} edge from parent node[edge label, below] {$0.90$} }
+						            child { node {$\comp{S}$} edge from parent node[edge label, below] {$0.90$} }
 						            child { node {$S$} edge from parent node[edge label, above] {$0.10$} }
 						            edge from parent node[edge label, below] {$0.2$} }
 						        child { node {$B$}
-						            child { node {$S^C$} edge from parent node[edge label, below] {$0.95$} }
+						            child { node {$\comp{S}$} edge from parent node[edge label, below] {$0.95$} }
 						            child { node {$S$} edge from parent node[edge label, above] {$0.05$} }
 						            edge from parent node[edge label, above] {$0.3$} }
 						        child { node {$A$}
-						            child { node {$S^C$} edge from parent node[edge label, below] {$0.98$} }
+						            child { node {$\comp{S}$} edge from parent node[edge label, below] {$0.98$} }
 						            child { node {$S$} edge from parent node[edge label, above] {$0.02$} }
 						            edge from parent node[edge label, above] {$0.5$} };
 						\end{tikzpicture}

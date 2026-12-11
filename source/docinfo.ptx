@@ -34,6 +34,8 @@
       \usepackage{libertine}
       \usepackage[defaultsans]{opensans}
       \newcommand{\figfont}{\sffamily}
+      % Complement label in graphics, $\comp{A}$ = A^C (CM spaces it fine)
+      \newcommand{\comp}[1]{#1^{C}}
     \else
       % Web SVGs: Open Sans, to match the HTML body text, for ALL labels:
       % mathastext sets math letters, digits and ( ) = + / in the text
@@ -44,6 +46,10 @@
       \renewcommand{\familydefault}{\sfdefault}
       \usepackage[italic]{mathastext}
       \newcommand{\figfont}{\sffamily}
+      % Complement label in graphics, $\comp{A}$ = A^C. Open Sans italic
+      % has no italic correction, so the C collides with V and Y without
+      % the thin space. Tweak complement spacing in all graphics here.
+      \newcommand{\comp}[1]{#1^{\,C}}
     \fi
     % pgfplots numbers (tick labels, nodes near coords) as text, not math,
     % so they take the axis's font=\figfont setting

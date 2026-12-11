@@ -449,7 +449,7 @@
 							\filldraw[fill=white, draw=black, thin] (0.875,1) circle (0.75);
 							% labels
 							\node[align=center] at (0.875,1) {$A$};
-							\node[align=center] at (2.125,1) {$A^C$};
+							\node[align=center] at (2.125,1) {$\comp{A}$};
 							\node[align=center] at (2.35,0.25) {$U$};
 						\end{tikzpicture}
 					</latex-image>
