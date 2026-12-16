@@ -4,20 +4,25 @@
 	<title>Measures of Center</title>
 
 	<objectives>
-			<ul>
+		<ul>
 			<li>
 				<p>
-					Describe the <q>center</q> of a data set using the mode, midrange, median, and mean, and describe the strengths and weaknesses of each of these measures.
+					Find the mode, midrange, median, and mean of a data set, including the mean from a frequency table.
 				</p>
 			</li>
 			<li>
 				<p>
-					Identify outliers and explain which measures of center are resistant to them.
+					Identify outliers, and explain which measures of center are resistant to them.
 				</p>
 			</li>
 			<li>
 				<p>
-					Use the mean and median to judge whether a distribution is skewed.
+					Choose a measure of center based on the type of data and whether it has outliers.
+				</p>
+			</li>
+			<li>
+				<p>
+					Use the mean and median to predict whether a distribution is skewed.
 				</p>
 			</li>
 		</ul>
@@ -25,14 +30,14 @@
 
 	<introduction>
 		<p>
-			In addition to graphical and verbal descriptions, we can use numerical summaries to better understand quantitative distributions by examining where the data are centered and how spread out the values are. Together, measures of center and spread provide important information for estimating population parameters. This section focuses on measures of center, while the next will address measures of spread. We will begin by exploring four common ways to describe the center of a distribution: the mode, midrange, median, and mean, each suited to different situations.
+			In addition to graphical and verbal descriptions, we can use numerical summaries to better understand quantitative distributions by examining where the data are centered and how spread out the values are. This section focuses on measures of center, while the next will address measures of spread. We'll look at four common measures of center: the mode, midrange, median, and mean. Each one suits different situations, so we'll finish by deciding which to use when.
 		</p>
 	</introduction>
 
 	<subsection xml:id="subsec-center-spread-mode">
 		<title>Mode</title>
 		<p>
-			We have already seen the term <term>mode</term> used in the context of a graph. Recall that a <xref ref="para-histogram-mode" text="custom">mode of a histogram</xref> is a class with noticeably more data than its neighbors, and that the class with the tallest bar is called the modal class. In a bar graph, the tallest bar marks the category that appears most often in the data set. Choosing the value that appears most often seems a reasonable way to describe a <q>typical</q> element of a data set and leads to the following definition.
+			We have already seen the term mode used in the context of a graph. Recall that a <xref ref="para-histogram-mode" text="custom">mode of a histogram</xref> is a class with noticeably more data than its neighbors, and that the class with the tallest bar is called the modal class. In a bar graph, the tallest bar marks the category that appears most often in the data set. Choosing the value that appears most often seems a reasonable way to describe a <q>typical</q> element of a data set and leads to the following definition.
 		</p>
 		<definition xml:id="def-mode">
 			<idx>mode</idx>
@@ -44,7 +49,7 @@
 			</statement>
 		</definition>
 		<p>
-			The <term>mode</term> is unique among our measures of center as it is the only one that applies to both <xref ref="def-quantitative-variable" text="custom">quantitative variables</xref> and <xref ref="def-qualitative-variable" text="custom">qualitative variables</xref>. Consider the following examples.
+			The mode is unique among our measures of center as it is the only one that applies to both <xref ref="def-quantitative-variable" text="custom">quantitative variables</xref> and <xref ref="def-qualitative-variable" text="custom">qualitative variables</xref>. Consider the following examples.
 		</p>
 		<example xml:id="ex-center-spread-mode-qualitative">
 			<title>Finding the Mode of Qualitative Data</title>
@@ -214,7 +219,7 @@
 	<subsection xml:id="subsec-center-midrange">
 		<title>Midrange</title>
 		<p>
-			When we think of the <q>typical</q> value in a set of data, we may also think of the word <q>middle</q>. Our next measure of center, the <term>midrange</term>, is exactly that<mdash/>the middle of the data's range. Note that the midrange is not a very useful measure of center. Rather, we introduce it in order to discuss outliers and why some measures of center are more appropriate than others depending on characteristics of the data.
+			When we think of the <q>typical</q> value in a set of data, we may also think of the word <q>middle</q>. Our next measure of center, the midrange, is exactly that<mdash/>the middle of the data's range. Note that the midrange is not a very useful measure of center. Rather, we introduce it in order to discuss outliers and why some measures of center are more appropriate than others depending on characteristics of the data.
 		</p>
 		<definition xml:id="def-midrange">
 			<idx>midrange</idx>
@@ -225,7 +230,7 @@
 					<md>
 						\text{midrange} = \frac{\text{maximum} + \text{minimum}}{2}
 					</md>
-					where <term>maximum</term> is the maximum value in the data set and <term>minimum</term> is the minimum value.
+					where maximum is the maximum value in the data set and minimum is the minimum value.
 				</p>
 			</statement>
 		</definition>
@@ -280,7 +285,7 @@
 			</solution>
 		</example>
 		<p>
-			The midrange is easy to compute, but it has significant limitations. Most importantly, the midrange is extremely sensitive to <term>outliers</term>. Additionally, it only considers the maximum and minimum values, ignoring all other data points. Ideally, a measure of center should incorporate every value in the data set when determining the <q>typical</q> value.
+			The midrange is easy to compute, but it has significant limitations. Most importantly, the midrange is extremely sensitive to outliers. Additionally, it only considers the maximum and minimum values, ignoring all other data points. Ideally, a measure of center should incorporate every value in the data set when determining the <q>typical</q> value.
 		</p>
 		<definition xml:id="def-outlier">
 			<idx>outlier</idx>
@@ -400,7 +405,7 @@
 	<subsection xml:id="subsec-center-spread-mean">
 		<title>Mean</title>
 		<p>
-			While the median effectively handles outliers, it has one significant limitation: it ignores the values of individual data points. When we want each value to influence our measure of center, we use the <term>arithmetic mean</term> (commonly called the average). Unlike the median, the arithmetic mean incorporates every data point in the data set. For a sample, we use <m>\bar{x}</m> (read <q>x bar</q>) to represent the mean.
+			While the median effectively handles outliers, it has one significant limitation: it ignores the values of individual data points. When we want each value to influence our measure of center, we use the arithmetic mean (commonly called the average). Unlike the median, the arithmetic mean incorporates every data point in the data set. For a sample, we use <m>\bar{x}</m> (read <q>x bar</q>) to represent the mean.
 		</p>
 		<definition xml:id="def-mean">
 			<idx>mean</idx>
@@ -417,7 +422,7 @@
 			</statement>
 		</definition>
 		<p>
-			The term <term>arithmetic mean</term> is important for two reasons. First, we avoid calling it the average because <q>average</q> simply means <q>typical,</q> and there are multiple ways to measure what's typical. Second, we specify <em>arithmetic</em> mean because other types of means exist, though we don't cover them here.
+			The term arithmetic mean is important for two reasons. First, we avoid calling it the average because <q>average</q> simply means <q>typical,</q> and there are multiple ways to measure what's typical. Second, we specify <em>arithmetic</em> mean because other types of means exist, though we don't cover them here.
 		</p>
 		<example>
 			<title>Finding a Mean Test Score</title>

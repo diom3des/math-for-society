@@ -4,10 +4,10 @@
 	<title>Overview of Statistics</title>
 
 	<objectives>
-			<ul>
+		<ul>
 			<li>
 				<p>
-					Define and identify the population, parameter, sample, and statistic.
+					Identify the population, parameter, sample, and statistic in a study.
 				</p>
 			</li>
 			<li>
@@ -17,27 +17,27 @@
 			</li>
 			<li>
 				<p>
-					Identify and discuss types of bias associated with sampling.
+					Distinguish between observational studies and experiments.
 				</p>
 			</li>
 			<li>
 				<p>
-					Distinguish between experimental and observational studies.
+					Identify common sources of bias in how data are collected.
 				</p>
 			</li>
 			<li>
 				<p>
-					Explain margin of error and confidence intervals.
+					Write a confidence interval from a margin of error, and explain what the confidence level means.
 				</p>
 			</li>
 		</ul>
 	</objectives>
 	<introduction>
-				<p>
-			We are constantly exposed to information and statistics. Without the ability to separate credible data from misleading claims, we risk being misled and making poor decisions. Statistics equips us with the tools to think critically and make informed choices, making it an essential subject to study.
+		<p>
+			Statistics are everywhere, and not all of them deserve our trust. Without the ability to separate credible data from misleading claims, we risk being misled and making poor decisions.
 		</p>
 		<p>
-			Statistics are often used to lend credibility to arguments. Consider the following examples (Note: these statements are not necessarily true!):
+			Statistics are often used to lend credibility to arguments. Here are a few examples. (These statements are not necessarily true!)
 				<ul>
 					<li>
 						<p>
@@ -61,7 +61,7 @@
 					</li>
 					<li>
 						<p>
-							Women make 75 cents to every dollar a man makes when they work the same job.
+							Women earn about 84 cents for every dollar men earn.
 						</p>
 					</li>
 					<li>
@@ -87,13 +87,13 @@
 				</ul>
 			</p>
 			<p>
-				These claims are all statistical in nature. Some may sound familiar<mdash/>and if not, you have likely encountered similar ones. The examples span a wide range of fields: psychology, health, law, sports, business, and more. Clearly, data and their interpretation permeate nearly every aspect of modern life. However, many of these numbers do not represent careful statistical analysis and can be misleading, pushing you into decisions you might regret. This chapter will help you develop the skills to be a critical consumer of statistical claims.
+				Each of these claims rests on data, and they cover health, business, psychology, sports, and more. Some come from careful studies. Others don't, and at least one is simply made up. To judge a claim like these, we first need to know how its data were collected. This section looks at who gets studied, how a sample is chosen, the kinds of bias that can distort results, and what a poll's margin of error means.
 			</p>
 	</introduction>
 	<subsection xml:id="subsec-statistics-populations">
 		<title>Populations and Samples</title>
 		<p>
-			Before we begin gathering any data to analyze, we need to identify the population we are studying. The <term>population</term> of a study is the group we want to know something about. The population could be people, auto parts, or tomato plants.
+			Before we begin gathering any data to analyze, we need to identify the population we are studying. The population of a study is the group we want to know something about. The population could be people, auto parts, or tomato plants.
 		</p>
 		<p>
 			If we want to know the amount of money spent on textbooks by a typical college student, our population might be all students at Walla Walla University. Or it might be:
@@ -147,7 +147,7 @@
 			</solution>
 		</example>
 		<p>
-			A <term>parameter</term> is a value (such as a percentage, average, or other measure) that describes a characteristic of an entire population. Since collecting data from every member of a population is often too time-consuming, expensive, or impossible, parameters are usually theoretical quantities that we aim to estimate. For example, the average amount of money spent on textbooks per year by all students at Walla Walla University is a parameter.
+			A parameter is a value (such as a percentage, average, or other measure) that describes a characteristic of an entire population. Since collecting data from every member of a population is often too time-consuming, expensive, or impossible, parameters are usually theoretical quantities that we aim to estimate. For example, the average amount of money spent on textbooks per year by all students at Walla Walla University is a parameter.
 		</p>
 		<definition xml:id="def-parameter">
 			<idx>parameter</idx>
@@ -156,7 +156,7 @@
 			</statement>
 		</definition>
 		<p>
-			To estimate the parameter, we select a <term>sample</term>, which is a smaller subset of the entire population. It is very important that we choose a <term>representative sample</term><idx><h>sample</h><h>representative</h></idx>, one that matches the characteristics of the population, to have a good estimate. If we survey 100 students at WWU, those students would be our sample. We will talk about how to choose a representative sample later in this section.
+			To estimate the parameter, we select a sample, which is a smaller subset of the entire population. It is very important that we choose a <term>representative sample</term><idx><h>sample</h><h>representative</h></idx>, one that matches the characteristics of the population, to have a good estimate. If we survey 100 students at WWU, those students would be our sample. We will talk about how to choose a representative sample later in this section.
 		</p>
 		<definition xml:id="def-sample">
 			<idx>sample</idx>
@@ -230,7 +230,7 @@
 				</ul>
 			</p>
 			<p>
-				That said, one of the major contributing factors was that Ventura recruited a substantial amount of support from young people, particularly college students, who had never voted before and who registered specifically to vote in that election. The polls did not deem these young people likely voters (since in most cases young people have a lower rate of voter registration and a lower turnout rate for elections), so the polling samples were subject to <term>sampling bias</term>: they omitted a portion of the electorate that was weighted in favor of the winning candidate.
+				That said, one of the major contributing factors was that Ventura recruited a substantial amount of support from young people, particularly college students, who had never voted before and who registered specifically to vote in that election. The polls did not deem these young people likely voters (since in most cases young people have a lower rate of voter registration and a lower turnout rate for elections), so the polling samples were subject to sampling bias: they omitted a portion of the electorate that was weighted in favor of the winning candidate.
 			</p>
 		</example>
 		<p>
@@ -247,7 +247,7 @@
 		<subsubsection xml:id="subsubsec-statistics-sampling-srs">
 			<title>Simple Random Sample (SRS)</title>
 			<p>
-				The simplest way to use randomness to collect a sample is to collect a <term>simple random sample</term>.
+				The simplest way to use randomness to collect a sample is to collect a simple random sample.
 			</p>
 			<definition xml:id="def-simple-random-sample">
 				<idx>simple random sample</idx>
@@ -271,7 +271,7 @@
 		<subsubsection xml:id="subsubsec-statistics-sampling-systematic">
 			<title>Systematic Sample</title>
 			<p>
-				A <term>systematic sample</term> is particularly useful when the population from which we are sampling is already ordered. Examples of this include products coming off an assembly line, or cars moving through a sobriety checkpoint.
+				A systematic sample is particularly useful when the population from which we are sampling is already ordered. Examples of this include products coming off an assembly line, or cars moving through a sobriety checkpoint.
 			</p>
 			<definition xml:id="def-systematic-sample">
 				<idx>systematic sample</idx>
@@ -308,7 +308,7 @@
 		<subsubsection xml:id="subsubsec-statistics-sampling-stratified">
 			<title>Stratified Sample</title>
 			<p>
-				In a <term>stratified sample</term> we group the population by characteristics which we think may make a difference, and then select randomly from each group. For example, we may want to ensure that both men and women are included in a drug study, so we select some men and some women. Or we may wish to ensure that voters of all political leanings are included in an election poll.
+				In a stratified sample we group the population by characteristics which we think may make a difference, and then select randomly from each group. For example, we may want to ensure that both men and women are included in a drug study, so we select some men and some women. Or we may wish to ensure that voters of all political leanings are included in an election poll.
 			</p>
 			<definition xml:id="def-stratified-sample">
 				<idx>stratified sample</idx>
@@ -372,7 +372,7 @@
 		<subsubsection xml:id="subsubsec-statistics-sampling-cluster">
 			<title>Cluster Sample</title>
 			<p>
-				The difference between a <term>cluster sample</term> and a stratified sample lies in how the groups are used. In a stratified sample, the population is divided into groups (strata), and a random sample is taken from each group. In contrast, a cluster sample involves dividing the population into clusters, then randomly selecting entire clusters and including all individuals within those clusters in the sample.
+				The difference between a cluster sample and a stratified sample lies in how the groups are used. In a stratified sample, the population is divided into groups (strata), and a random sample is taken from each group. In contrast, a cluster sample involves dividing the population into clusters, then randomly selecting entire clusters and including all individuals within those clusters in the sample.
 			</p>
 			<definition xml:id="def-cluster-sample">
 				<idx>cluster sample</idx>
@@ -430,7 +430,7 @@
 		<subsubsection xml:id="subsubsec-statistics-sampling-convenience">
 			<title>Convenience Sample</title>
 			<p>
-				If we use a sampling technique that lacks an element of randomness, we risk producing a sample that does not accurately represent the population. One of the simplest<mdash/>yet most problematic<mdash/>methods of data collection is the <term>convenience sample</term>. It's important to note that convenience samples should <em>never</em> be used in statistical analysis, as they often lead to biased and unreliable results.
+				If we use a sampling technique that lacks an element of randomness, we risk producing a sample that does not accurately represent the population. One of the simplest<mdash/>yet most problematic<mdash/>methods of data collection is the convenience sample. It's important to note that convenience samples should <em>never</em> be used in statistical analysis, as they often lead to biased and unreliable results.
 			</p>
 			<definition xml:id="def-convenience-sample">
 				<idx>convenience sample</idx>
@@ -509,7 +509,7 @@
 	<subsection>
 		<title>Statistical Bias</title>
 		<p>
-			There is no way to correct for biased data, so it is important to carefully plan the entire study and data analysis process in advance. One type of bias, discussed earlier, is <term>sampling bias</term> (or <term>selection bias</term>)<idx><h>bias</h><h>sampling</h></idx><idx><h>selection bias</h><see>bias, sampling</see></idx>, which occurs when the sample does not accurately reflect the population. A specific example of this is <term>voluntary response bias</term>, which arises when data are collected only from individuals who choose to participate. This can lead to bias if those who volunteer differ significantly from the general population. Below is a summary of other common sources of bias to consider.
+			There is no way to correct for biased data, so it is important to carefully plan the entire study and data analysis process in advance. One type of bias, discussed earlier, is <term>sampling bias</term> (or <term>selection bias</term>)<idx><h>bias</h><h>sampling</h></idx><idx><h>selection bias</h><see>bias, sampling</see></idx>, which occurs when the sample does not accurately reflect the population. A specific example of this is voluntary response bias, which arises when data are collected only from individuals who choose to participate. This can lead to bias if those who volunteer differ significantly from the general population. Below is a summary of other common sources of bias to consider.
 			<ul>
 				<li>
 					<p>

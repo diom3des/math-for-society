@@ -4,20 +4,25 @@
 	<title>Measures of Dispersion</title>
 
 	<objectives>
-			<ul>
+		<ul>
 			<li>
 				<p>
-					Calculate, describe, and interpret the measures of variation for a data set including the range, interquartile range (IQR), and standard deviation.
+					Find the range of a data set.
 				</p>
 			</li>
 			<li>
 				<p>
-					Find the quartiles of a data set.
+					Find the quartiles and five-number summary of a data set, and use them to find the interquartile range (IQR).
 				</p>
 			</li>
 			<li>
 				<p>
-					Choose an appropriate measure of spread for a data set.
+					Calculate the sample standard deviation, and interpret it as a typical distance from the mean.
+				</p>
+			</li>
+			<li>
+				<p>
+					Choose a measure of spread based on whether the data have outliers, and pair it with the matching measure of center.
 				</p>
 			</li>
 		</ul>
@@ -82,14 +87,14 @@
 			Notice that all three data sets have a mean of 5 points and median of 5 points, yet the sets of scores are clearly quite different from each other. In Section A, everyone had the same score; in Section B half the class earned no points and the other half got a perfect score. The scores for Section C vary a little, but they stay much closer to the central score of 5 than the scores in Section B do.
 		</p>
 		<p>
-			Thus, in addition to the measures of center, we also need a measure of how <q>spread out</q> (or <q>varied</q>, or <q>dispersed</q>) each data set is<idx><h>dispersion</h><see>measures of spread</see></idx><idx><h>variation</h><see>measures of spread</see></idx> in order to characterize it well.  There are several ways to measure the variation of a distribution. In this section we will look at the <alert>range</alert>, <alert>interquartile range (IQR)</alert>, and <alert>standard deviation</alert>.
+			Thus, in addition to the measures of center, we also need a measure of how <q>spread out</q> (or <q>varied</q>, or <q>dispersed</q>) each data set is<idx><h>dispersion</h><see>measures of spread</see></idx><idx><h>variation</h><see>measures of spread</see></idx> in order to characterize it well.  There are several ways to measure the variation of a distribution. We'll look at three of them: the range, the interquartile range (IQR), and the standard deviation. Then we'll decide which one to use when.
 		</p>
 	</introduction>
 
 	<subsection xml:id="subsec-dispersion-range">
 		<title>Range</title>
 		<p>
-			The simplest way to quantify the spread of a data set is to compute the <term>range</term>. The range tells us the <q>width</q> of the entire data set by taking the difference between the maximum and minimum value.
+			The simplest way to quantify the spread of a data set is to compute the range. The range tells us the <q>width</q> of the entire data set by taking the difference between the maximum and minimum value.
 		</p>
 		<definition xml:id="def-range">
 			<idx>range</idx>
@@ -161,7 +166,7 @@
 		<title>Interquartile Range (IQR)</title>
 	<p>
 		Recall from the previous section that the <xref ref="def-median" text="custom">median</xref> is resistant to outliers. To create a similarly resistant measure of variation, we can extend the logic used to create the median. The median divides data into two halves. If we further divide each half at its median, we create four quarters; the values that divide them are called <term>quartiles</term>.
-		The <term>interquartile range (IQR)</term> measures the spread of the middle 50% of the data by finding the distance between the first quartile <m>(Q_1)</m> and third quartile <m>(Q_3)</m>. Since the IQR ignores the lowest 25% and the highest 25% of the data, it is resistant to outliers.
+		The interquartile range (IQR) measures the spread of the middle 50% of the data by finding the distance between the first quartile <m>(Q_1)</m> and third quartile <m>(Q_3)</m>. Since the IQR ignores the lowest 25% and the highest 25% of the data, it is resistant to outliers.
 	</p>
 	<definition xml:id="def-quartiles">
 			<idx>quartiles</idx>
@@ -325,7 +330,7 @@
 	<subsection xml:id="subsec-dispersion-standard-deviation">
 	<title>Standard Deviation</title>
 		<p>
-			While the interquartile range is a good measure of spread, sometimes there are no outliers in a data set, or a measure of spread that takes all values into account is desirable. In this case, the <term>standard deviation</term> is used to describe variation. The <term>sample standard deviation</term>, denoted <m>s</m>, is a measure of variation that tells us roughly how far the data values typically are from the mean.
+			While the interquartile range is a good measure of spread, sometimes there are no outliers in a data set, or a measure of spread that takes all values into account is desirable. In this case, the standard deviation is used to describe variation. The sample standard deviation, denoted <m>s</m>, is a measure of variation that tells us roughly how far the data values typically are from the mean.
 		</p>
 		<definition xml:id="def-std-dev">
 			<idx>standard deviation</idx>
@@ -847,7 +852,7 @@
 				</tabular>
 				<p>
 					<ol marker="a)">
-						<li><p>Find the five quartiles <m>Q_0</m> through <m>Q_4</m>.</p></li>
+						<li><p>Find the five-number summary (<m>Q_0</m> through <m>Q_4</m>).</p></li>
 						<li><p>Find the interquartile range.</p></li>
 						<li><p>About what percent of the episodes are between <m>Q_1</m> and <m>Q_3</m> minutes long? About what percent are longer than <m>Q_3</m>?</p></li>
 					</ol>

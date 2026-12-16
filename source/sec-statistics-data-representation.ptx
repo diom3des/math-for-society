@@ -4,30 +4,30 @@
 	<title>Representing Data Graphically</title>
 
 	<objectives>
-			<ul>
+		<ul>
 			<li>
 				<p>
-					Define and identify qualitative (categorical) and quantitative data.
+					Classify data by the number of variables, and identify qualitative (categorical) and quantitative variables.
 				</p>
 			</li>
 			<li>
 				<p>
-					Read and construct frequency tables and relative frequency tables.
+					Summarize qualitative data with frequency tables and relative frequency tables.
 				</p>
 			</li>
 			<li>
 				<p>
-					Make bar graphs and pie graphs for qualitative variables.
+					Make bar graphs and pie graphs for qualitative data.
 				</p>
 			</li>
 			<li>
 				<p>
-					Construct frequency distributions and histograms for quantitative variables.
+					Summarize quantitative data with a frequency distribution, and graph it with a histogram.
 				</p>
 			</li>
 			<li>
 				<p>
-					Construct stem-and-leaf plots.
+					Make stem-and-leaf plots, including expanded plots, for quantitative data.
 				</p>
 			</li>
 			<li>
@@ -40,7 +40,7 @@
 
 	<introduction>
 		<p>
-			Once we have collected data from an observational study or an experiment, we need to summarize and present them in a way that will be meaningful to our audience. Raw data are not very useful by themselves. In this section we will begin with graphical presentations of data, and in the rest of the chapter we will learn about numerical summaries of data.
+			Once we have collected data from an observational study or an experiment, we need to summarize and present them in a way that will be meaningful to our audience. Raw data are not very useful by themselves. The right table or graph depends on the kind of data we have, so we'll start by sorting data into types. Then we'll build tables and graphs for each type. The rest of the chapter turns to numerical summaries of data.
 		</p>
 	</introduction>
 
@@ -57,7 +57,7 @@
 				</statement>
 			</definition>
 			<p>
-				We can understand and classify data better if we first understand the source from which the measurements are taken. Each type of measurement, such as height, length of time, or favorite pizza topping, comes from a certain characteristic or property called a <term>variable</term>.
+				We can understand and classify data better if we first understand the source from which the measurements are taken. Each type of measurement, such as height, length of time, or favorite pizza topping, comes from a certain characteristic or property called a variable.
 			</p>
 			<definition xml:id="def-variable">
 				<idx>variable</idx>
@@ -217,7 +217,7 @@
 				</solution>
 			</example>
 			<p>
-				The example above illustrates the two main types of variables we will study. One example of the first type is <q>zip code</q>, a variable whose values, though written as numbers, are really labels for categories. The values of such a variable represent categories into which individuals can be grouped, or <q>qualities</q> that the data possess. Such variables are called <term>qualitative</term>.
+				The example above illustrates the two main types of variables we will study. One example of the first type is <q>zip code</q>, a variable whose values, though written as numbers, are really labels for categories. The values of such a variable represent categories into which individuals can be grouped, or <q>qualities</q> that the data possess. Such variables are called qualitative.
 			</p>
 			<definition xml:id="def-qualitative-variable">
 				<idx>qualitative variable</idx>
@@ -230,7 +230,7 @@
 				</statement>
 			</definition>
 			<p>
-				The second type of variable<mdash/>and the one we will focus on most in this chapter<mdash/>includes variables whose values are numerical and can be used in mathematical operations such as addition and division. These values represent a <q>quantity</q> rather than a <q>quality</q>, and are therefore called <term>quantitative</term> variables. Examples of this type from our earlier example include <q>number of residents</q> and <q>length of residence</q>.
+				The second type of variable<mdash/>and the one we will focus on most in this chapter<mdash/>includes variables whose values are numerical and can be used in mathematical operations such as addition and division. These values represent a <q>quantity</q> rather than a <q>quality</q>, and are therefore called quantitative variables. Examples of this type from our earlier example include <q>number of residents</q> and <q>length of residence</q>.
 			</p>
 			<definition xml:id="def-quantitative-variable">
 				<idx>quantitative variable</idx>
@@ -418,7 +418,7 @@
 		<subsubsection xml:id="subsubsec-graph-qualitative-frequency-table">
 			<title>Frequency Tables</title>
 			<p>
-				The first step in graphing qualitative data is to summarize them. To do so, we construct a <term>frequency table</term>.
+				The first step in graphing qualitative data is to summarize them. To do so, we construct a frequency table.
 			</p>
 			<definition xml:id="def-frequency-table">
 				<idx>frequency table</idx>
@@ -640,7 +640,7 @@
 		<subsubsection xml:id="subsubsec-graphs-qualitative-graphs">
 			<title>Graphs</title>
 			<p>
-				One of the most basic ways to graphically represent data collected for a qualitative variable is by using a <term>bar graph</term>. First, create a frequency table. Once this is done, you can use computer software such as Microsoft Excel or Google Sheets to quickly construct a bar graph.
+				One of the most basic ways to graphically represent data collected for a qualitative variable is by using a bar graph. First, create a frequency table. Once this is done, you can use computer software such as Microsoft Excel or Google Sheets to quickly construct a bar graph.
 			</p>
 			<definition xml:id="def-bar-graph">
 				<idx>bar graph</idx>
@@ -731,7 +731,7 @@
 				</solution>
 			</example>
 			<p>
-				Both bar graphs and relative frequency bar graphs are useful for comparing the number or percentage of values in one category with those in another. However, when the goal is to illustrate how each category contributes to the whole, a <term>pie graph</term> is often more useful. Pie graphs can be created using the same software we previously used to construct bar graphs. As an example, let's revisit our pizza toppings scenario one more time.
+				Both bar graphs and relative frequency bar graphs are useful for comparing the number or percentage of values in one category with those in another. However, when the goal is to illustrate how each category contributes to the whole, a pie graph is often more useful. Pie graphs can be created using the same software we previously used to construct bar graphs. As an example, let's revisit our pizza toppings scenario one more time.
 			</p>
 			<definition xml:id="def-pie-graph">
 				<idx>pie graph</idx>
@@ -873,7 +873,7 @@
 				</statement>
 			</definition>
 			<p>
-				Remember that although a frequency distribution and a frequency table may look similar, they are used for different types of data. A <term>frequency table</term> is typically used to organize and summarize <em>qualitative (categorical)</em> data<mdash/>like colors, brands, or types. In contrast, a <term>frequency distribution</term> is used for <em>quantitative (numerical)</em> data<mdash/>like heights, weights, or test scores. Creating a frequency distribution requires dividing the range of numerical values into classes or intervals before organizing the data.
+				Remember that although a frequency distribution and a frequency table may look similar, they are used for different types of data. A frequency table is typically used to organize and summarize <em>qualitative (categorical)</em> data<mdash/>like colors, brands, or types. In contrast, a frequency distribution is used for <em>quantitative (numerical)</em> data<mdash/>like heights, weights, or test scores. Creating a frequency distribution requires dividing the range of numerical values into classes or intervals before organizing the data.
 			</p>
 			<example xml:id="ex-graphs-frequency-distribution">
 				<title>Constructing a Frequency Distribution</title>
@@ -1041,13 +1041,13 @@
 				</solution>
 			</example>
 			<p>
-				Once we have summarized our data in a frequency distribution, we construct a relative frequency distribution by dividing each class frequency by the grand total. We can also create a representative graph called a <term>histogram</term>, which we explore next.
+				Once we have summarized our data in a frequency distribution, we construct a relative frequency distribution by dividing each class frequency by the grand total. We can also create a representative graph called a histogram, which we explore next.
 			</p>
 		</subsubsection>
 		<subsubsection xml:id="subsubsec-graphs-quantitative-histograms">
 			<title>Histograms</title>
 			<p>
-				The graph that we use to describe data summarized by a frequency distribution is called a <term>histogram</term>. A histogram is very similar to	the <xref ref="def-bar-graph" text="custom">bar graphs</xref> we used to summarize data from a frequency table. There are,	however, some important differences.
+				The graph that we use to describe data summarized by a frequency distribution is called a histogram. A histogram is very similar to	the <xref ref="def-bar-graph" text="custom">bar graphs</xref> we used to summarize data from a frequency table. There are,	however, some important differences.
 			</p>
 			<definition xml:id="def-histogram">
 				<idx>histogram</idx>
@@ -1272,7 +1272,7 @@ Stem | Leaf
 	<subsection xml:id="subsec-graphs-quantitative-interpreting">
 		<title>Interpreting Graphs</title>
 		<p>
-			We create graphs to better understand a set of data. So, it's important that we know how to interpret the graphs we create. In this chapter, we'll spend most of our time working with univariate quantitative variables. That means we need to be sure we know how to interpret histograms. There are three major things to look for in a histogram: where is its <term>center</term>, does it have one or more <term>modes</term>, and is it <term>symmetric</term> or <term>skewed</term>?
+			We create graphs to better understand a set of data. So, it's important that we know how to interpret the graphs we create. In this chapter, we'll spend most of our time working with univariate quantitative variables. That means we need to be sure we know how to interpret histograms. There are three major things to look for in a histogram: where is its center, does it have one or more modes, and is it symmetric or skewed?
 		</p>
 		<definition xml:id="def-histogram-center">
 			<idx><h>histogram</h><h>center</h></idx>
