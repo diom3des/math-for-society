@@ -21,6 +21,8 @@
   </source>
 
   <latex print="yes" sides="two" pageref="no" font-size="11">
+    <!-- Paths are relative to assets/; the editable SVGs are in design-sources/cover -->
+    <cover front="cover/front-cover.pdf" back="cover/back-cover.pdf"/>
     <page>
       <geometry>papersize={8.5in,11in},textwidth=5.6in,textheight=9.2in,inner=1.55in,top=0.95in</geometry>
     </page>
