@@ -283,81 +283,77 @@
 			</p>
 			</statement>
 			<solution>
-			<sidebyside widths="47% 47%" margins="0% 0%" valign="top">
-				<p>
-					When we create the truth table, we start with columns for the propositions, <m>A</m> and <m>B</m>. Then we add a column for <m>\neg B</m> because that is part of the final statement. Our last column is the final statement <m>A \lor (\neg B)</m>.
-					It is tempting to skip the column for <m>\neg B</m> and hold that intermediate value in your head as you compute <m>A \lor (\neg B)</m>. Resist this urge, as skipping intermediate steps often leads to errors in logic later in a complex problem.
-				</p>
-				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
-					<row header="yes">
-						<cell><m>A</m></cell>
-						<cell><m>B</m></cell>
-						<cell><m>\neg B</m></cell>
-						<cell><m>A \lor (\neg B)</m></cell>
-					</row>
-					<row>
-						<cell>T</cell>
-						<cell>T</cell>
-						<cell></cell>
-						<cell></cell>
-					</row>
-					<row>
-						<cell>T</cell>
-						<cell>F</cell>
-						<cell></cell>
-						<cell></cell>
-					</row>
-					<row>
-						<cell>F</cell>
-						<cell>T</cell>
-						<cell></cell>
-						<cell></cell>
-					</row>
-					<row>
-						<cell>F</cell>
-						<cell>F</cell>
-						<cell></cell>
-						<cell></cell>
-					</row>
-				</tabular>
-		</sidebyside>
-		<sidebyside widths="47% 47%" margins="0% 0%" valign="middle">
-				<p>
-					To complete the third column, <m>\neg B</m>, we take the opposite of the <m>B</m> column. Then to complete the fourth column, we only look at the <m>A</m> and the <m>\neg B</m> columns and compare them using <em>or</em>.
-				</p>
-				<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
-					<row  header="yes">
-						<cell><m>A</m></cell>
-						<cell><m>B</m></cell>
-						<cell><m>\neg B</m></cell>
-						<cell><m>A \lor (\neg B)</m></cell>
-					</row>
-					<row>
-						<cell>T</cell>
-						<cell>T</cell>
-						<cell>F</cell>
-						<cell>T</cell>
-					</row>
-					<row>
-						<cell>T</cell>
-						<cell>F</cell>
-						<cell>T</cell>
-						<cell>T</cell>
-					</row>
-					<row>
-						<cell>F</cell>
-						<cell>T</cell>
-						<cell>F</cell>
-						<cell>F</cell>
-					</row>
-					<row>
-						<cell>F</cell>
-						<cell>F</cell>
-						<cell>T</cell>
-						<cell>T</cell>
-					</row>
-				</tabular>
-			</sidebyside>
+			<p>
+				When we create the truth table, we start with columns for the propositions, <m>A</m> and <m>B</m>. Then we add a column for <m>\neg B</m> because that is part of the final statement. Our last column is the final statement <m>A \lor (\neg B)</m>.
+				It is tempting to skip the column for <m>\neg B</m> and hold that intermediate value in your head as you compute <m>A \lor (\neg B)</m>. Resist this urge, as skipping intermediate steps often leads to errors in logic later in a complex problem.
+			</p>
+			<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+				<row header="yes">
+					<cell><m>A</m></cell>
+					<cell><m>B</m></cell>
+					<cell><m>\neg B</m></cell>
+					<cell><m>A \lor (\neg B)</m></cell>
+				</row>
+				<row>
+					<cell>T</cell>
+					<cell>T</cell>
+					<cell></cell>
+					<cell></cell>
+				</row>
+				<row>
+					<cell>T</cell>
+					<cell>F</cell>
+					<cell></cell>
+					<cell></cell>
+				</row>
+				<row>
+					<cell>F</cell>
+					<cell>T</cell>
+					<cell></cell>
+					<cell></cell>
+				</row>
+				<row>
+					<cell>F</cell>
+					<cell>F</cell>
+					<cell></cell>
+					<cell></cell>
+				</row>
+			</tabular>
+			<p>
+				To complete the third column, <m>\neg B</m>, we take the opposite of the <m>B</m> column. Then to complete the fourth column, we only look at the <m>A</m> and the <m>\neg B</m> columns and compare them using <em>or</em>.
+			</p>
+			<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+				<row  header="yes">
+					<cell><m>A</m></cell>
+					<cell><m>B</m></cell>
+					<cell><m>\neg B</m></cell>
+					<cell><m>A \lor (\neg B)</m></cell>
+				</row>
+				<row>
+					<cell>T</cell>
+					<cell>T</cell>
+					<cell>F</cell>
+					<cell>T</cell>
+				</row>
+				<row>
+					<cell>T</cell>
+					<cell>F</cell>
+					<cell>T</cell>
+					<cell>T</cell>
+				</row>
+				<row>
+					<cell>F</cell>
+					<cell>T</cell>
+					<cell>F</cell>
+					<cell>F</cell>
+				</row>
+				<row>
+					<cell>F</cell>
+					<cell>F</cell>
+					<cell>T</cell>
+					<cell>T</cell>
+				</row>
+			</tabular>
 		</solution>
 		</example>
 		<example xml:id="ex-logic-xor">

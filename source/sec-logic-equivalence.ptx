@@ -350,39 +350,37 @@
 			In everyday life, we often have a stronger meaning in mind when we use a conditional statement. Consider the statement <q>If you submit your timesheet today, then you will be paid next Friday.</q> What the payroll representative really means is <q>If you submit your timesheet today, then you will be paid next Friday, and if you don't submit your timesheet today, then you won't be paid next Friday.</q>
 			Let <m>t</m> be <q>You submit your timesheet today,</q> and let <m>p</m> be <q>You will be paid next Friday.</q> The conditional <em>if</em> <m>t</m>, <em>then</em> <m>p</m> also includes the (unspoken!) inverse: <em>if not</em> <m>t</m>, <em>then not</em> <m>p</m>. Because the inverse is equivalent to the converse (<xref ref="fact-logic-equivalence-contrapositive"/>), this is the same as <em>if</em> <m>p</m>, <em>then</em> <m>t</m>. A more compact way to express this statement is <q>You will be paid next Friday if and only if you submit your timesheet today.</q> A statement of this form is called a biconditional.
 		</p>
-		<sidebyside widths="60% 34%" margins="0% 0%" valign="middle">
-			<p>
-				Because a biconditional statement <m>p \leftrightarrow q</m> is equivalent to <m>(p \rightarrow q) \land (q \rightarrow p)</m>, we can think of it as a conditional statement combined with its converse: <em>if</em> <m>p</m>, <em>then</em> <m>q</m>, <em>and</em> <em>if</em> <m>q</m>, <em>then</em> <m>p</m>.
-				The double-headed arrow shows that the conditional statement goes from left to right and from right to left. A biconditional is considered true as long as the antecedent and the consequent have the same truth value; that is, they are either both true or both false.<idx><h>truth table</h><h>for a biconditional</h></idx>
-			</p>
-			<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
-				<row header="yes">
-					<cell><m>p</m></cell>
-					<cell><m>q</m></cell>
-					<cell><m>p \leftrightarrow q</m></cell>
-				</row>
-				<row>
-					<cell>T</cell>
-					<cell>T</cell>
-					<cell>T</cell>
-				</row>
-				<row>
-					<cell>T</cell>
-					<cell>F</cell>
-					<cell>F</cell>
-				</row>
-				<row>
-					<cell>F</cell>
-					<cell>T</cell>
-					<cell>F</cell>
-				</row>
-				<row>
-					<cell>F</cell>
-					<cell>F</cell>
-					<cell>T</cell>
-				</row>
-			</tabular>
-		</sidebyside>
+		<p>
+			Because a biconditional statement <m>p \leftrightarrow q</m> is equivalent to <m>(p \rightarrow q) \land (q \rightarrow p)</m>, we can think of it as a conditional statement combined with its converse: <em>if</em> <m>p</m>, <em>then</em> <m>q</m>, <em>and</em> <em>if</em> <m>q</m>, <em>then</em> <m>p</m>.
+			The double-headed arrow shows that the conditional statement goes from left to right and from right to left. A biconditional is considered true as long as the antecedent and the consequent have the same truth value; that is, they are either both true or both false.<idx><h>truth table</h><h>for a biconditional</h></idx>
+		</p>
+		<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+			<row header="yes">
+				<cell><m>p</m></cell>
+				<cell><m>q</m></cell>
+				<cell><m>p \leftrightarrow q</m></cell>
+			</row>
+			<row>
+				<cell>T</cell>
+				<cell>T</cell>
+				<cell>T</cell>
+			</row>
+			<row>
+				<cell>T</cell>
+				<cell>F</cell>
+				<cell>F</cell>
+			</row>
+			<row>
+				<cell>F</cell>
+				<cell>T</cell>
+				<cell>F</cell>
+			</row>
+			<row>
+				<cell>F</cell>
+				<cell>F</cell>
+				<cell>T</cell>
+			</row>
+		</tabular>
 		<definition xml:id="def-logic-biconditional">
 			<idx>biconditional</idx>
 			<idx>if and only if</idx>

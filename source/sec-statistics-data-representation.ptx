@@ -1188,30 +1188,29 @@
 					</table>
 				</statement>
 				<solution>
-					<sidebyside widths="45% 52%" margins="auto" valign="middle">
-						<p>
-							Construct a stem-and-leaf plot as follows:
-							<ol>
-								<li>
-									<p>
-										Divide each value into the stem (tens digit) and leaf (ones digit). This gives stems 0, 1, and 2.
-									</p>
-								</li>
-								<li>
-									<p>
-										List the stems in order in the first column of our table.
-									</p>
-								</li>
-								<li>
-									<p>
-										For each stem, list the associated leaves in ascending order.
-									</p>
-								</li>
-							</ol>
-						</p>
-						<listing xml:id="listing-graphs-examp-stem-and-leaf">
-							<title>Stem-and-Leaf Plot</title>
-							<!-- Leave indent at far left of spacing won't work out in HTML! -->
+					<p>
+						Construct a stem-and-leaf plot as follows:
+						<ol>
+							<li>
+								<p>
+									Divide each value into the stem (tens digit) and leaf (ones digit). This gives stems 0, 1, and 2.
+								</p>
+							</li>
+							<li>
+								<p>
+									List the stems in order in the first column of our table.
+								</p>
+							</li>
+							<li>
+								<p>
+									For each stem, list the associated leaves in ascending order.
+								</p>
+							</li>
+						</ol>
+					</p>
+					<listing xml:id="listing-graphs-examp-stem-and-leaf">
+						<title>Stem-and-Leaf Plot</title>
+						<!-- Leave indent at far left of spacing won't work out in HTML! -->
 <program>
 Stem | Leaf
 -----|-------------
@@ -1219,8 +1218,7 @@ Stem | Leaf
    1 | 122334455555666666677889
    2 | 11
 </program>
-						</listing>
-					</sidebyside>
+					</listing>
 				</solution>
 			</example>
 			<p>
@@ -1243,13 +1241,12 @@ Stem | Leaf
 					</p>
 				</statement>
 				<solution>
-					<sidebyside widths="50% 45%" margins="auto" valign="middle">
-						<p>
-							This is done in almost exactly the same way as <xref ref="ex-graphs-stem-and-leaf" text="custom">our last example</xref>. The only difference is that	each stem gets two rows. The leaves are then split up with 0<ndash/>4 going in the first row and 5<ndash/>9 in the second row for a given stem. The result is	shown to the right.
-						</p>
-						<listing xml:id="listing-graphs-ex-expanded-stem-and-leaf">
-							<title>Expanded Stem-and-Leaf Plot</title>
-							<!-- Leave indent at far left of spacing won't work out in HTML! -->
+					<p>
+						This is done in almost exactly the same way as <xref ref="ex-graphs-stem-and-leaf" text="custom">our last example</xref>. The only difference is that	each stem gets two rows. The leaves are then split up with 0<ndash/>4 going in the first row and 5<ndash/>9 in the second row for a given stem. The result is shown below.
+					</p>
+					<listing xml:id="listing-graphs-ex-expanded-stem-and-leaf">
+						<title>Expanded Stem-and-Leaf Plot</title>
+						<!-- Leave indent at far left of spacing won't work out in HTML! -->
 <program> 
 Stem | Leaf
 -----|-------------
@@ -1260,8 +1257,7 @@ Stem | Leaf
    2 | 11
    2 |
 </program>
-						</listing>	
-					</sidebyside>
+					</listing>	
 					<p>
 						This gives us a clearer picture of how the credit values are distributed!
 					</p>
