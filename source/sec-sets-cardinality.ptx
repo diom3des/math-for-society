@@ -212,13 +212,13 @@
 					That is, 110 people bought popcorn but not soda.
 				</p>
 				<image xml:id="img-2venn-popcorn" width="45%">
-					<shortdescription>A rectangle is drawn for the universal set U. There are two overlapping circles inside. One is labeled P and contains the number 110. The other is labeled S and contains the number 60. The intersection of the two circles contains the number 90.</shortdescription>
+					<shortdescription>A rectangle is drawn for the universal set U. There are two overlapping circles inside. One is labeled P and contains the number 110. The other is labeled S and contains the number 60. The intersection of the two circles contains the number 90. The part of P outside S is shaded.</shortdescription>
 					<latex-image>
 						\begin{tikzpicture}[scale=2/7,font=\figfont]
 							\draw[semithick,fill=white] (0,0) rectangle (21,14);
 							% Sets: Path is fill, draw is boundary only
-							\path[fill=white] (7,7) circle (5);
-							\path[fill=yellow!50] (14,7) circle (5);
+							\path[fill=yellow!50] (7,7) circle (5);
+							\path[fill=white] (14,7) circle (5);
 							\draw[semithick] (7,7) circle (5);
 							\draw[semithick] (14,7) circle (5);
 							% Set names
