@@ -48,6 +48,8 @@
       \colorlet{figcondA}{figA}
       \colorlet{figcondB}{figB}
       \colorlet{figcondAB}{figAB}
+      % Charts: the same blue in place of the website's
+      \colorlet{CustomB1}{figC}
       % White label for dark regions
       \newcommand{\figrev}[1]{\textcolor{white}{\bfseries #1}}
       % Pie charts

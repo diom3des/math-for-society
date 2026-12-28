@@ -20,6 +20,8 @@
 \tcbset{bwminimalstyle/.style={size=minimal, boxrule=-0.3pt,
   frame empty, interior empty, colframe=white, colback=white,
   colbacktitle=white, coltitle=black}}
+% Stem-and-leaf plots: no border
+\tcbset{programboxstyle/.append style={colframe=white, leftrule=0pt}}
 % Space around displayed math
 \makeatletter
 \g@addto@macro\normalsize{%
@@ -30,11 +32,64 @@
 % Keep a list with the line above it; no single lines at page breaks
 \@beginparpenalty=10000
 \clubpenalty=10000 \@clubpenalty=10000 \widowpenalty=10000
+% No blank line above an equation that starts a paragraph
+\newcommand{\pullup}{\ifvmode\if@inlabel\else\if@noskipsec\else
+  \nobreak\vskip-\baselineskip\vskip-\parskip\fi\fi\fi}
+\AtBeginEnvironment{align*}{\pullup}
+\AtBeginEnvironment{gather*}{\pullup}
+\AtBeginEnvironment{equation*}{\pullup}
 \makeatother
+% An exercise that opens with a list: a) on the same line as the number
+\newcommand{\listonfirstline}{\par\nobreak\vskip-\baselineskip\vskip-\parskip\vskip0pt
+  \setlist[enumerate,1]{topsep=0pt, partopsep=0pt}}
+% Shrink a table that is wider than the text
+\newsavebox{\tablebox}
+\newcommand{\fittable}[1]{\sbox{\tablebox}{#1}%
+  \ifdim\wd\tablebox>\linewidth \resizebox{\linewidth}{!}{\usebox{\tablebox}}%
+  \else \usebox{\tablebox}\fi}
+% A table that starts a list item: top row level with the label
+\newcommand{\itemtable}[1]{\leavevmode
+  \raisebox{\dimexpr\ht\strutbox-\height}{\fittable{#1}}\par\smallskip}
+% Title pages: large navy title, small gray date
+\renewcommand{\titlepagefont}{%
+  \renewcommand{\Huge}{\fontsize{36}{42}\selectfont\bfseries\color{navy}}}
+\newcommand{\titledate}[1]{{\normalsize\color{endgray}#1}}
+% Introduction, Attributions, Contents: less space around the title
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{20pt}
+% Keep the contents on one page
+\titlecontents{chapter}[0pt]{\contentsmargin{0em}\addvspace{0.7pc}\contentsfont\bfseries}
+  {\large\thecontentslabel\enspace}{\large}{\hfill\bfseries\thecontentspage}[\addvspace{0.3pc}]
 </xsl:param>
 
 <!-- The home page's cover photo stays out of the PDF -->
 <xsl:template match="book/introduction"/>
+
+<!-- Title page date -->
+<xsl:template match="bibinfo/date" mode="title-page">
+  <xsl:text>[3\baselineskip]&#xa;\titledate{</xsl:text>
+  <xsl:apply-templates/>
+  <xsl:text>}\\</xsl:text>
+</xsl:template>
+
+<!-- Exercises that open with a list -->
+<xsl:template match="exercise/statement/*[1][self::p]/ol[not(preceding-sibling::*) and not(preceding-sibling::text()[normalize-space()])]">
+  <xsl:text>\listonfirstline&#xa;</xsl:text>
+  <xsl:apply-imports/>
+</xsl:template>
+
+<!-- Objectives: like definitions, in slate; stay with the text that follows -->
+<xsl:template match="objectives" mode="tcb-style">
+  <xsl:text>enhanced, unbreakable, sharp corners,
+    colback=white, colframe=boxslate, coltitle=white,
+    boxrule=0pt, leftrule=0.8pt, bottomrule=0.8pt,
+    left=9pt, right=6pt, top=5pt, bottom=6pt,
+    before skip={2ex plus 0.6ex}, after={\par\nobreak\vskip 1.2ex plus 0.4ex\relax},
+    fonttitle=\blocktitlefont\upshape\bfseries,
+    attach boxed title to top left, varwidth boxed title*=0pt,
+    boxed title style={sharp corners, colback=boxslate, colframe=boxslate,
+      boxrule=0pt, left=6pt, right=6pt, top=2.5pt, bottom=2.5pt},
+    before upper app={\setlist[itemize]{itemsep=2pt, parsep=0pt, topsep=2pt}}, </xsl:text>
+</xsl:template>
 
 <!-- Definitions and facts: title tab, rule at left and bottom -->
 <xsl:template match="&DEFINITION-LIKE;|&THEOREM-LIKE;" mode="tcb-style">
@@ -68,6 +123,39 @@
   <xsl:apply-imports/>
 </xsl:template>
 
+<!-- Tables: never wider than the text -->
+<xsl:template match="tabular[not(ancestor::sidebyside or @margins or @width)]">
+  <xsl:variable name="first-in-item" select="parent::li and not(preceding-sibling::*)"/>
+  <xsl:choose>
+    <xsl:when test="$first-in-item">\itemtable{%&#xa;</xsl:when>
+    <xsl:when test="parent::table">\centering\fittable{%&#xa;</xsl:when>
+    <xsl:otherwise>\begin{center}\fittable{%&#xa;</xsl:otherwise>
+  </xsl:choose>
+  <xsl:apply-templates select="." mode="tabular-inclusion"/>
+  <xsl:text>}%&#xa;</xsl:text>
+  <xsl:if test="not($first-in-item or parent::table)">\end{center}%&#xa;</xsl:if>
+</xsl:template>
+
+<!-- Arguments (P1, P2, C) with long premises: wrap them -->
+<xsl:template match="tabular[row/cell/alert = 'P1:' and row/cell[string-length(normalize-space(.)) &gt; 70]]" mode="tabular-inclusion">
+  <xsl:variable name="table"><xsl:apply-imports/></xsl:variable>
+  <xsl:value-of select="substring-before($table, '{ll}')"/>
+  <xsl:text>{l>{\raggedright\arraybackslash}p{\dimexpr\linewidth-4.5em}}</xsl:text>
+  <xsl:value-of select="substring-after($table, '{ll}')"/>
+</xsl:template>
+
+<!-- Tables with stacked fractions: taller rows -->
+<xsl:template match="tabular[contains(., '\frac')]" mode="tabular-inclusion">
+  <xsl:text>{\renewcommand{\arraystretch}{</xsl:text>
+  <xsl:choose>
+    <xsl:when test=".//line">1.15</xsl:when>
+    <xsl:otherwise>1.35</xsl:otherwise>
+  </xsl:choose>
+  <xsl:text>}%&#xa;</xsl:text>
+  <xsl:apply-imports/>
+  <xsl:text>}%&#xa;</xsl:text>
+</xsl:template>
+
 <!-- Notes: light red, bar at left -->
 <xsl:template match="&REMARK-LIKE;" mode="tcb-style">
   <xsl:text>enhanced, runintitlestyle, after title={\space}, sharp corners,
@@ -78,17 +166,25 @@
     before upper app={\setparstyle}, </xsl:text>
 </xsl:template>
 
-<!-- Tips and key ideas: light slate box, centered title -->
+<!-- Tips and key ideas: light slate box -->
 <xsl:template match="assemblage" mode="tcb-style">
   <xsl:text>size=normal, colback=boxslate!9, colbacktitle=boxslate!9,
-    colframe=boxslate, coltitle=black, boxrule=0.6pt, arc=2pt, titlerule=0pt,
-    center title, fonttitle=\blocktitlefont\bfseries,
+    colframe=boxslate, coltitle=black, boxrule=0.6pt, arc=2pt, titlerule=0pt, toptitle=4pt,
+    fonttitle=\blocktitlefont\bfseries,
     before skip={2.6ex plus 0.6ex}, after skip={2.6ex plus 0.6ex}, </xsl:text>
 </xsl:template>
 
 <!-- Figures: caption at left -->
 <xsl:template match="figure" mode="tcb-style">
   <xsl:text>bwminimalstyle, middle=1ex, fontlower=\blocktitlefont,
+    halign lower=flush left,
+    before skip={2ex plus 0.5ex}, after skip={2ex plus 0.5ex}</xsl:text>
+</xsl:template>
+
+<!-- Stem-and-leaf listings: title at left, clear of the plot -->
+<xsl:template match="listing" mode="tcb-style">
+  <xsl:text>bwminimalstyle, bottomtitle=1.5ex, fonttitle=\blocktitlefont,
+    middle=1.5ex, fontlower=\blocktitlefont,
     halign lower=flush left,
     before skip={2ex plus 0.5ex}, after skip={2ex plus 0.5ex}</xsl:text>
 </xsl:template>
