@@ -501,7 +501,7 @@
 					The set <m>A^C</m> contains all elements not in set <m>A</m>. This means that <m>A^C \cap B</m> contains elements that are not in <m>A</m> and are in <m>B</m>. That is, it contains the elements of <m>B</m> that are not in <m>A</m> as shown in the following Venn diagram.
 				</p>
 				<figure xml:id="fig-venn-ex-with-complement">
-					<caption>A Venn diagram illustrating the set <m>A^C \cap B</m> shaded in yellow.</caption>
+					<caption>A Venn diagram illustrating the set <m>A^C \cap B</m> shaded.</caption>
 					<image width="45%" xml:id="img-venn-ex-with-complement">
 						<shortdescription>
 							A Venn diagram with two circles, one for A and one for B, which overlap in the middle.  The shaded region is a crescent shape in B that is not in A.

@@ -246,13 +246,13 @@
 			</sidebyside>
 			<sidebyside>
 				<p>
-					To compute <m>P(A)</m> we ignore <m>B</m> and take the ratio of the yellow area in <m>A</m> to the area of the whole box. This is equivalent to saying that
+					To compute <m>P(A)</m> we ignore <m>B</m> and take the ratio of the shaded area in <m>A</m> to the area of the whole box. This is equivalent to saying that
 					<md>
 						P(A) = \frac{P(A)}{P(S)} = \frac{P(A)}{1}
 					</md>
 				</p>
 				<p>
-					When computing <m>P(A\mid B)</m>, we know <m>B</m> has happened, so we are in the pink area above.  To figure out how likely <m>A</m> is, we take the ratio of the area in common to <m>A</m> and <m>B</m> to the area in <m>B</m>. This is equivalent to saying that 
+					When computing <m>P(A\mid B)</m>, we know <m>B</m> has happened, so we are inside circle <m>B</m> above.  To figure out how likely <m>A</m> is, we take the ratio of the area in common to <m>A</m> and <m>B</m> to the area in <m>B</m>. This is equivalent to saying that 
 					<md>
 						P(A\mid B) = \frac{P(A\cap B)}{P(B)}
 					</md>
