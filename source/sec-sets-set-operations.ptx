@@ -205,7 +205,7 @@
 									\node[align=center] at (4.65,2) {U = All books \\ in the library};
 
 									% Draw the yellow circle for research-relevant books
-									\filldraw[fill=yellow!70, draw=black, thick] (1.75,2) circle (1.5);
+									\filldraw[fill=figshade, draw=black, thick] (1.75,2) circle (1.5);
 
 									% Add label for the research books - on four lines
 									\node[align=center] at (1.75,2) {Books \\ relevant to \\ your research \\ project};
@@ -230,7 +230,7 @@
 									\node[align=center] at (4.65,2) {U = All your \\ Facebook \\ friends};
 							
 									% Draw the yellow circle for the subset
-									\filldraw[fill=yellow!70, draw=black, thick] (1.75,2) circle (1.5);
+									\filldraw[fill=figshade, draw=black, thick] (1.75,2) circle (1.5);
 							
 									% Add label for the subset
 									\node[align=center] at (1.75,2) {Coworkers};
@@ -255,7 +255,7 @@
 									\node[align=center] at (4.65,2) {U = All whole \\ numbers};
 							
 									% Draw the yellow circle for the subset
-									\filldraw[fill=yellow!70, draw=black, thick] (1.75,2) circle (1.5);
+									\filldraw[fill=figshade, draw=black, thick] (1.75,2) circle (1.5);
 							
 									% Add label for the subset
 									\node[align=center] at (1.75,2) {All prime \\numbers};
@@ -382,7 +382,7 @@
 				</p>
 	  	</statement>
 	  </definition>
-		<sidebyside widths="33% 33% 33%">
+		<sidebyside widths="31% 31% 31%">
 			<figure>
 				<caption>The <alert>intersection</alert> is the shaded region where the two sets overlap. It contains the elements in <m>A</m> <alert>and</alert> <m>B</m>.</caption>
 				<image xml:id="img-set-intersection" width="100%">
@@ -398,7 +398,7 @@
 						% Intersection area
 						\begin{scope}
 								\clip (0.875,1) circle (0.75);
-								\fill[yellow!70] (1.75,1) circle (0.75);
+								\fill[figshade] (1.75,1) circle (0.75);
 						\end{scope}
 				
 						% Labels
@@ -422,9 +422,9 @@
 							% Define the universe as a rectangle
 							\draw[thin] (0,0) rectangle (2.625,2);
 							% Draw A
-							\draw[fill=yellow!70] (0.875,1) circle (0.75);
+							\draw[fill=figshade] (0.875,1) circle (0.75);
 							% Draw B
-							\draw[fill=yellow!70] (1.75,1) circle (0.75);
+							\draw[fill=figshade] (1.75,1) circle (0.75);
 							% Labels
 							\node[align=center] at (0.6,1) {$A$};
 							\node[align=center] at (2.025,1) {$B$};
@@ -444,7 +444,7 @@
 					<latex-image>
 						\begin{tikzpicture}[font=\figfont]
 							% Define the universe as a rectangle
-							\draw[thin, fill=yellow!70] (0,0) rectangle (2.625,2);
+							\draw[thin, fill=figshade] (0,0) rectangle (2.625,2);
 							% Draw A
 							\filldraw[fill=white, draw=black, thin] (0.875,1) circle (0.75);
 							% labels
@@ -517,7 +517,7 @@
 								% A complement intersect B area
 								\begin{scope}
 										\clip (0,0) rectangle (2.625,2);
-										\fill[yellow!70] (1.75,1) circle (0.75);
+										\fill[figshade] (1.75,1) circle (0.75);
 										\begin{scope}
 												\clip (0.875,1) circle (0.75);
 												\fill[white] (1.75,1) circle (0.75);
@@ -1187,7 +1187,7 @@
 						<image xml:id="img-exer-sets-demorgan-a">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. Everything except the overlap of the two circles is shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillNotAorNotB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1201,7 +1201,7 @@
 						<image xml:id="img-exer-sets-demorgan-b">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. Everything except the overlap of the two circles is shaded, the same region as in part a.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillNotA\fillNotB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1215,7 +1215,7 @@
 						<image xml:id="img-exer-sets-demorgan-c">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. Only the region outside both circles is shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillNotAorB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1335,7 +1335,7 @@
 						<image xml:id="img-exer-sets-shading-two-a">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. Only the part of circle A outside circle B is shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillOnlyA
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1349,7 +1349,7 @@
 						<image xml:id="img-exer-sets-shading-two-b">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. The overlap of the two circles and the region outside both circles are shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillACapB\fillNotAorB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1363,7 +1363,7 @@
 						<image xml:id="img-exer-sets-shading-two-c">
 							<shortdescription>A Venn diagram of two overlapping sets A and B inside a rectangle labeled U. The part of A outside B and the part of B outside A are shaded; the overlap and the region outside both circles are not.</shortdescription>
 							<latex-image>
-								\begin{venndiagram2sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram2sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillOnlyA\fillOnlyB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram2sets}
@@ -1425,7 +1425,7 @@
 						<image xml:id="img-exer-sets-shading-three-a">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. Only the part of B outside both A and C is shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillOnlyB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1439,7 +1439,7 @@
 						<image xml:id="img-exer-sets-shading-three-b">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. Every region where at least two circles overlap is shaded, including the center where all three overlap.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillACapB\fillACapC\fillBCapC
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1453,7 +1453,7 @@
 						<image xml:id="img-exer-sets-shading-three-c">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. Everything is shaded except the center region where all three circles overlap.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillNotABC\fillOnlyA\fillOnlyB\fillOnlyC\fillACapBNotC\fillACapCNotB\fillBCapCNotA
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1505,7 +1505,7 @@
 						<image xml:id="img-exer-sets-distributive-a">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. All of circles A and B are shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillA\fillB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1519,7 +1519,7 @@
 						<image xml:id="img-exer-sets-distributive-b">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. All of circles A and C are shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillA\fillC
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1533,7 +1533,7 @@
 						<image xml:id="img-exer-sets-distributive-c">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. All of circle A is shaded, along with the overlap of B and C.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillA\fillBCapC
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1557,7 +1557,7 @@
 						<image xml:id="img-exer-sets-name-region-a">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. All of circles A and B are shaded, including their overlaps with C. The part of C outside A and B, and the region outside all circles, are not shaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillA\fillB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1571,7 +1571,7 @@
 						<image xml:id="img-exer-sets-name-region-b">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. Everything outside circle B is shaded; all of circle B is unshaded.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillNotB
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}
@@ -1585,7 +1585,7 @@
 						<image xml:id="img-exer-sets-name-region-c">
 							<shortdescription>A Venn diagram of three overlapping circles A, B, and C in a rectangle labeled U. All of circle C is shaded except the center region where all three circles overlap.</shortdescription>
 							<latex-image>
-								\begin{venndiagram3sets}[shade=yellow!70, tikzoptions={font=\figfont}]
+								\begin{venndiagram3sets}[shade=figshade, tikzoptions={font=\figfont}]
 									\fillOnlyC\fillACapCNotB\fillBCapCNotA
 									\node[below left] at (venn top right) {$U$};
 								\end{venndiagram3sets}

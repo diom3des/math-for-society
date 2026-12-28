@@ -11,7 +11,7 @@
     <target name="web" format="html">
       <stringparams debug.rs.version="8.3.3" />
     </target>
-    <target name="print" format="pdf" />
+    <target name="print" format="pdf" xsl="print.xsl" latex-source="yes" />
   </targets>
 </project>
 

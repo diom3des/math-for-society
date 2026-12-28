@@ -86,7 +86,7 @@
 							\draw[semithick] (0,0) rectangle (21,14);
 							% Sets: Path is fill, draw is bddry
 							\path[fill=white] (7,7) circle (5);
-							\path[fill=yellow!50] (14,7) circle (5);
+							\path[fill=figshade] (14,7) circle (5);
 							\draw[semithick] (7,7) circle (5);
 							\draw[semithick] (14,7) circle (5);
 							% Set names
@@ -152,7 +152,7 @@
 						\draw[semithick,fill=white] (0,0) rectangle (21,14);
 						% Sets: Path is fill, draw is boundary only
 						\path[fill=white] (7,7) circle (5);
-						\path[fill=yellow!50] (14,7) circle (5);
+						\path[fill=figshade] (14,7) circle (5);
 						\draw[semithick] (7,7) circle (5);
 						\draw[semithick] (14,7) circle (5);
 						% Set names
@@ -218,7 +218,7 @@
 							\draw[semithick,fill=white] (0,0) rectangle (21,14);
 							% Sets: Path is fill, draw is boundary only
 							\path[fill=white] (7,7) circle (5);
-							\path[fill=yellow!50] (14,7) circle (5);
+							\path[fill=figshade] (14,7) circle (5);
 							\draw[semithick] (7,7) circle (5);
 							\draw[semithick] (14,7) circle (5);
 							% Set names
@@ -300,24 +300,24 @@
 										labelOnlyAB={$b$},
 										labelOnlyAC={$d$},
 										labelOnlyBC={$f$},
-										labelABC={$e$},
+										labelABC={\figrev{$e$}},
 										labelNotABC={$h$},
 								]
 
 								% Add shading for subregions
-								\setkeys{venn}{shade=yellow!25}
+								\setkeys{venn}{shade=figA}
 								\fillOnlyA
-								\setkeys{venn}{shade=cyan!25}
+								\setkeys{venn}{shade=figB}
 								\fillOnlyB
-								\setkeys{venn}{shade=magenta!25}
+								\setkeys{venn}{shade=figC}
 								\fillOnlyC
-								\setkeys{venn}{shade=green!15}
+								\setkeys{venn}{shade=figAB}
 								\fillACapBNotC
-								\setkeys{venn}{shade=orange!15}
+								\setkeys{venn}{shade=figAC}
 								\fillACapCNotB
-								\setkeys{venn}{shade=violet!25}
+								\setkeys{venn}{shade=figBC}
 								\fillBCapCNotA
-								\setkeys{venn}{shade=white!25}
+								\setkeys{venn}{shade=figABC}
 								\fillACapBCapC
 								\setkeys{venn}{shade=white}
 								\fillNotABC
@@ -362,24 +362,24 @@
 										labelOnlyAB={6},
 										labelOnlyAC={4},
 										labelOnlyBC={7},
-										labelABC={3},
+										labelABC={\figrev{3}},
 										labelNotABC={7},
 								]
 
 								% Add shading for subregions
-								\setkeys{venn}{shade=yellow!25}
+								\setkeys{venn}{shade=figA}
 								\fillOnlyA
-								\setkeys{venn}{shade=cyan!25}
+								\setkeys{venn}{shade=figB}
 								\fillOnlyB
-								\setkeys{venn}{shade=magenta!25}
+								\setkeys{venn}{shade=figC}
 								\fillOnlyC
-								\setkeys{venn}{shade=green!15}
+								\setkeys{venn}{shade=figAB}
 								\fillACapBNotC
-								\setkeys{venn}{shade=orange!15}
+								\setkeys{venn}{shade=figAC}
 								\fillACapCNotB
-								\setkeys{venn}{shade=violet!25}
+								\setkeys{venn}{shade=figBC}
 								\fillBCapCNotA
-								\setkeys{venn}{shade=white!25}
+								\setkeys{venn}{shade=figABC}
 								\fillACapBCapC
 								\setkeys{venn}{shade=white}
 								\fillNotABC
@@ -465,24 +465,24 @@
 							labelOnlyAB={5},
 							labelOnlyAC={3},
 							labelOnlyBC={9},
-							labelABC={1},
+							labelABC={\figrev{1}},
 							labelNotABC={40},
 							]
 					
 							% Add shading for subregions
-							\setkeys{venn}{shade=yellow!25}
+							\setkeys{venn}{shade=figA}
 							\fillOnlyA
-							\setkeys{venn}{shade=cyan!25}
+							\setkeys{venn}{shade=figB}
 							\fillOnlyB
-							\setkeys{venn}{shade=magenta!25}
+							\setkeys{venn}{shade=figC}
 							\fillOnlyC
-							\setkeys{venn}{shade=green!15}
+							\setkeys{venn}{shade=figAB}
 							\fillACapBNotC
-							\setkeys{venn}{shade=orange!15}
+							\setkeys{venn}{shade=figAC}
 							\fillACapCNotB
-							\setkeys{venn}{shade=violet!25}
+							\setkeys{venn}{shade=figBC}
 							\fillBCapCNotA
-							\setkeys{venn}{shade=white!25}
+							\setkeys{venn}{shade=figABC}
 							\fillACapBCapC
 							\setkeys{venn}{shade=white}
 							\fillNotABC
@@ -572,24 +572,24 @@
 								labelOnlyAB={$x$},
 								labelOnlyAC={7},
 								labelOnlyBC={4},
-								labelABC={5},
+								labelABC={\figrev{5}},
 								labelNotABC={8},
 								]
 
 								% Add shading for subregions
-								\setkeys{venn}{shade=yellow!25}
+								\setkeys{venn}{shade=figA}
 								\fillOnlyA
-								\setkeys{venn}{shade=cyan!25}
+								\setkeys{venn}{shade=figB}
 								\fillOnlyB
-								\setkeys{venn}{shade=magenta!25}
+								\setkeys{venn}{shade=figC}
 								\fillOnlyC
-								\setkeys{venn}{shade=green!15}
+								\setkeys{venn}{shade=figAB}
 								\fillACapBNotC
-								\setkeys{venn}{shade=orange!15}
+								\setkeys{venn}{shade=figAC}
 								\fillACapCNotB
-								\setkeys{venn}{shade=violet!25}
+								\setkeys{venn}{shade=figBC}
 								\fillBCapCNotA
-								\setkeys{venn}{shade=white!25}
+								\setkeys{venn}{shade=figABC}
 								\fillACapBCapC
 								\setkeys{venn}{shade=white}
 								\fillNotABC
@@ -634,24 +634,24 @@
 							labelOnlyAB={14},
 							labelOnlyAC={7},
 							labelOnlyBC={4},
-							labelABC={5},
+							labelABC={\figrev{5}},
 							labelNotABC={8},
 							]
 
 							% Add shading for subregions
-							\setkeys{venn}{shade=yellow!25}
+							\setkeys{venn}{shade=figA}
 							\fillOnlyA
-							\setkeys{venn}{shade=cyan!25}
+							\setkeys{venn}{shade=figB}
 							\fillOnlyB
-							\setkeys{venn}{shade=magenta!25}
+							\setkeys{venn}{shade=figC}
 							\fillOnlyC
-							\setkeys{venn}{shade=green!15}
+							\setkeys{venn}{shade=figAB}
 							\fillACapBNotC
-							\setkeys{venn}{shade=orange!15}
+							\setkeys{venn}{shade=figAC}
 							\fillACapCNotB
-							\setkeys{venn}{shade=violet!25}
+							\setkeys{venn}{shade=figBC}
 							\fillBCapCNotA
-							\setkeys{venn}{shade=white!25}
+							\setkeys{venn}{shade=figABC}
 							\fillACapBCapC
 							\setkeys{venn}{shade=white}
 							\fillNotABC
