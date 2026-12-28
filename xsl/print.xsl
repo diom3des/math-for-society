@@ -27,17 +27,22 @@
 \g@addto@macro\normalsize{%
   \setlength\abovedisplayskip{6pt plus 2pt minus 3pt}%
   \setlength\belowdisplayskip{6pt plus 2pt minus 3pt}%
-  \setlength\abovedisplayshortskip{3pt plus 2pt}%
-  \setlength\belowdisplayshortskip{5pt plus 2pt minus 2pt}}
+  \setlength\abovedisplayshortskip{6pt plus 2pt minus 3pt}%
+  \setlength\belowdisplayshortskip{6pt plus 2pt minus 3pt}}
 % Keep a list with the line above it; no single lines at page breaks
 \@beginparpenalty=10000
 \clubpenalty=10000 \@clubpenalty=10000 \widowpenalty=10000
-% No blank line above an equation that starts a paragraph
-\newcommand{\pullup}{\ifvmode\if@inlabel\else\if@noskipsec\else
-  \nobreak\vskip-\baselineskip\vskip-\parskip\fi\fi\fi}
-\AtBeginEnvironment{align*}{\pullup}
-\AtBeginEnvironment{gather*}{\pullup}
-\AtBeginEnvironment{equation*}{\pullup}
+% Equation that starts a paragraph: no blank line above
+\newcommand{\pullup}{\ifvmode\if@inlabel\else\if@noskipsec\else\if@endpe\else
+  \nobreak\vskip-\baselineskip\vskip-\parskip\fi\fi\fi\fi}
+% Equation that ends a paragraph: even space below, before text or a box
+\def\eqend#1\ignorespaces\fi{#1\fi\eqendcheck}
+\newcommand{\eqendcheck}{\@ifnextchar\par{\par\vskip-0.5\parskip}{%
+  \@ifnextchar\begin{\par}{\ignorespaces}}}
+\AddToHook{env/align*/before}{\pullup}\AddToHook{env/align*/after}{\eqend}
+\AddToHook{env/gather*/before}{\pullup}\AddToHook{env/gather*/after}{\eqend}
+\AddToHook{env/equation*/before}{\pullup}\AddToHook{env/equation*/after}{\eqend}
+\setlength{\jot}{4.5pt}
 \makeatother
 % An exercise that opens with a list: a) on the same line as the number
 \newcommand{\listonfirstline}{\par\nobreak\vskip-\baselineskip\vskip-\parskip\vskip0pt
@@ -50,6 +55,28 @@
 % A table that starts a list item: top row level with the label
 \newcommand{\itemtable}[1]{\leavevmode
   \raisebox{\dimexpr\ht\strutbox-\height}{\fittable{#1}}\par\smallskip}
+% Lists: parts closer together than exercises
+\setlist{topsep=3pt plus 1pt, partopsep=0pt, itemsep=0pt, parsep=3.5pt plus 1pt}
+\tcbset{exercisespacingstyle/.style={before skip={2.2ex plus 0.6ex}}}
+% Headings: same space above every subsection; number gap as in sections
+\RenewDocumentEnvironment{introduction}{m}
+  {\notblank{#1}{\noindent\textbf{#1}\space}{}}{\par}
+\titleformat{\subsubsection}[hang]
+  {\divisionfont\normalsize\bfseries}{\thesubsubsection}{1ex}{#1}
+% No heading alone at the bottom of a page
+\usepackage{needspace}
+\AddToHook{cmd/section/before}{\Needspace*{10\baselineskip}}
+\AddToHook{cmd/subsection/before}{\Needspace*{8\baselineskip}}
+\AddToHook{cmd/subsubsection/before}{\Needspace*{8\baselineskip}}
+% Chapter openers fit on one page
+\titleformat{\chapter}[display]
+  {\divisionfont\huge\bfseries}{\divisionnameptx\space\thechapter}{10pt}{\Huge#1}
+\titlespacing*{\chapter}{0pt}{20pt}{28pt}
+\AddToHook{cmd/section/before}{\ifnum\value{chapter}>0
+  \ifnum\value{section}=0 \clearpage\fi\fi}
+% No "Back Matter" line in the contents
+\AtBeginDocument{\let\tocline\addcontentsline
+  \renewcommand{\addcontentsline}[3]{\ifstrequal{#2}{part}{}{\tocline{#1}{#2}{#3}}}}
 % Title pages: large navy title, small gray date
 \renewcommand{\titlepagefont}{%
   \renewcommand{\Huge}{\fontsize{36}{42}\selectfont\bfseries\color{navy}}}
@@ -91,8 +118,8 @@
     before upper app={\setlist[itemize]{itemsep=2pt, parsep=0pt, topsep=2pt}}, </xsl:text>
 </xsl:template>
 
-<!-- Definitions and facts: title tab, rule at left and bottom -->
-<xsl:template match="&DEFINITION-LIKE;|&THEOREM-LIKE;" mode="tcb-style">
+<!-- Definitions, facts, and principles: title tab, rule at left and bottom -->
+<xsl:template match="&DEFINITION-LIKE;|&THEOREM-LIKE;|&AXIOM-LIKE;" mode="tcb-style">
   <xsl:text>enhanced, unbreakable, sharp corners,
     colback=white, colframe=navy, coltitle=white,
     boxrule=0pt, leftrule=0.8pt, bottomrule=0.8pt,
@@ -158,7 +185,7 @@
 
 <!-- Notes: light red, bar at left -->
 <xsl:template match="&REMARK-LIKE;" mode="tcb-style">
-  <xsl:text>enhanced, runintitlestyle, after title={\space}, sharp corners,
+  <xsl:text>enhanced, unbreakable, runintitlestyle, after title={\space}, sharp corners,
     colback=boxred!6, colframe=boxred, coltitle=black,
     boxrule=0pt, leftrule=3pt,
     left=8pt, right=8pt, top=5pt, bottom=5pt,
@@ -168,7 +195,7 @@
 
 <!-- Tips and key ideas: light slate box -->
 <xsl:template match="assemblage" mode="tcb-style">
-  <xsl:text>size=normal, colback=boxslate!9, colbacktitle=boxslate!9,
+  <xsl:text>unbreakable, size=normal, colback=boxslate!9, colbacktitle=boxslate!9,
     colframe=boxslate, coltitle=black, boxrule=0.6pt, arc=2pt, titlerule=0pt, toptitle=4pt,
     fonttitle=\blocktitlefont\bfseries,
     before skip={2.6ex plus 0.6ex}, after skip={2.6ex plus 0.6ex}, </xsl:text>
@@ -191,7 +218,8 @@
 
 <!-- Drawings with a set print width; the rest use @width -->
 <xsl:template match="image" mode="print-width"/>
-<xsl:template match="image[contains(latex-image, 'FIGWIDTH 5.5in')]" mode="print-width">5.5in</xsl:template>
+<xsl:template match="image[contains(latex-image, 'FIGWIDTH 5.5in')]" mode="print-width">5.1in</xsl:template>
+<xsl:template match="image[@xml:id = 'img-ex-counting-tree-2-step']" mode="print-width">2.2in</xsl:template>
 <!-- Probability trees -->
 <xsl:template match="image[contains(latex-image, 'edge label/.style={pos=0.55')]" mode="print-width">2.7in</xsl:template>
 <!-- Venn diagrams: three sets, then one or two -->

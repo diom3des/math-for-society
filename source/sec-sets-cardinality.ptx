@@ -134,9 +134,9 @@
 				Let <m>X</m> be the set of all people who have used X, and <m>F</m> be the set of all people who have used Facebook.  Since we only know percentages, we let <m>n</m> represent the proportion of those surveyed in each set, so <m>n(F)=0.70</m> and <m>n(X)=0.40</m>. It is tempting to simply add these two numbers together to compute the size of <m>F \cup X</m>, but this is <em>incorrect</em> because doing so would count those who use both services twice.  
 				To correct for this, we can add <m>n(X)</m> to <m>n(F)</m> and then subtract those in the intersection that have been added twice. That is,
 				<md>
-					<mrow>n(F\cup X) =\amp n(F) + n(X) - n(F\cap X) </mrow>
-					<mrow> =\amp 0.70+0.40-0.20 </mrow>
-					<mrow> =\amp 0.90</mrow>
+					<mrow>n(F\cup X) \amp= n(F) + n(X) - n(F\cap X) </mrow>
+					<mrow> \amp= 0.70+0.40-0.20 </mrow>
+					<mrow> \amp= 0.90</mrow>
 				</md>
 				Thus, 90% of the people surveyed have used Facebook or X.
 			</p>
@@ -418,14 +418,14 @@
 				<p>
 				 Label the sets of people buying couches, rugs, and lamps by <m>C</m>, <m>R</m>, and <m>L</m>. Let <m>U</m> denote the universal set. Then we know from the given problem statement that 
 				 <md>
-					<mrow> n(C) =\amp 12, </mrow>
-					<mrow> n(R) =\amp 18, </mrow>
-					<mrow> n(L) =\amp 24, </mrow>
-					<mrow> n(C\cap R) =\amp 6, </mrow>
-					<mrow> n(C\cap L) =\amp 4, </mrow>
-					<mrow> n(L\cap R) =\amp 10, </mrow>
-					<mrow> n(C\cap R\cap L) =\amp 1, </mrow>
-					<mrow> n(U) =\amp 75. </mrow>
+					<mrow> n(C) \amp= 12, </mrow>
+					<mrow> n(R) \amp= 18, </mrow>
+					<mrow> n(L) \amp= 24, </mrow>
+					<mrow> n(C\cap R) \amp= 6, </mrow>
+					<mrow> n(C\cap L) \amp= 4, </mrow>
+					<mrow> n(L\cap R) \amp= 10, </mrow>
+					<mrow> n(C\cap R\cap L) \amp= 1, </mrow>
+					<mrow> n(U) \amp= 75. </mrow>
 				 </md>
 				 Use this information to create a Venn diagram with three interlocking circles labeled <m>C</m>, <m>R</m>, and <m>L</m>. To begin, use the fact that <m>n(C\cap R\cap L) = 1</m> to fill in the center of the diagram.
 				</p>
@@ -438,8 +438,8 @@
 				<p>
 					Finally, the number in <m>(C\cup R\cup L)^C</m> is the total of 75 less those accounted for in <m>C\cup R\cup L</m>. That is,
 					<md>
-						<mrow> n((C\cup R\cup L)^C) =\amp 75-(3+5+1+3+3+9+11) </mrow>
-						<mrow> =\amp 75-35 =40. </mrow>
+						<mrow> n((C\cup R\cup L)^C) \amp= 75-(3+5+1+3+3+9+11) </mrow>
+						<mrow> \amp= 75-35 =40. </mrow>
 					</md>
 					These values are shown in the figure below.
 				</p>
@@ -601,9 +601,9 @@
 				<p>
 					All 75 shoppers belong to exactly one of the eight regions, so the regions must add up to 75:
 					<md>
-						<mrow> (34-x) + (25-x) + 6 + x + 7 + 4 + 5 + 8 =\amp 75 </mrow>
-						<mrow> 89 - x =\amp 75 </mrow>
-						<mrow> x =\amp 14. </mrow>
+						<mrow> (34-x) + (25-x) + 6 + x + 7 + 4 + 5 + 8 \amp= 75 </mrow>
+						<mrow> 89 - x \amp= 75 </mrow>
+						<mrow> x \amp= 14. </mrow>
 					</md>
 					So 14 shoppers bought vegetables and baked goods but not flowers. The question asks for everyone who bought vegetables and baked goods, which also includes the 5 who bought all three. Therefore <m>14 + 5 = 19</m> shoppers bought vegetables and baked goods.
 				</p>
@@ -1566,9 +1566,9 @@
 				<p>
 					All 80 members belong to exactly one of the eight regions:
 					<md>
-						<mrow> (24 - x) + (19 - x) + 12 + x + 10 + 7 + 4 + 9 =\amp 80 </mrow>
-						<mrow> 85 - x =\amp 80 </mrow>
-						<mrow> x =\amp 5. </mrow>
+						<mrow> (24 - x) + (19 - x) + 12 + x + 10 + 7 + 4 + 9 \amp= 80 </mrow>
+						<mrow> 85 - x \amp= 80 </mrow>
+						<mrow> x \amp= 5. </mrow>
 					</md>
 					So running only is <m>24 - 5 = 19</m> and climbing only is <m>19 - 5 = 14</m>.
 				</p>

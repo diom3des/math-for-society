@@ -339,10 +339,10 @@
       </p>
       <p>
         <md>
-          <mrow> A =\amp P\left(1+\frac{r}{n}\right)^{nt} </mrow>
-          <mrow> =\amp \$3{,}500\left(1+\frac{0.09}{12}\right)^{12\cdot 4} </mrow>
-          <mrow> =\amp \$3{,}500(1+0.0075)^{48}</mrow>
-          <mrow> \approx\amp \$5{,}009.92.</mrow>
+          <mrow> A \amp= P\left(1+\frac{r}{n}\right)^{nt} </mrow>
+          <mrow> \amp= \$3{,}500\left(1+\frac{0.09}{12}\right)^{12\cdot 4} </mrow>
+          <mrow> \amp= \$3{,}500(1+0.0075)^{48}</mrow>
+          <mrow> \amp\approx \$5{,}009.92.</mrow>
         </md>
       </p>
       <p>
@@ -363,10 +363,10 @@
         </p>
         <p>
           <md>
-            <mrow> A =\amp P\left(1+\frac{r}{n}\right)^{nt} </mrow>
-            <mrow> \$5{,}000 =\amp P\left(1+\frac{0.09}{365}\right)^{365\cdot 5} </mrow>
-            <mrow> \$5{,}000 =\amp P(1.00024658)^{1825}</mrow>
-            <mrow> \$5{,}000 =\amp P(1.56822519).</mrow>
+            <mrow> A \amp= P\left(1+\frac{r}{n}\right)^{nt} </mrow>
+            <mrow> \$5{,}000 \amp= P\left(1+\frac{0.09}{365}\right)^{365\cdot 5} </mrow>
+            <mrow> \$5{,}000 \amp= P(1.00024658)^{1825}</mrow>
+            <mrow> \$5{,}000 \amp= P(1.56822519).</mrow>
           </md>
           Dividing to solve for <m>P</m> yields
           <md>
@@ -394,16 +394,16 @@
           </p>
           <p>
             <md>
-              <mrow> A =\amp P\left(1+\frac{r}{n}\right)^{nt} </mrow>
-              <mrow> \$6{,}000 =\amp \$4{,}000\left(1+\frac{0.04}{1}\right)^{1\cdot t} </mrow>
-              <mrow> \$6{,}000 =\amp \$4{,}000(1.04)^{t}</mrow>
+              <mrow> A \amp= P\left(1+\frac{r}{n}\right)^{nt} </mrow>
+              <mrow> \$6{,}000 \amp= \$4{,}000\left(1+\frac{0.04}{1}\right)^{1\cdot t} </mrow>
+              <mrow> \$6{,}000 \amp= \$4{,}000(1.04)^{t}</mrow>
               <mrow> \frac{\$6{,}000}{\$4{,}000} = 1.5 \amp= 1.04^t. </mrow>
             </md>
             To solve for <m>t</m> in the exponent we must take the logarithm of both sides:
             <md>
-              <mrow> \log(1.5) =\amp \log(1.04^t) </mrow>
-              <mrow> \log(1.5) =\amp t\log(1.04) </mrow>
-              <mrow> t =\amp \frac{\log(1.5)}{\log(1.04)} \approx 10.338. </mrow>
+              <mrow> \log(1.5) \amp= \log(1.04^t) </mrow>
+              <mrow> \log(1.5) \amp= t\log(1.04) </mrow>
+              <mrow> t \amp= \frac{\log(1.5)}{\log(1.04)} \approx 10.338. </mrow>
             </md>
           </p>
           <p>
@@ -734,8 +734,8 @@
         <p>
           Here <m>nt = 12(4) = 48</m>.
           <md>
-            <mrow>\$8{,}000 =\amp P\left(1+\frac{0.075}{12}\right)^{48}</mrow>
-            <mrow>P =\amp \frac{\$8{,}000}{(1.00625)^{48}} \approx \$5{,}932.08</mrow>
+            <mrow>\$8{,}000 \amp= P\left(1+\frac{0.075}{12}\right)^{48}</mrow>
+            <mrow>P \amp= \frac{\$8{,}000}{(1.00625)^{48}} \approx \$5{,}932.08</mrow>
           </md>
           You should invest $5,932.08.
         </p>
@@ -788,8 +788,8 @@
         <p>
           Here <m>nt = 12(6) = 72</m>.
           <md>
-            <mrow>\$15{,}000 =\amp P\left(1+\frac{0.038}{12}\right)^{72}</mrow>
-            <mrow>P =\amp \frac{\$15{,}000}{\left(1+\frac{0.038}{12}\right)^{72}} \approx \$11{,}946.17</mrow>
+            <mrow>\$15{,}000 \amp= P\left(1+\frac{0.038}{12}\right)^{72}</mrow>
+            <mrow>P \amp= \frac{\$15{,}000}{\left(1+\frac{0.038}{12}\right)^{72}} \approx \$11{,}946.17</mrow>
           </md>
           They should deposit $11,946.17. The interest is <m>\$15{,}000 - \$11{,}946.17 = \$3{,}053.83</m>.
         </p>
@@ -805,10 +805,10 @@
       <solution>
         <p>
           <md>
-            <mrow>\$9{,}000 =\amp \$6{,}000\left(1+\frac{0.045}{12}\right)^{12t}</mrow>
-            <mrow>1.5 =\amp (1.00375)^{12t}</mrow>
-            <mrow>\log(1.5) =\amp 12t\log(1.00375)</mrow>
-            <mrow>t =\amp \frac{\log(1.5)}{12\log(1.00375)} \approx 9.03 \text{ years}</mrow>
+            <mrow>\$9{,}000 \amp= \$6{,}000\left(1+\frac{0.045}{12}\right)^{12t}</mrow>
+            <mrow>1.5 \amp= (1.00375)^{12t}</mrow>
+            <mrow>\log(1.5) \amp= 12t\log(1.00375)</mrow>
+            <mrow>t \amp= \frac{\log(1.5)}{12\log(1.00375)} \approx 9.03 \text{ years}</mrow>
           </md>
           That is about 108.3 months. After 108 months the balance is about $8,989.00, and after 109 months it is about $9,022.71, so the balance first passes $9,000 at the end of month 109 (9 years and 1 month).
         </p>
@@ -850,10 +850,10 @@
               <p>
                 Doubling means <m>A = \$600</m>.
                 <md>
-                  <mrow>\$600 =\amp \$300(1.005)^{4t}</mrow>
-                  <mrow>2 =\amp 1.005^{4t}</mrow>
-                  <mrow>4t =\amp \frac{\log 2}{\log 1.005} \approx 138.98</mrow>
-                  <mrow>t \approx\amp 34.7 \text{ years}</mrow>
+                  <mrow>\$600 \amp= \$300(1.005)^{4t}</mrow>
+                  <mrow>2 \amp= 1.005^{4t}</mrow>
+                  <mrow>4t \amp= \frac{\log 2}{\log 1.005} \approx 138.98</mrow>
+                  <mrow>t \amp\approx 34.7 \text{ years}</mrow>
                 </md>
                 Because interest is paid quarterly, the balance first passes $600 after 139 quarters (34.75 years).
               </p>
@@ -918,8 +918,8 @@
       <solution>
         <p>
           <md>
-            <mrow>\left(1+\frac{0.054}{12}\right)^{12} - 1 \approx\amp 0.0554 \text{, or } 5.54\%</mrow>
-            <mrow>\left(1+\frac{0.055}{2}\right)^{2} - 1 \approx\amp 0.0558 \text{, or } 5.58\%</mrow>
+            <mrow>\left(1+\frac{0.054}{12}\right)^{12} - 1 \amp\approx 0.0554 \text{, or } 5.54\%</mrow>
+            <mrow>\left(1+\frac{0.055}{2}\right)^{2} - 1 \amp\approx 0.0558 \text{, or } 5.58\%</mrow>
           </md>
           The account paying 5.5% compounded semiannually pays more.
         </p>

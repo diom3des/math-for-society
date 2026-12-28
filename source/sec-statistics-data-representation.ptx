@@ -696,11 +696,11 @@
 									ybar=0pt,
 									bar width=.5cm,
 									width=12cm,
-									height=8cm,
+									height=6.2cm,
 									axis line style={thick},
 									tick style={thick},
 							]
-							\addplot[fill=CustomB2, draw=black] coordinates {
+							\addplot[fill=CustomB1, draw=white] coordinates {
 									(1,1)   % Anchovies
 									(2,10)  % Bacon
 									(3,17)  % Cheese
@@ -1097,7 +1097,7 @@
 											width=12cm,
 											height=8cm
 										]
-										\addplot+[ybar interval,fill=CustomB2, draw=lightgray] plot coordinates { (8, 17) (10, 8) (12, 13) (14, 10) (16, 16) (18,0) };
+										\addplot+[ybar interval,fill=CustomB1, draw=white] plot coordinates { (8, 17) (10, 8) (12, 13) (14, 10) (16, 16) (18,0) };
 									\end{axis}
 								\end{tikzpicture}
 							</latex-image>
@@ -1334,9 +1334,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 3)
 															(5, 5)
 															(10, 8)
@@ -1377,9 +1377,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 3)
 															(5, 5)
 															(10, 10)
@@ -1422,9 +1422,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 4)
 															(5, 7)
 															(10, 11)
@@ -1465,9 +1465,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 10)
 															(5, 11)
 															(10, 10)
@@ -1510,9 +1510,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 4)
 															(5, 10)
 															(10, 6)
@@ -1553,9 +1553,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 9)
 															(5, 3)
 															(10, 11)
@@ -1820,7 +1820,7 @@ Stem | Leaf
 								axis line style={thick},
 								tick style={thick},
 						]
-						\addplot[fill=CustomB2, draw=black] coordinates {(1,2) (2,5) (3,6) (4,3) (5,9)};
+						\addplot[fill=CustomB1, draw=white] coordinates {(1,2) (2,5) (3,6) (4,3) (5,9)};
 						\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -1970,7 +1970,7 @@ Stem | Leaf
 									width=11cm,
 									height=7cm
 								]
-								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(10,3) (20,9) (30,8) (40,5) (50,3) (60,2) (70,0)};
+								\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(10,3) (20,9) (30,8) (40,5) (50,3) (60,2) (70,0)};
 							\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -2038,7 +2038,7 @@ Stem | Leaf
 												width=11cm,
 												height=7cm
 											]
-											\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(6,5) (8,9) (10,7) (12,3) (14,0)};
+											\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(6,5) (8,9) (10,7) (12,3) (14,0)};
 										\end{axis}
 									\end{tikzpicture}
 								</latex-image>
@@ -2181,7 +2181,7 @@ Stem | Leaf
 									width=11cm,
 									height=7cm
 								]
-								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(0,3) (2,10) (4,14) (6,8) (8,4) (10,1) (12,0)};
+								\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(0,3) (2,10) (4,14) (6,8) (8,4) (10,1) (12,0)};
 							\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -2276,7 +2276,7 @@ Stem | Leaf
 								axis line style={thick},
 								tick style={thick},
 						]
-						\addplot[fill=CustomB2, draw=black] coordinates {(1,10) (2,6) (3,5) (4,3) (5,1)};
+						\addplot[fill=CustomB1, draw=white] coordinates {(1,10) (2,6) (3,5) (4,3) (5,1)};
 						\end{axis}
 						\end{tikzpicture}
 					</latex-image>

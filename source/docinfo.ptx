@@ -89,6 +89,11 @@
         \ifdim\figw>\linewidth \setlength{\figw}{\linewidth}\fi
         % Label size changes the drawing's width, so measure twice
         \figmeasure{#2}\figmeasure{#2}%
+        % Same printed line weight in every drawing
+        \edef\figline{\fpeval{round(0.5*\dimtofp{\wd\figbox}/\dimtofp{\figw}, 3)}pt}%
+        \tikzset{every picture/.append style={line width=\figline},
+          thin/.style={line width=\figline}, semithick/.style={line width=\figline},
+          thick/.style={line width=\figline}}%
         \sbox{\figbox}{#2}%
         \makebox[\linewidth][c]{\resizebox{\figw}{!}{\usebox{\figbox}}}%
         \endgroup}

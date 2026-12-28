@@ -264,8 +264,8 @@
 				<p>
 					A conditional statement and its contrapositive are equivalent. The converse and inverse of a conditional statement are also equivalent. That is,
 					<md>
-						<mrow>p \to q \equiv\amp \neg q\to \neg p </mrow>
-						<mrow>q \to p \equiv\amp \neg p\to \neg q</mrow>
+						<mrow>p \to q \amp\equiv \neg q\to \neg p </mrow>
+						<mrow>q \to p \amp\equiv \neg p\to \neg q</mrow>
 					</md>
 					However, <m>p\to q</m> is <em>not</em> equivalent to its converse <m>q\to p</m> or its inverse <m>\neg p\to \neg q</m>.
 				</p>
@@ -277,8 +277,8 @@
 				<p>
 					Use a truth table to demonstrate the equivalence of a conditional statement and its contrapositive, and the equivalence of its converse and inverse. That is, verify that
 					<md>
-						<mrow>p \to q \equiv\amp \neg q\to \neg p</mrow>
-						<mrow>q \to p \equiv\amp \neg p\to \neg q.</mrow>
+						<mrow>p \to q \amp\equiv \neg q\to \neg p</mrow>
+						<mrow>q \to p \amp\equiv \neg p\to \neg q.</mrow>
 					</md>
 				</p>
 			</statement>
@@ -546,8 +546,8 @@
 				<p>
 					For any two propositions <m>p</m> and <m>q</m>,
 					<md>
-						<mrow>\neg(p \lor q) \equiv\amp \neg p\land \neg q </mrow>
-						<mrow>\neg(p \land q) \equiv\amp \neg p\lor \neg q</mrow>
+						<mrow>\neg(p \lor q) \amp\equiv \neg p\land \neg q </mrow>
+						<mrow>\neg(p \land q) \amp\equiv \neg p\lor \neg q</mrow>
 					</md>
 				</p>
 			</statement>
