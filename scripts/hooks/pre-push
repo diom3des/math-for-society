@@ -1,0 +1,62 @@
+#!/bin/bash
+# Before a push to main, rebuild the print PDF and upload it to the
+# GitHub release "pdf", so the landing page's download matches the website.
+# Skips the build when nothing that affects the PDF has changed.
+#
+# Install once per machine:  git config core.hooksPath scripts/hooks
+# Skip it for one push:      git push --no-verify
+
+set -e
+cd "$(git rev-parse --show-toplevel)"
+paths="source publication xsl assets project.ptx"
+
+sha=""
+while read -r lref lsha rref rsha; do
+  if [ "$rref" = refs/heads/main ]; then sha=$lsha; fi
+done
+if [ -z "$sha" ] || [ "$sha" = 0000000000000000000000000000000000000000 ]; then
+  exit 0
+fi
+
+# Fingerprint of everything the PDF is built from, as of the pushed commit
+stamp=$(git rev-parse $(for p in $paths; do echo "$sha:$p"; done) | git hash-object --stdin)
+current=$(gh release view pdf --json body -q .body | sed -n 's/^Source: //p')
+if [ "$stamp" = "$current" ]; then
+  echo "PDF is up to date."
+  exit 0
+fi
+
+if ! git diff --quiet "$sha" -- $paths; then
+  echo "pre-push: the book has uncommitted changes. Commit or stash them, so the PDF matches what you push." >&2
+  exit 1
+fi
+
+ptx=""
+for d in /opt/miniconda3 "$HOME/miniconda3" "$HOME/opt/miniconda3"; do
+  if [ -x "$d/envs/pretext/bin/pretext" ]; then ptx="$d/envs/pretext/bin/pretext"; break; fi
+done
+if [ -z "$ptx" ]; then
+  echo "pre-push: can't find the conda env 'pretext'." >&2
+  exit 1
+fi
+
+echo "Building the PDF (about a minute)..."
+mkdir -p output
+if ! "$ptx" build print > output/print-build.log 2>&1; then
+  echo "pre-push: PDF build failed; see output/print-build.log" >&2
+  exit 1
+fi
+# PreTeXt can report success on a truncated PDF, so check the LaTeX log too
+if grep -q '^! ' output/print/main.log; then
+  echo "pre-push: LaTeX errors; see output/print/main.log" >&2
+  exit 1
+fi
+
+tmp=$(mktemp -d)
+cp output/print/main.pdf "$tmp/math-for-society.pdf"
+gh release upload pdf "$tmp/math-for-society.pdf" --clobber
+gh release edit pdf --notes "The print PDF of Math for Society, rebuilt automatically whenever the book changes.
+
+Source: $stamp"
+rm -r "$tmp"
+echo "PDF uploaded."

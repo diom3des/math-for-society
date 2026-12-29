@@ -48,8 +48,13 @@ jobs:
             - name: stage deployment
               run: pretext deploy --stage-only
 
+            # Landing page replaces PreTeXt's redirect index.html;
+            # the book's own pages keep their URLs.
+            - name: add landing page
+              run: cp landing/* output/stage/
+
             # PreTeXt makes no sitemap; list every page so search engines
-            # find them all. index.html only redirects to the home page.
+            # find them all. The landing page (index.html) is the root URL.
             - name: add sitemap.xml and robots.txt
               run: |
                 base="https://mathforsociety.org/"
@@ -57,6 +62,7 @@ jobs:
                 {
                   echo '<?xml version="1.0" encoding="UTF-8"?>'
                   echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                  echo "  <url><loc>${base}</loc></url>"
                   for f in $(ls *.html | grep -v '^index\.html$' | sort); do
                     echo "  <url><loc>${base}${f}</loc></url>"
                   done
