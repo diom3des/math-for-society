@@ -43,6 +43,8 @@
 \AddToHook{env/gather*/before}{\pullup}\AddToHook{env/gather*/after}{\eqend}
 \AddToHook{env/equation*/before}{\pullup}\AddToHook{env/equation*/after}{\eqend}
 \setlength{\jot}{4.5pt}
+% Never split an equation across pages
+\allowdisplaybreaks[0]
 \makeatother
 % An exercise that opens with a list: a) on the same line as the number
 \newcommand{\listonfirstline}{\par\nobreak\vskip-\baselineskip\vskip-\parskip\vskip0pt
@@ -56,8 +58,8 @@
 \newcommand{\itemtable}[1]{\leavevmode
   \raisebox{\dimexpr\ht\strutbox-\height}{\fittable{#1}}\par\smallskip}
 % Lists: parts closer together than exercises
-\setlist{topsep=3pt plus 1pt, partopsep=0pt, itemsep=0pt, parsep=3.5pt plus 1pt}
-\tcbset{exercisespacingstyle/.style={before skip={2.2ex plus 0.6ex}}}
+\setlist{topsep=2pt plus 1pt, partopsep=0pt, itemsep=0pt, parsep=3.5pt plus 1pt}
+\tcbset{exercisespacingstyle/.style={before skip={1.8ex plus 0.6ex}}}
 % Headings: same space above every subsection; number gap as in sections
 \RenewDocumentEnvironment{introduction}{m}
   {\notblank{#1}{\noindent\textbf{#1}\space}{}}{\par}
@@ -153,14 +155,19 @@
 <!-- Tables: never wider than the text -->
 <xsl:template match="tabular[not(ancestor::sidebyside or @margins or @width)]">
   <xsl:variable name="first-in-item" select="parent::li and not(preceding-sibling::*)"/>
+  <!-- One-row table after a label such as "Section A:" goes on the label's line -->
+  <xsl:variable name="after-label" select="count(row) = 1
+    and preceding-sibling::*[1][self::p][alert][normalize-space(.) = normalize-space(alert)]"/>
   <xsl:choose>
+    <xsl:when test="$after-label">\quad\fittable{%&#xa;</xsl:when>
     <xsl:when test="$first-in-item">\itemtable{%&#xa;</xsl:when>
     <xsl:when test="parent::table">\centering\fittable{%&#xa;</xsl:when>
     <xsl:otherwise>\begin{center}\fittable{%&#xa;</xsl:otherwise>
   </xsl:choose>
   <xsl:apply-templates select="." mode="tabular-inclusion"/>
   <xsl:text>}%&#xa;</xsl:text>
-  <xsl:if test="not($first-in-item or parent::table)">\end{center}%&#xa;</xsl:if>
+  <xsl:if test="$after-label">\par&#xa;</xsl:if>
+  <xsl:if test="not($first-in-item or $after-label or parent::table)">\end{center}%&#xa;</xsl:if>
 </xsl:template>
 
 <!-- Arguments (P1, P2, C) with long premises: wrap them -->
