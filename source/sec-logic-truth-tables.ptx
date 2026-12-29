@@ -425,7 +425,7 @@
 			<idx><h>truth table</h><h>number of rows</h></idx>
 			<statement>
 				<p>
-					Each proposition doubles the number of rows, so a truth table for <m>n</m> propositions has
+					Each proposition doubles the number of rows, so a table for <m>n</m> propositions has
 					<md>
 						\text{number of rows} = 2^n.
 					</md>

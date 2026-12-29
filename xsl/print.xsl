@@ -131,7 +131,7 @@
     attach boxed title to top left, varwidth boxed title*=0pt,
     boxed title style={sharp corners, colback=navy, colframe=navy,
       boxrule=0pt, left=6pt, right=6pt, top=2.5pt, bottom=2.5pt},
-    before upper app={\setparstyle}, </xsl:text>
+    fontupper=\normalfont, before upper app={\setparstyle}, </xsl:text>
 </xsl:template>
 
 <!-- Examples: no box, navy title, small square at the end -->
