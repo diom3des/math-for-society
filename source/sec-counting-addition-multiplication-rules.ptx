@@ -201,10 +201,8 @@
 					<image xml:id="img-ex-counting-tree-3-step" width="85%">
 						<shortdescription>A tree diagram with one branch from the starting point for each of four sandwich options, and five branches from each sandwich option representing drinks, and three from each drink representing dessert choices. This leads to 60 total options, which agrees with the multiplication rule.</shortdescription>
 						<latex-image>
-							% 60 leaves make this tree ~20in tall, taller than the page PreTeXt
-							% compiles each image on (the SVG came out blank). Scale it to fit;
-							% the web and PDF size the image by width, so the look is unchanged.
-							% FIGWIDTH 5.5in
+							% Print: four trees side by side. FIGWIDTH 5.5in
+							\ifdefined\figfit
 \begin{tikzpicture}[font=\figfont]
   \foreach \s/\x/\y in {1/0/0, 2/0/-6.3, 3/7.4/0, 4/7.4/-6.3} {
     \begin{scope}[shift={(\x,\y)}]
@@ -221,8 +219,154 @@
       }
     \end{scope}
   }
-\end{tikzpicture}
-</latex-image>
+\end{tikzpicture}%
+							% Web: one tall tree, scaled to fit the page PreTeXt compiles
+							% each image on (the SVG came out blank at full height).
+							\else
+							\resizebox{!}{8in}{%
+							\begin{tikzpicture}[grow=right, sloped, scale=0.85, font=\figfont,
+							    level 1/.style={level distance=6cm, sibling distance=15cm},
+							    level 2/.style={level distance=3.5cm, sibling distance=3cm},
+							    level 3/.style={level distance=2.5cm, sibling distance=1cm},
+							    end/.style={circle, minimum width=1pt, fill, inner sep=0pt},
+							    category/.style={text width=6em, text centered}]
+							    \node[category] {Lunch Meal}
+							        child {
+							            node[category] {Sandwich 4}
+							                child {
+							                    node[category] {Drink 5}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 4}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 3}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 2}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 1}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							        }
+							        child {
+							            node[category] {Sandwich 3}
+							                child {
+							                    node[category] {Drink 5}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 4}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 3}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 2}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 1}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							        }
+							        child {
+							            node[category] {Sandwich 2}
+							                child {
+							                    node[category] {Drink 5}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 4}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 3}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 2}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 1}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							        }
+							        child {
+							            node[category] {Sandwich 1}
+							                child {
+							                    node[category] {Drink 5}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 4}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 3}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 2}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							                child {
+							                    node[category] {Drink 1}
+							                        child { node[end, label=right:{Dessert 3}] {} }
+							                        child { node[end, label=right:{Dessert 2}] {} }
+							                        child { node[end, label=right:{Dessert 1}] {} }
+							                }
+							        };
+							\end{tikzpicture}%
+							}
+							\fi
+						</latex-image>
 					</image>
 				</figure>
 			</solution>

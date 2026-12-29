@@ -45,6 +45,7 @@
       \definecolor{figBC}{RGB}{142,126,186}
       \definecolor{figABC}{RGB}{92,82,126}
       \colorlet{figshade}{figA}
+      \colorlet{figshadelight}{figA}
       \colorlet{figcondA}{figA}
       \colorlet{figcondB}{figB}
       \colorlet{figcondAB}{figAB}
@@ -67,6 +68,9 @@
       \colorlet{topPepperoni}{figC}
       \colorlet{topPineapple}{figA}
       \colorlet{topSausage}{figAB}
+      % Probability trees: compact, labels on the branches
+      \newcommand{\webprint}[2]{#2}
+      \tikzset{edge label/.style={pos=0.55, fill=white, inner sep=1pt, font=\footnotesize}}
       % \figfit[width]{drawing}: scale to width, labels near \figtextsize pt
       \newcommand{\figtextsize}{9.5}
       \newsavebox{\figbox}
@@ -113,6 +117,38 @@
       % has no italic correction, so the C collides with V and Y without
       % the thin space. Tweak complement spacing in all graphics here.
       \newcommand{\comp}[1]{#1^{\,C}}
+      % Sets A, B, C and their overlaps
+      \colorlet{figA}{yellow!25}
+      \colorlet{figB}{cyan!25}
+      \colorlet{figC}{magenta!25}
+      \colorlet{figAB}{green!15}
+      \colorlet{figAC}{orange!15}
+      \colorlet{figBC}{violet!25}
+      \colorlet{figABC}{white}
+      \colorlet{figshade}{yellow!70}
+      \colorlet{figshadelight}{yellow!50}
+      \colorlet{figcondA}{yellow!25}
+      \colorlet{figcondB}{magenta!25}
+      \definecolor{figcondAB}{rgb}{1,0.75,0.75}
+      \newcommand{\figrev}[1]{#1}
+      % Pie charts
+      \colorlet{pieA}{orange!50}
+      \colorlet{pieB}{cyan!50}
+      \colorlet{pieC}{green!50}
+      \colorlet{pieD}{magenta!50}
+      \colorlet{topAnchovies}{red!70}
+      \colorlet{topBacon}{orange!70}
+      \colorlet{topCheese}{yellow!70}
+      \colorlet{topGreenPeppers}{green!70!yellow!70!white}
+      \colorlet{topMushrooms}{green!70}
+      \colorlet{topOlives}{cyan!70}
+      \colorlet{topOnions}{blue!70}
+      \colorlet{topPepperoni}{blue!70!magenta!70!white}
+      \colorlet{topPineapple}{magenta!70}
+      \colorlet{topSausage}{red!70!magenta!70!white}
+      % Probability trees: roomier than in print, labels beside the branches
+      \newcommand{\webprint}[2]{#1}
+      \tikzset{edge label/.style={midway, auto, font=\footnotesize, #1}}
     \fi
     % pgfplots numbers (tick labels, nodes near coords) as text, not math,
     % so they take the axis's font=\figfont setting

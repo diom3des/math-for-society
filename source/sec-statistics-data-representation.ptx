@@ -789,8 +789,8 @@
 										}
 
 										% Establish precise coordinates for clean labeling (like first code)
-										\coordinate (left border) at (6.4,0);
-										\coordinate (right border) at (-6.4,0);
+										\coordinate (left border) at (\webprint{5.5}{6.4},0);
+										\coordinate (right border) at (-\webprint{5.5}{6.4},0);
 										\coordinate (l1) at (88.1:1.75);    % Anchovies
 										\coordinate (l2) at (67.5:1.0);     % Bacon
 										\coordinate (l3) at (16.9:1.3);       % Cheese

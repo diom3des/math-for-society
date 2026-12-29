@@ -228,7 +228,7 @@
 <xsl:template match="image[contains(latex-image, 'FIGWIDTH 5.5in')]" mode="print-width">5.1in</xsl:template>
 <xsl:template match="image[@xml:id = 'img-ex-counting-tree-2-step']" mode="print-width">2.2in</xsl:template>
 <!-- Probability trees -->
-<xsl:template match="image[contains(latex-image, 'edge label/.style={pos=0.55')]" mode="print-width">2.7in</xsl:template>
+<xsl:template match="image[contains(latex-image, '[edge label=')]" mode="print-width">2.7in</xsl:template>
 <!-- Venn diagrams: three sets, then one or two -->
 <xsl:template match="image[contains(latex-image, 'venndiagram3sets')]" mode="print-width">2.1in</xsl:template>
 <xsl:template match="image[contains(latex-image, 'venndiagram2sets')
