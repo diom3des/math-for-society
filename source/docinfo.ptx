@@ -26,15 +26,82 @@
     % into a web SVG, and (pasted into the book's preamble) for the PDF,
     % where the TikZ code is recompiled inline. Every graphic sets its text
     % with \figfont, so the graphics font is chosen here, per output.
-    % Math in graphics uses the document's math font (Computer Modern now).
     % \divisionfont is defined by PreTeXt's PDF preamble only.
     \ifdefined\divisionfont
-      % PDF: print fonts go here; point \figfont at the family the
-      % graphics should use (e.g. \rmfamily to match the body text).
-      \usepackage{libertine}
-      \usepackage[defaultsans]{opensans}
+      % PDF: XCharter text, Fira Sans and Fira Math in graphics
+      \usepackage{mathtools} % before the math font, or braces break
+      \usepackage{xcharter-otf}
+      \setsansfont{FiraSans}[Extension=.otf, UprightFont=*-Regular,
+        BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic]
+      \setmathfont[version=fira]{FiraMath-Regular.otf}
       \newcommand{\figfont}{\sffamily}
-      % Complement label in graphics, $\comp{A}$ = A^C (CM spaces it fine)
+      \AtBeginEnvironment{tikzpicture}{\mathversion{fira}}
+      % Sets A, B, C and their overlaps; lightness is staggered for grayscale
+      \definecolor{figA}{RGB}{204,232,210}
+      \definecolor{figB}{RGB}{238,178,202}
+      \definecolor{figC}{RGB}{130,176,218}
+      \definecolor{figAB}{RGB}{196,146,178}
+      \definecolor{figAC}{RGB}{105,155,165}
+      \definecolor{figBC}{RGB}{142,126,186}
+      \definecolor{figABC}{RGB}{92,82,126}
+      \colorlet{figshade}{figA}
+      \colorlet{figshadelight}{figA}
+      \colorlet{figcondA}{figA}
+      \colorlet{figcondB}{figB}
+      \colorlet{figcondAB}{figAB}
+      % Charts: the same blue in place of the website's
+      \colorlet{CustomB1}{figC}
+      % White label for dark regions
+      \newcommand{\figrev}[1]{\textcolor{white}{\bfseries #1}}
+      % Pie charts
+      \colorlet{pieA}{figA}
+      \colorlet{pieB}{figAC}
+      \colorlet{pieC}{figB}
+      \colorlet{pieD}{figBC}
+      \definecolor{topAnchovies}{RGB}{90,80,130}
+      \definecolor{topBacon}{RGB}{205,105,140}
+      \definecolor{topCheese}{RGB}{246,226,160}
+      \definecolor{topGreenPeppers}{RGB}{120,185,135}
+      \definecolor{topMushrooms}{RGB}{218,212,202}
+      \definecolor{topOlives}{RGB}{85,135,145}
+      \definecolor{topOnions}{RGB}{214,204,236}
+      \colorlet{topPepperoni}{figC}
+      \colorlet{topPineapple}{figA}
+      \colorlet{topSausage}{figAB}
+      % Probability trees: compact, labels on the branches
+      \newcommand{\webprint}[2]{#2}
+      \tikzset{edge label/.style={pos=0.55, fill=white, inner sep=1pt, font=\footnotesize}}
+      % \figfit[width]{drawing}: scale to width, labels near \figtextsize pt
+      \newcommand{\figtextsize}{9.5}
+      \newsavebox{\figbox}
+      \newlength{\figw}
+      \newcommand{\dimtofp}[1]{(\the#1)}
+      \newcommand{\figsizes}[1]{%
+        \renewcommand{\normalsize}{\fontsize{#1}{\fpeval{1.2*#1}}\selectfont}%
+        \renewcommand{\large}{\fontsize{\fpeval{1.08*#1}}{\fpeval{1.3*#1}}\selectfont}%
+        \renewcommand{\small}{\fontsize{\fpeval{.93*#1}}{\fpeval{1.12*#1}}\selectfont}%
+        \renewcommand{\footnotesize}{\fontsize{\fpeval{.86*#1}}{\fpeval{1.05*#1}}\selectfont}%
+        \normalsize}
+      \newcommand{\figmeasure}[1]{%
+        \sbox{\figbox}{#1}%
+        \edef\figbase{\fpeval{round(max(3, min(17,
+          \figtextsize*\dimtofp{\wd\figbox}/\dimtofp{\figw})), 2)}}%
+        \figsizes{\figbase}}
+      \newcommand{\figfit}[2][\linewidth]{%
+        \begingroup
+        \setlength{\figw}{#1}%
+        \ifdim\figw>\linewidth \setlength{\figw}{\linewidth}\fi
+        % Label size changes the drawing's width, so measure twice
+        \figmeasure{#2}\figmeasure{#2}%
+        % Same printed line weight in every drawing
+        \edef\figline{\fpeval{round(0.5*\dimtofp{\wd\figbox}/\dimtofp{\figw}, 3)}pt}%
+        \tikzset{every picture/.append style={line width=\figline},
+          thin/.style={line width=\figline}, semithick/.style={line width=\figline},
+          thick/.style={line width=\figline}}%
+        \sbox{\figbox}{#2}%
+        \makebox[\linewidth][c]{\resizebox{\figw}{!}{\usebox{\figbox}}}%
+        \endgroup}
+      % Complement label in graphics, $\comp{A}$ = A^C
       \newcommand{\comp}[1]{#1^{C}}
     \else
       % Web SVGs: Open Sans, to match the HTML body text, for ALL labels:
@@ -50,6 +117,38 @@
       % has no italic correction, so the C collides with V and Y without
       % the thin space. Tweak complement spacing in all graphics here.
       \newcommand{\comp}[1]{#1^{\,C}}
+      % Sets A, B, C and their overlaps
+      \colorlet{figA}{yellow!25}
+      \colorlet{figB}{cyan!25}
+      \colorlet{figC}{magenta!25}
+      \colorlet{figAB}{green!15}
+      \colorlet{figAC}{orange!15}
+      \colorlet{figBC}{violet!25}
+      \colorlet{figABC}{white}
+      \colorlet{figshade}{yellow!70}
+      \colorlet{figshadelight}{yellow!50}
+      \colorlet{figcondA}{yellow!25}
+      \colorlet{figcondB}{magenta!25}
+      \definecolor{figcondAB}{rgb}{1,0.75,0.75}
+      \newcommand{\figrev}[1]{#1}
+      % Pie charts
+      \colorlet{pieA}{orange!50}
+      \colorlet{pieB}{cyan!50}
+      \colorlet{pieC}{green!50}
+      \colorlet{pieD}{magenta!50}
+      \colorlet{topAnchovies}{red!70}
+      \colorlet{topBacon}{orange!70}
+      \colorlet{topCheese}{yellow!70}
+      \colorlet{topGreenPeppers}{green!70!yellow!70!white}
+      \colorlet{topMushrooms}{green!70}
+      \colorlet{topOlives}{cyan!70}
+      \colorlet{topOnions}{blue!70}
+      \colorlet{topPepperoni}{blue!70!magenta!70!white}
+      \colorlet{topPineapple}{magenta!70}
+      \colorlet{topSausage}{red!70!magenta!70!white}
+      % Probability trees: roomier than in print, labels beside the branches
+      \newcommand{\webprint}[2]{#1}
+      \tikzset{edge label/.style={midway, auto, font=\footnotesize, #1}}
     \fi
     % pgfplots numbers (tick labels, nodes near coords) as text, not math,
     % so they take the axis's font=\figfont setting

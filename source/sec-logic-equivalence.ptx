@@ -264,8 +264,8 @@
 				<p>
 					A conditional statement and its contrapositive are equivalent. The converse and inverse of a conditional statement are also equivalent. That is,
 					<md>
-						<mrow>p \to q \equiv\amp \neg q\to \neg p </mrow>
-						<mrow>q \to p \equiv\amp \neg p\to \neg q</mrow>
+						<mrow>p \to q \amp\equiv \neg q\to \neg p </mrow>
+						<mrow>q \to p \amp\equiv \neg p\to \neg q</mrow>
 					</md>
 					However, <m>p\to q</m> is <em>not</em> equivalent to its converse <m>q\to p</m> or its inverse <m>\neg p\to \neg q</m>.
 				</p>
@@ -277,8 +277,8 @@
 				<p>
 					Use a truth table to demonstrate the equivalence of a conditional statement and its contrapositive, and the equivalence of its converse and inverse. That is, verify that
 					<md>
-						<mrow>p \to q \equiv\amp \neg q\to \neg p</mrow>
-						<mrow>q \to p \equiv\amp \neg p\to \neg q.</mrow>
+						<mrow>p \to q \amp\equiv \neg q\to \neg p</mrow>
+						<mrow>q \to p \amp\equiv \neg p\to \neg q.</mrow>
 					</md>
 				</p>
 			</statement>
@@ -350,39 +350,37 @@
 			In everyday life, we often have a stronger meaning in mind when we use a conditional statement. Consider the statement <q>If you submit your timesheet today, then you will be paid next Friday.</q> What the payroll representative really means is <q>If you submit your timesheet today, then you will be paid next Friday, and if you don't submit your timesheet today, then you won't be paid next Friday.</q>
 			Let <m>t</m> be <q>You submit your timesheet today,</q> and let <m>p</m> be <q>You will be paid next Friday.</q> The conditional <em>if</em> <m>t</m>, <em>then</em> <m>p</m> also includes the (unspoken!) inverse: <em>if not</em> <m>t</m>, <em>then not</em> <m>p</m>. Because the inverse is equivalent to the converse (<xref ref="fact-logic-equivalence-contrapositive"/>), this is the same as <em>if</em> <m>p</m>, <em>then</em> <m>t</m>. A more compact way to express this statement is <q>You will be paid next Friday if and only if you submit your timesheet today.</q> A statement of this form is called a biconditional.
 		</p>
-		<sidebyside widths="60% 34%" margins="0% 0%" valign="middle">
-			<p>
-				Because a biconditional statement <m>p \leftrightarrow q</m> is equivalent to <m>(p \rightarrow q) \land (q \rightarrow p)</m>, we can think of it as a conditional statement combined with its converse: <em>if</em> <m>p</m>, <em>then</em> <m>q</m>, <em>and</em> <em>if</em> <m>q</m>, <em>then</em> <m>p</m>.
-				The double-headed arrow shows that the conditional statement goes from left to right and from right to left. A biconditional is considered true as long as the antecedent and the consequent have the same truth value; that is, they are either both true or both false.<idx><h>truth table</h><h>for a biconditional</h></idx>
-			</p>
-			<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
-				<row header="yes">
-					<cell><m>p</m></cell>
-					<cell><m>q</m></cell>
-					<cell><m>p \leftrightarrow q</m></cell>
-				</row>
-				<row>
-					<cell>T</cell>
-					<cell>T</cell>
-					<cell>T</cell>
-				</row>
-				<row>
-					<cell>T</cell>
-					<cell>F</cell>
-					<cell>F</cell>
-				</row>
-				<row>
-					<cell>F</cell>
-					<cell>T</cell>
-					<cell>F</cell>
-				</row>
-				<row>
-					<cell>F</cell>
-					<cell>F</cell>
-					<cell>T</cell>
-				</row>
-			</tabular>
-		</sidebyside>
+		<p>
+			Because a biconditional statement <m>p \leftrightarrow q</m> is equivalent to <m>(p \rightarrow q) \land (q \rightarrow p)</m>, we can think of it as a conditional statement combined with its converse: <em>if</em> <m>p</m>, <em>then</em> <m>q</m>, <em>and</em> <em>if</em> <m>q</m>, <em>then</em> <m>p</m>.
+			The double-headed arrow shows that the conditional statement goes from left to right and from right to left. A biconditional is considered true as long as the antecedent and the consequent have the same truth value; that is, they are either both true or both false.<idx><h>truth table</h><h>for a biconditional</h></idx>
+		</p>
+		<tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+			<row header="yes">
+				<cell><m>p</m></cell>
+				<cell><m>q</m></cell>
+				<cell><m>p \leftrightarrow q</m></cell>
+			</row>
+			<row>
+				<cell>T</cell>
+				<cell>T</cell>
+				<cell>T</cell>
+			</row>
+			<row>
+				<cell>T</cell>
+				<cell>F</cell>
+				<cell>F</cell>
+			</row>
+			<row>
+				<cell>F</cell>
+				<cell>T</cell>
+				<cell>F</cell>
+			</row>
+			<row>
+				<cell>F</cell>
+				<cell>F</cell>
+				<cell>T</cell>
+			</row>
+		</tabular>
 		<definition xml:id="def-logic-biconditional">
 			<idx>biconditional</idx>
 			<idx>if and only if</idx>
@@ -548,8 +546,8 @@
 				<p>
 					For any two propositions <m>p</m> and <m>q</m>,
 					<md>
-						<mrow>\neg(p \lor q) \equiv\amp \neg p\land \neg q </mrow>
-						<mrow>\neg(p \land q) \equiv\amp \neg p\lor \neg q</mrow>
+						<mrow>\neg(p \lor q) \amp\equiv \neg p\land \neg q </mrow>
+						<mrow>\neg(p \land q) \amp\equiv \neg p\lor \neg q</mrow>
 					</md>
 				</p>
 			</statement>

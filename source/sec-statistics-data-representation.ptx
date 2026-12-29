@@ -696,11 +696,11 @@
 									ybar=0pt,
 									bar width=.5cm,
 									width=12cm,
-									height=8cm,
+									height=6.2cm,
 									axis line style={thick},
 									tick style={thick},
 							]
-							\addplot[fill=CustomB2, draw=black] coordinates {
+							\addplot[fill=CustomB1, draw=white] coordinates {
 									(1,1)   % Anchovies
 									(2,10)  % Bacon
 									(3,17)  % Cheese
@@ -765,22 +765,22 @@
 
 										% Loop through frequencies (out of 96 customers, so each customer is 360/96 = 3.75 degrees)
 										\foreach \freq/\label/\color [count=\i] in {
-												1/Anchovies/red,
-												10/Bacon/orange,
-												17/Cheese/yellow,
-												11/Green Peppers/green!70!yellow,
-												4/Mushrooms/green,
-												15/Olives/cyan,
-												5/Onions/blue,
-												17/Pepperoni/blue!70!magenta,
-												6/Pineapple/magenta,
-												10/Sausage/red!70!magenta} 
+												1/Anchovies/topAnchovies,
+												10/Bacon/topBacon,
+												17/Cheese/topCheese,
+												11/Green Peppers/topGreenPeppers,
+												4/Mushrooms/topMushrooms,
+												15/Olives/topOlives,
+												5/Onions/topOnions,
+												17/Pepperoni/topPepperoni,
+												6/Pineapple/topPineapple,
+												10/Sausage/topSausage}
 										{
 												% Calculate end angle
 												\pgfmathsetmacro{\endangle}{\currentangle - \freq * 3.75}
 
 												% Draw pie slice with bright colors
-												\filldraw[fill=\color!70!white, draw=black, very thin]
+												\filldraw[fill=\color, draw=black, very thin]
 														(0,0) -- (\currentangle:2) arc (\currentangle:\endangle:2) -- cycle;
 
 												% Update current angle for next iteration
@@ -789,8 +789,8 @@
 										}
 
 										% Establish precise coordinates for clean labeling (like first code)
-										\coordinate (left border) at (5.5,0);
-										\coordinate (right border) at (-5.5,0);
+										\coordinate (left border) at (\webprint{5.5}{6.4},0);
+										\coordinate (right border) at (-\webprint{5.5}{6.4},0);
 										\coordinate (l1) at (88.1:1.75);    % Anchovies
 										\coordinate (l2) at (67.5:1.0);     % Bacon
 										\coordinate (l3) at (16.9:1.3);       % Cheese
@@ -803,7 +803,7 @@
 										\coordinate (l10) at (-251.2:1.75); % Sausage
 
 										% Attach labels with clean positioning
-										\begin{scope}[lab/.style={gray!80!white,thick,draw,font={\footnotesize\figfont}},outer sep=-0.75mm]
+										\begin{scope}[lab/.style={black!75,thin,draw,font={\footnotesize\figfont}},outer sep=-0.75mm]
 											\fill[lab] (l1) circle(0.05) -- (l1-|left border) node[anchor=south east] {Anchovies (1.0\%)};
 											\fill[lab] (l2) circle(0.05) -- (l2-|left border) node[anchor=south east] {Bacon (10.4\%)};
 											\fill[lab] (l3) circle(0.05) -- (l3-|left border) node[anchor=south east] {Cheese (17.7\%)};
@@ -1097,7 +1097,7 @@
 											width=12cm,
 											height=8cm
 										]
-										\addplot+[ybar interval,fill=CustomB2, draw=lightgray] plot coordinates { (8, 17) (10, 8) (12, 13) (14, 10) (16, 16) (18,0) };
+										\addplot+[ybar interval,fill=CustomB1, draw=white] plot coordinates { (8, 17) (10, 8) (12, 13) (14, 10) (16, 16) (18,0) };
 									\end{axis}
 								\end{tikzpicture}
 							</latex-image>
@@ -1188,30 +1188,29 @@
 					</table>
 				</statement>
 				<solution>
-					<sidebyside widths="45% 52%" margins="auto" valign="middle">
-						<p>
-							Construct a stem-and-leaf plot as follows:
-							<ol>
-								<li>
-									<p>
-										Divide each value into the stem (tens digit) and leaf (ones digit). This gives stems 0, 1, and 2.
-									</p>
-								</li>
-								<li>
-									<p>
-										List the stems in order in the first column of our table.
-									</p>
-								</li>
-								<li>
-									<p>
-										For each stem, list the associated leaves in ascending order.
-									</p>
-								</li>
-							</ol>
-						</p>
-						<listing xml:id="listing-graphs-examp-stem-and-leaf">
-							<title>Stem-and-Leaf Plot</title>
-							<!-- Leave indent at far left of spacing won't work out in HTML! -->
+					<p>
+						Construct a stem-and-leaf plot as follows:
+						<ol>
+							<li>
+								<p>
+									Divide each value into the stem (tens digit) and leaf (ones digit). This gives stems 0, 1, and 2.
+								</p>
+							</li>
+							<li>
+								<p>
+									List the stems in order in the first column of our table.
+								</p>
+							</li>
+							<li>
+								<p>
+									For each stem, list the associated leaves in ascending order.
+								</p>
+							</li>
+						</ol>
+					</p>
+					<listing xml:id="listing-graphs-examp-stem-and-leaf">
+						<title>Stem-and-Leaf Plot</title>
+						<!-- Leave indent at far left of spacing won't work out in HTML! -->
 <program>
 Stem | Leaf
 -----|-------------
@@ -1219,8 +1218,7 @@ Stem | Leaf
    1 | 122334455555666666677889
    2 | 11
 </program>
-						</listing>
-					</sidebyside>
+					</listing>
 				</solution>
 			</example>
 			<p>
@@ -1243,13 +1241,12 @@ Stem | Leaf
 					</p>
 				</statement>
 				<solution>
-					<sidebyside widths="50% 45%" margins="auto" valign="middle">
-						<p>
-							This is done in almost exactly the same way as <xref ref="ex-graphs-stem-and-leaf" text="custom">our last example</xref>. The only difference is that	each stem gets two rows. The leaves are then split up with 0<ndash/>4 going in the first row and 5<ndash/>9 in the second row for a given stem. The result is	shown to the right.
-						</p>
-						<listing xml:id="listing-graphs-ex-expanded-stem-and-leaf">
-							<title>Expanded Stem-and-Leaf Plot</title>
-							<!-- Leave indent at far left of spacing won't work out in HTML! -->
+					<p>
+						This is done in almost exactly the same way as <xref ref="ex-graphs-stem-and-leaf" text="custom">our last example</xref>. The only difference is that	each stem gets two rows. The leaves are then split up with 0<ndash/>4 going in the first row and 5<ndash/>9 in the second row for a given stem. The result is shown below.
+					</p>
+					<listing xml:id="listing-graphs-ex-expanded-stem-and-leaf">
+						<title>Expanded Stem-and-Leaf Plot</title>
+						<!-- Leave indent at far left of spacing won't work out in HTML! -->
 <program> 
 Stem | Leaf
 -----|-------------
@@ -1260,8 +1257,7 @@ Stem | Leaf
    2 | 11
    2 |
 </program>
-						</listing>	
-					</sidebyside>
+					</listing>	
 					<p>
 						This gives us a clearer picture of how the credit values are distributed!
 					</p>
@@ -1338,9 +1334,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 3)
 															(5, 5)
 															(10, 8)
@@ -1381,9 +1377,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 3)
 															(5, 5)
 															(10, 10)
@@ -1426,9 +1422,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 4)
 															(5, 7)
 															(10, 11)
@@ -1469,9 +1465,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 10)
 															(5, 11)
 															(10, 10)
@@ -1514,9 +1510,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 4)
 															(5, 10)
 															(10, 6)
@@ -1557,9 +1553,9 @@ Stem | Leaf
 														ymajorgrids=true,
 														ybar=0pt,
 														width=12cm,
-														height=8cm
+														height=6.2cm
 													]
-													\addplot+[ybar interval, fill=CustomB1, draw=lightgray] plot coordinates {
+													\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {
 															(0, 9)
 															(5, 3)
 															(10, 11)
@@ -1824,7 +1820,7 @@ Stem | Leaf
 								axis line style={thick},
 								tick style={thick},
 						]
-						\addplot[fill=CustomB2, draw=black] coordinates {(1,2) (2,5) (3,6) (4,3) (5,9)};
+						\addplot[fill=CustomB1, draw=white] coordinates {(1,2) (2,5) (3,6) (4,3) (5,9)};
 						\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -1871,11 +1867,11 @@ Stem | Leaf
 					<latex-image>
 						\begin{tikzpicture}[font=\figfont]
 							\foreach \from/\to/\colour/\name/\pct/\r in {
-									90/-46.8/orange/Wolves/38/1.3,
-									-46.8/-147.6/cyan/Owls/28/1.3,
-									-147.6/-226.8/green/Falcons/22/1.3,
-									-226.8/-270/magenta/Bears/12/2.65} {
-								\filldraw[fill=\colour!50!white, draw=black, very thin]
+									90/-46.8/pieA/Wolves/38/1.3,
+									-46.8/-147.6/pieB/Owls/28/1.3,
+									-147.6/-226.8/pieC/Falcons/22/1.3,
+									-226.8/-270/pieD/Bears/12/2.65} {
+								\filldraw[fill=\colour, draw=black, very thin]
 									(0,0) -- (\from:2) arc[start angle=\from, end angle=\to, radius=2] -- cycle;
 								\pgfmathsetmacro{\mid}{(\from+\to)/2}
 								\node[align=center, font=\small\figfont] at (\mid:\r) {\name\\\pct\%};
@@ -1974,7 +1970,7 @@ Stem | Leaf
 									width=11cm,
 									height=7cm
 								]
-								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(10,3) (20,9) (30,8) (40,5) (50,3) (60,2) (70,0)};
+								\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(10,3) (20,9) (30,8) (40,5) (50,3) (60,2) (70,0)};
 							\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -2042,7 +2038,7 @@ Stem | Leaf
 												width=11cm,
 												height=7cm
 											]
-											\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(6,5) (8,9) (10,7) (12,3) (14,0)};
+											\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(6,5) (8,9) (10,7) (12,3) (14,0)};
 										\end{axis}
 									\end{tikzpicture}
 								</latex-image>
@@ -2185,7 +2181,7 @@ Stem | Leaf
 									width=11cm,
 									height=7cm
 								]
-								\addplot+[ybar interval, fill=CustomB2, draw=lightgray] plot coordinates {(0,3) (2,10) (4,14) (6,8) (8,4) (10,1) (12,0)};
+								\addplot+[ybar interval, fill=CustomB1, draw=white] plot coordinates {(0,3) (2,10) (4,14) (6,8) (8,4) (10,1) (12,0)};
 							\end{axis}
 						\end{tikzpicture}
 					</latex-image>
@@ -2280,7 +2276,7 @@ Stem | Leaf
 								axis line style={thick},
 								tick style={thick},
 						]
-						\addplot[fill=CustomB2, draw=black] coordinates {(1,10) (2,6) (3,5) (4,3) (5,1)};
+						\addplot[fill=CustomB1, draw=white] coordinates {(1,10) (2,6) (3,5) (4,3) (5,1)};
 						\end{axis}
 						\end{tikzpicture}
 					</latex-image>

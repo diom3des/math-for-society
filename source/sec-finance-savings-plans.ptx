@@ -195,18 +195,18 @@
       <p>
         Computing <m>A_1</m> first using <m>P = \$1{,}500</m>:
         <md>
-          <mrow> A_1 =\amp P\left(1+\frac{r}{n}\right)^{nt} </mrow>
-          <mrow> =\amp \$1{,}500\left(1+\frac{0.055}{12}\right)^{12\cdot 30}</mrow>
-          <mrow> =\amp \$7{,}781.081761</mrow>
+          <mrow> A_1 \amp= P\left(1+\frac{r}{n}\right)^{nt} </mrow>
+          <mrow> \amp= \$1{,}500\left(1+\frac{0.055}{12}\right)^{12\cdot 30}</mrow>
+          <mrow> \amp= \$7{,}781.081761</mrow>
         </md>
       </p>
       <p>
         Next, using <m>d = \$150</m> compute <m>A_2</m>:
         <md>
-          <mrow> A_2 =\amp d \left[\frac{\left(1+\frac{r}{n}\right)^{nt}-1}{\frac{r}{n}}\right] </mrow>
-          <mrow> =\amp \$150 \left[\frac{\left(1+\frac{0.055}{12}\right)^{12\cdot 30}-1}{\frac{0.055}{12}}\right]</mrow>
-          <mrow> =\amp \$150(913.611893)</mrow>
-          <mrow> =\amp \$137{,}041.783877 </mrow>
+          <mrow> A_2 \amp= d \left[\frac{\left(1+\frac{r}{n}\right)^{nt}-1}{\frac{r}{n}}\right] </mrow>
+          <mrow> \amp= \$150 \left[\frac{\left(1+\frac{0.055}{12}\right)^{12\cdot 30}-1}{\frac{0.055}{12}}\right]</mrow>
+          <mrow> \amp= \$150(913.611893)</mrow>
+          <mrow> \amp= \$137{,}041.783877 </mrow>
         </md>
       </p>
       <p>
@@ -243,10 +243,10 @@
       <p>
         In this problem we know all the needed values to use the annuity formula except <m>d</m>: <m>A=\$5{,}000</m>, <m>r=0.08</m>, <m>n = 12</m>, and <m>t = 3</m>.  Thus,
         <md>
-          <mrow> \$5{,}000 =\amp d \left[\frac{\left(1+\frac{0.08}{12}\right)^{12\cdot 3}-1}{\frac{0.08}{12}}\right] </mrow>
-          <mrow> \$5{,}000 =\amp d(40.535558) </mrow>
-          <mrow> d =\amp\frac{\$5{,}000}{40.535558} </mrow>
-          <mrow> \approx\amp \$123.35. </mrow>
+          <mrow> \$5{,}000 \amp= d \left[\frac{\left(1+\frac{0.08}{12}\right)^{12\cdot 3}-1}{\frac{0.08}{12}}\right] </mrow>
+          <mrow> \$5{,}000 \amp= d(40.535558) </mrow>
+          <mrow> d \amp= \frac{\$5{,}000}{40.535558} </mrow>
+          <mrow> \amp\approx \$123.35. </mrow>
         </md>
       </p>
       <p>
@@ -271,10 +271,10 @@
       <p>
         Solving,
         <md>
-          <mrow> \$450{,}000 =\amp d \left[\frac{\left(1.0225\right)^{20}-1}{0.0225}\right]</mrow>
-          <mrow> \$450{,}000 =\amp d(24.911520)</mrow>
-          <mrow> d =\amp \frac{\$450{,}000}{24.911520} </mrow>
-          <mrow> \approx\amp \$18{,}063.93.</mrow>
+          <mrow> \$450{,}000 \amp= d \left[\frac{\left(1.0225\right)^{20}-1}{0.0225}\right]</mrow>
+          <mrow> \$450{,}000 \amp= d(24.911520)</mrow>
+          <mrow> d \amp= \frac{\$450{,}000}{24.911520} </mrow>
+          <mrow> \amp\approx \$18{,}063.93.</mrow>
         </md>
       </p>
       <p>
@@ -360,18 +360,18 @@
       Assuming we start with an empty account, we can begin using this relationship:
 
       <md>
-        <mrow> P_{0} =\amp 0 </mrow>
+        <mrow> P_{0} \amp= 0 </mrow>
         <mrow> \amp </mrow>
-        <mrow> P_{1} =\amp (1.005)P_{0}+100</mrow>
-        <mrow>       =\amp 100 </mrow>
+        <mrow> P_{1} \amp= (1.005)P_{0}+100</mrow>
+        <mrow>       \amp= 100 </mrow>
         <mrow> \amp </mrow>
-        <mrow> P_{2} =\amp (1.005)P_{1}+100</mrow>
-        <mrow>       =\amp (1.005)(100)+100 </mrow>
-        <mrow>       =\amp 100(1.005)+100 </mrow>
+        <mrow> P_{2} \amp= (1.005)P_{1}+100</mrow>
+        <mrow>       \amp= (1.005)(100)+100 </mrow>
+        <mrow>       \amp= 100(1.005)+100 </mrow>
         <mrow> \amp </mrow>
-        <mrow> P_{3} =\amp (1.005)P_{2}+100 </mrow>
-        <mrow>       =\amp (1.005)(100(1.005)+100)+100 </mrow>
-        <mrow>       =\amp 100(1.005)^{2}+100(1.005)+100 </mrow>
+        <mrow> P_{3} \amp= (1.005)P_{2}+100 </mrow>
+        <mrow>       \amp= (1.005)(100(1.005)+100)+100 </mrow>
+        <mrow>       \amp= 100(1.005)^{2}+100(1.005)+100 </mrow>
       </md>
     </p>
 
@@ -411,9 +411,9 @@
     <p>
       Solving for <m>P_{m}</m>:
       <md>
-        <mrow> 0.005P_{m} =\amp 100((1.005)^{m}-1) </mrow>
+        <mrow> 0.005P_{m} \amp= 100((1.005)^{m}-1) </mrow>
         <mrow> \amp </mrow>
-        <mrow> P_{m} =\amp \frac{100(1.005)^{m}-100}{0.005} </mrow>
+        <mrow> P_{m} \amp= \frac{100(1.005)^{m}-100}{0.005} </mrow>
       </md>
     </p>
     <p>
@@ -606,9 +606,9 @@
         <p>
           Here <m>r/n = 0.02/4 = 0.005</m> and <m>nt = 4(5) = 20</m> deposits.
           <md>
-            <mrow>\$10{,}000 =\amp d\left[\frac{(1.005)^{20} - 1}{0.005}\right]</mrow>
-            <mrow>\$10{,}000 =\amp d(20.979115)</mrow>
-            <mrow>d =\amp \frac{\$10{,}000}{20.979115} \approx \$476.66</mrow>
+            <mrow>\$10{,}000 \amp= d\left[\frac{(1.005)^{20} - 1}{0.005}\right]</mrow>
+            <mrow>\$10{,}000 \amp= d(20.979115)</mrow>
+            <mrow>d \amp= \frac{\$10{,}000}{20.979115} \approx \$476.66</mrow>
           </md>
           Robert should deposit $476.66 each quarter. His deposits total <m>\$476.66(20) = \$9{,}533.20</m>, so about <m>\$10{,}000 - \$9{,}533.20 = \$466.80</m> is interest.
         </p>
@@ -717,8 +717,8 @@
         <p>
           Here <m>r/n = 0.07/12</m> and <m>nt = 12(25) = 300</m>. The initial $1,000 grows by compound interest, and the monthly deposits form an annuity.
           <md>
-            <mrow>A_1 =\amp \$1{,}000\left(1+\frac{0.07}{12}\right)^{300} \approx \$5{,}725.42</mrow>
-            <mrow>A_2 =\amp \$75\left[\frac{\left(1+\frac{0.07}{12}\right)^{300} - 1}{\frac{0.07}{12}}\right] \approx \$60{,}755.38</mrow>
+            <mrow>A_1 \amp= \$1{,}000\left(1+\frac{0.07}{12}\right)^{300} \approx \$5{,}725.42</mrow>
+            <mrow>A_2 \amp= \$75\left[\frac{\left(1+\frac{0.07}{12}\right)^{300} - 1}{\frac{0.07}{12}}\right] \approx \$60{,}755.38</mrow>
           </md>
           Sam will have <m>A_1 + A_2 \approx \$66{,}480.80</m>. The deposits total <m>\$1{,}000 + \$75(300) = \$23{,}500</m>, so the interest is <m>\$66{,}480.80 - \$23{,}500 = \$42{,}980.80</m>, about 64.7% of the balance.
         </p>
@@ -735,9 +735,9 @@
         <p>
           Here <m>r/n = 0.04/2 = 0.02</m> and <m>nt = 2(8) = 16</m> deposits.
           <md>
-            <mrow>\$750{,}000 =\amp d\left[\frac{(1.02)^{16} - 1}{0.02}\right]</mrow>
-            <mrow>\$750{,}000 =\amp d(18.639285)</mrow>
-            <mrow>d =\amp \frac{\$750{,}000}{18.639285} \approx \$40{,}237.59</mrow>
+            <mrow>\$750{,}000 \amp= d\left[\frac{(1.02)^{16} - 1}{0.02}\right]</mrow>
+            <mrow>\$750{,}000 \amp= d(18.639285)</mrow>
+            <mrow>d \amp= \frac{\$750{,}000}{18.639285} \approx \$40{,}237.59</mrow>
           </md>
           The district should deposit $40,237.59 every six months. The deposits total <m>16(\$40{,}237.59) = \$643{,}801.44</m>, so the fund earns about <m>\$750{,}000 - \$643{,}801.44 = \$106{,}198.56</m> in interest.
         </p>
@@ -809,9 +809,9 @@
         <p>
           Here <m>r/n = 0.04/12</m> and <m>nt = 36</m>.
           <md>
-            <mrow>\$6{,}000 =\amp d\left[\frac{\left(1+\frac{0.04}{12}\right)^{36} - 1}{\frac{0.04}{12}}\right]</mrow>
-            <mrow>\$6{,}000 =\amp d(38.181562)</mrow>
-            <mrow>d \approx\amp \$157.14</mrow>
+            <mrow>\$6{,}000 \amp= d\left[\frac{\left(1+\frac{0.04}{12}\right)^{36} - 1}{\frac{0.04}{12}}\right]</mrow>
+            <mrow>\$6{,}000 \amp= d(38.181562)</mrow>
+            <mrow>d \amp\approx \$157.14</mrow>
           </md>
           She should deposit $157.14 each month. The deposits total <m>36(\$157.14) = \$5{,}657.04</m>, so about $342.96 is interest.
         </p>

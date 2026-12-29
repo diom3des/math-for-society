@@ -211,9 +211,7 @@
 						<latex-image>
 							\begin{tikzpicture}[font=\figfont]
 								\draw (-1.5,-1.5) rectangle (2.5,1.5);
-								\begin{scope}[blend group = soft light]
-									\fill[yellow!30!white]  (0,0) circle (1);
-								\end{scope}						  		
+								\fill[figcondA] (0,0) circle (1);						  		
 								\draw (0,0) circle (1);
 								\draw (1,0) circle (1);
 								\node at (-1,1) {$A$};
@@ -231,10 +229,9 @@
 						<latex-image>
 							\begin{tikzpicture}[font=\figfont]
 								\draw (-1.5,-1.5) rectangle (2.5,1.5);
-								\begin{scope}[blend group = multiply]
-									\fill[yellow!25!white]  (0,0) circle (1);
-									\fill[magenta!25!white]  (1,0) circle (1);
-								\end{scope}						  		
+								\fill[figcondA] (0,0) circle (1);
+\fill[figcondB] (1,0) circle (1);
+\begin{scope}\clip (0,0) circle (1);\fill[figcondAB] (1,0) circle (1);\end{scope}						  		
 								\draw (0,0) circle (1);
 								\draw (1,0) circle (1);
 								\node at (-1,1) {$A$};
@@ -638,32 +635,31 @@
 								\begin{tikzpicture}[
 									grow=right,
 									level distance=2.5cm,
-									level 1/.style={sibling distance=2.85cm},
-									level 2/.style={sibling distance=1.2cm},
+									level 1/.style={sibling distance=\webprint{2.85cm}{2.1cm}},
+									level 2/.style={sibling distance=\webprint{1.2cm}{0.68cm}},
 									edge from parent/.style={draw},
 									every node/.style={font=\figfont},
-									edge label/.style={midway, auto, font=\footnotesize},
 									parent anchor=east,
 									child anchor=west
 									]
 									% Root node
 									\node {}
 										child {node {W}
-												child {node {R} edge from parent node[edge label, above] {$2/5$}}
-												child {node {B} edge from parent node[edge label, above] {$3/5$}}
-												edge from parent node[edge label, left] {$1/6$}
+												child {node {R} edge from parent node[edge label=above] {$2/5$}}
+												child {node {B} edge from parent node[edge label=above] {$3/5$}}
+												edge from parent node[edge label=left] {$1/6$}
 										}
 										child {node {R}
-												child {node {W} edge from parent node[edge label, above] {$1/5$}}
-												child {node {R} edge from parent node[edge label, above] {$1/5$}}
-												child {node {B} edge from parent node[edge label, above] {$3/5$}}
-												edge from parent node[edge label, above] {$2/6$}
+												child {node {W} edge from parent node[edge label=above] {$1/5$}}
+												child {node {R} edge from parent node[edge label=above] {$1/5$}}
+												child {node {B} edge from parent node[edge label=above] {$3/5$}}
+												edge from parent node[edge label=above] {$2/6$}
 										}
 										child {node {B}
-												child {node {W} edge from parent node[edge label, above] {$1/5$}}
-												child {node {R} edge from parent node[edge label, above] {$2/5$}}
-												child {node {B} edge from parent node[edge label, above] {$2/5$}}
-												edge from parent node[edge label, left] {$3/6$}
+												child {node {W} edge from parent node[edge label=above] {$1/5$}}
+												child {node {R} edge from parent node[edge label=above] {$2/5$}}
+												child {node {B} edge from parent node[edge label=above] {$2/5$}}
+												edge from parent node[edge label=left] {$3/6$}
 										};
 								\end{tikzpicture}
 							</latex-image>
@@ -743,12 +739,11 @@
 						<latex-image>
 							\begin{tikzpicture}[
 								grow=right,
-								level distance=2.0cm,
-								level 1/.style={sibling distance=2.cm},
-								level 2/.style={sibling distance=1.2cm},
+								level distance=\webprint{2.0cm}{2.5cm},
+								level 1/.style={sibling distance=\webprint{2cm}{1.6cm}},
+								level 2/.style={sibling distance=\webprint{1.2cm}{0.8cm}},
 								edge from parent/.style={draw},
 								every node/.style={font=\figfont},
-								edge label/.style={midway, auto, font=\footnotesize},
 								parent anchor=east,
 								child anchor=west
 							]
@@ -757,15 +752,15 @@
 										% Level 1 nodes in reverse order: W, R, B
 										child {node {$W$}
 												% Children of W in reverse order: R, B
-												child {node {$\comp{V}$} edge from parent node[edge label, below] {$3/4$}}
-												child {node {$V$} edge from parent node[edge label, above] {$1/4$}}
-												edge from parent node[edge label, below] {$1/2$}
+												child {node {$\comp{V}$} edge from parent node[edge label=below] {$3/4$}}
+												child {node {$V$} edge from parent node[edge label=above] {$1/4$}}
+												edge from parent node[edge label=below] {$1/2$}
 										}
 										child {node {$M$}
 												% Children of B in reverse order: W, R, B
-												child {node {$\comp{V}$} edge from parent node[edge label, below] {$6/7$}}
-												child {node {$V$} edge from parent node[edge label, above] {$1/7$}}
-												edge from parent node[edge label, above] {$1/2$}
+												child {node {$\comp{V}$} edge from parent node[edge label=below] {$6/7$}}
+												child {node {$V$} edge from parent node[edge label=above] {$1/7$}}
+												edge from parent node[edge label=above] {$1/2$}
 										};
 							\end{tikzpicture}
 						</latex-image>
@@ -858,26 +853,25 @@
 						<latex-image>
 							\begin{tikzpicture}[
 								grow=right,
-								level distance=2.0cm,
-								level 1/.style={sibling distance=2.cm},
-								level 2/.style={sibling distance=1.2cm},
+								level distance=\webprint{2.0cm}{2.5cm},
+								level 1/.style={sibling distance=\webprint{2cm}{1.6cm}},
+								level 2/.style={sibling distance=\webprint{1.2cm}{0.8cm}},
 								edge from parent/.style={draw},
 								every node/.style={font=\figfont},
-								edge label/.style={midway, auto, font=\footnotesize},
 								parent anchor=east,
 								child anchor=west
 							]
 								% Root node; children are listed bottom to top
 								\node {}
 										child {node {$\comp{Y}$}
-												child {node[label=right:{$0.1885$}] {$\comp{V}$} edge from parent node[edge label, below] {$0.29$}}
-												child {node[label=right:{$0.4615$}] {$V$} edge from parent node[edge label, above] {$0.71$}}
-												edge from parent node[edge label, below] {$0.65$}
+												child {node[label=right:{$0.1885$}] {$\comp{V}$} edge from parent node[edge label=below] {$0.29$}}
+												child {node[label=right:{$0.4615$}] {$V$} edge from parent node[edge label=above] {$0.71$}}
+												edge from parent node[edge label=below] {$0.65$}
 										}
 										child {node {$Y$}
-												child {node[label=right:{$0.182$}] {$\comp{V}$} edge from parent node[edge label, below] {$0.52$}}
-												child {node[label=right:{$0.168$}] {$V$} edge from parent node[edge label, above] {$0.48$}}
-												edge from parent node[edge label, above] {$0.35$}
+												child {node[label=right:{$0.182$}] {$\comp{V}$} edge from parent node[edge label=below] {$0.52$}}
+												child {node[label=right:{$0.168$}] {$V$} edge from parent node[edge label=above] {$0.48$}}
+												edge from parent node[edge label=above] {$0.35$}
 										};
 							\end{tikzpicture}
 						</latex-image>
@@ -953,32 +947,31 @@
 							\begin{tikzpicture}[
 								grow=right,
 								level distance=2.5cm,
-								level 1/.style={sibling distance=2.85cm},
-								level 2/.style={sibling distance=1.2cm},
+								level 1/.style={sibling distance=\webprint{2.85cm}{2.1cm}},
+								level 2/.style={sibling distance=\webprint{1.2cm}{0.68cm}},
 								edge from parent/.style={draw},
 								every node/.style={font=\figfont},
-								edge label/.style={midway, auto, font=\footnotesize},
 								parent anchor=east,
 								child anchor=west
 								]
 								% Root node
 								\node {}
 									child {node {W}
-											child {node {R} edge from parent node[edge label, above] {$2/5$}}
-											child {node {B} edge from parent node[edge label, above] {$3/5$}}
-											edge from parent node[edge label, left] {$1/6$}
+											child {node {R} edge from parent node[edge label=above] {$2/5$}}
+											child {node {B} edge from parent node[edge label=above] {$3/5$}}
+											edge from parent node[edge label=left] {$1/6$}
 									}
 									child {node {R}
-											child {node {W} edge from parent node[edge label, above] {$1/5$}}
-											child {node {R} edge from parent node[edge label, above] {$1/5$}}
-											child {node {B} edge from parent node[edge label, above] {$3/5$}}
-											edge from parent node[edge label, above] {$2/6$}
+											child {node {W} edge from parent node[edge label=above] {$1/5$}}
+											child {node {R} edge from parent node[edge label=above] {$1/5$}}
+											child {node {B} edge from parent node[edge label=above] {$3/5$}}
+											edge from parent node[edge label=above] {$2/6$}
 									}
 									child {node {B}
-											child {node {W} edge from parent node[edge label, above] {$1/5$}}
-											child {node {R} edge from parent node[edge label, above] {$2/5$}}
-											child {node {B} edge from parent node[edge label, above] {$2/5$}}
-											edge from parent node[edge label, left] {$3/6$}
+											child {node {W} edge from parent node[edge label=above] {$1/5$}}
+											child {node {R} edge from parent node[edge label=above] {$2/5$}}
+											child {node {B} edge from parent node[edge label=above] {$2/5$}}
+											edge from parent node[edge label=left] {$3/6$}
 									};
 							\end{tikzpicture}
 						</latex-image>

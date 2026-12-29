@@ -100,8 +100,8 @@
         </p>
         <p>
           <md>
-            <mrow>A =\amp P + I = P + Prt</mrow>
-            <mrow> =\amp P(1+rt).</mrow>
+            <mrow>A \amp= P + I = P + Prt</mrow>
+            <mrow> \amp= P(1+rt).</mrow>
           </md>
         </p>
         <p>
@@ -180,10 +180,10 @@
           <md> A = P + I = \$600 + \$37.50 = \$637.50.</md>
           This total can be computed directly using
           <md>
-            <mrow> A =\amp P(1+rt) </mrow>
-            <mrow> =\amp \$600[1+(0.15)(5/12)] </mrow>
-            <mrow> =\amp \$600(1+0.0625)</mrow>
-            <mrow> =\amp \$637.50. </mrow>
+            <mrow> A \amp= P(1+rt) </mrow>
+            <mrow> \amp= \$600[1+(0.15)(5/12)] </mrow>
+            <mrow> \amp= \$600(1+0.0625)</mrow>
+            <mrow> \amp= \$637.50. </mrow>
           </md>
         </p>
       </solution>
@@ -200,10 +200,10 @@
         <p>
           This time we are asked to find the principal <m>P</m> given the future value.
           <md>
-            <mrow>\$3{,}060 =\amp P[1+(0.12)(3)] </mrow>
-            <mrow>\$3{,}060 =\amp P(1.36)</mrow>
-            <mrow> \frac{\$3{,}060}{1.36} =\amp P </mrow>
-            <mrow> \$2{,}250 =\amp P </mrow>
+            <mrow>\$3{,}060 \amp= P[1+(0.12)(3)] </mrow>
+            <mrow>\$3{,}060 \amp= P(1.36)</mrow>
+            <mrow> \frac{\$3{,}060}{1.36} \amp= P </mrow>
+            <mrow> \$2{,}250 \amp= P </mrow>
           </md>
           Darnel originally borrowed $2,250.
         </p>
@@ -239,8 +239,8 @@
       </p>
       <p>
         <md>
-          <mrow>R =\amp L - D = L - Lrt</mrow>
-          <mrow> =\amp L(1-rt).</mrow>
+          <mrow>R \amp= L - D = L - Lrt</mrow>
+          <mrow> \amp= L(1-rt).</mrow>
         </md>
       </p>
       <p>
@@ -278,9 +278,9 @@
       <p>
         The discount <m>D</m> is the interest on the loan that the bank deducts from the loan amount.
         <md>
-          <mrow>D =\amp Lrt </mrow>
-          <mrow> =\amp \$1{,}200(0.15)\left(\frac{10}{12}\right) </mrow>
-          <mrow> =\amp \$150 </mrow>
+          <mrow>D \amp= Lrt </mrow>
+          <mrow> \amp= \$1{,}200(0.15)\left(\frac{10}{12}\right) </mrow>
+          <mrow> \amp= \$150 </mrow>
         </md>
         Therefore, the bank deducts $150 from the maturity value of $1,200 and gives Francisco $1,050. That is, <md> R = \$1{,}200 - \$150 = \$1{,}050.</md>  Francisco is obligated to repay the bank $1,200.
       </p>
@@ -299,12 +299,12 @@
       </p>
       <p>
         <md>
-          <mrow>R =\amp L(1-rt) </mrow>
-          <mrow>\$1{,}200 =\amp L\left[1-(0.15)\left(\frac{10}{12}\right)\right] </mrow>
-          <mrow>\$1{,}200 =\amp L(1-0.125)</mrow>
-          <mrow>\$1{,}200 =\amp L(0.875)</mrow>
-          <mrow>L =\amp \frac{\$1{,}200}{0.875} </mrow>
-          <mrow> \approx\amp \$1{,}371.43. </mrow>
+          <mrow>R \amp= L(1-rt) </mrow>
+          <mrow>\$1{,}200 \amp= L\left[1-(0.15)\left(\frac{10}{12}\right)\right] </mrow>
+          <mrow>\$1{,}200 \amp= L(1-0.125)</mrow>
+          <mrow>\$1{,}200 \amp= L(0.875)</mrow>
+          <mrow>L \amp= \frac{\$1{,}200}{0.875} </mrow>
+          <mrow> \amp\approx \$1{,}371.43. </mrow>
         </md>
         Therefore, Francisco should ask for a loan of $1,371.43. The lender will discount the loan by $171.43 and Francisco will receive $1,200.
       </p>
@@ -400,9 +400,9 @@
       <solution>
         <p>
           <md>
-            <mrow>\$10{,}000 =\amp P[1+(0.045)(8)]</mrow>
-            <mrow>\$10{,}000 =\amp P(1.36)</mrow>
-            <mrow>P =\amp \frac{\$10{,}000}{1.36} \approx \$7{,}352.94</mrow>
+            <mrow>\$10{,}000 \amp= P[1+(0.045)(8)]</mrow>
+            <mrow>\$10{,}000 \amp= P(1.36)</mrow>
+            <mrow>P \amp= \frac{\$10{,}000}{1.36} \approx \$7{,}352.94</mrow>
           </md>
           About $7,352.94 was originally borrowed.
         </p>
@@ -434,8 +434,8 @@
               <p>
                 The interest is <m>\$230 - \$200 = \$30</m> and the time is <m>t = 2/52</m> year.
                 <md>
-                  <mrow>\$30 =\amp \$200 \cdot r \cdot \frac{2}{52}</mrow>
-                  <mrow>r =\amp \frac{(30)(52)}{(200)(2)} = 3.9</mrow>
+                  <mrow>\$30 \amp= \$200 \cdot r \cdot \frac{2}{52}</mrow>
+                  <mrow>r \amp= \frac{(30)(52)}{(200)(2)} = 3.9</mrow>
                 </md>
                 The annual rate is 390%.
               </p>
@@ -459,9 +459,9 @@
       <solution>
         <p>
           <md>
-            <mrow>\$1{,}000 =\amp P[1+(0.06)(0.5)]</mrow>
-            <mrow>\$1{,}000 =\amp P(1.03)</mrow>
-            <mrow>P =\amp \frac{\$1{,}000}{1.03} \approx \$970.87</mrow>
+            <mrow>\$1{,}000 \amp= P[1+(0.06)(0.5)]</mrow>
+            <mrow>\$1{,}000 \amp= P(1.03)</mrow>
+            <mrow>P \amp= \frac{\$1{,}000}{1.03} \approx \$970.87</mrow>
           </md>
           She should borrow $970.87.
         </p>
@@ -478,9 +478,9 @@
         <p>
           Here <m>t = 15/12 = 1.25</m> years.
           <md>
-            <mrow>\$1{,}800 =\amp P[1+(0.04)(1.25)]</mrow>
-            <mrow>\$1{,}800 =\amp P(1.05)</mrow>
-            <mrow>P =\amp \frac{\$1{,}800}{1.05} \approx \$1{,}714.29</mrow>
+            <mrow>\$1{,}800 \amp= P[1+(0.04)(1.25)]</mrow>
+            <mrow>\$1{,}800 \amp= P(1.05)</mrow>
+            <mrow>P \amp= \frac{\$1{,}800}{1.05} \approx \$1{,}714.29</mrow>
           </md>
           Mateo should invest $1,714.29 now. He will earn <m>\$1{,}800 - \$1{,}714.29 = \$85.71</m> in interest.
         </p>
@@ -543,9 +543,9 @@
         <p>
           The interest is <m>\$2{,}575 - \$2{,}500 = \$75</m>.
           <md>
-            <mrow>\$75 =\amp \$2{,}500(0.036)t</mrow>
-            <mrow>\$75 =\amp \$90t</mrow>
-            <mrow>t =\amp \frac{75}{90} = \frac{5}{6} \text{ year}</mrow>
+            <mrow>\$75 \amp= \$2{,}500(0.036)t</mrow>
+            <mrow>\$75 \amp= \$90t</mrow>
+            <mrow>t \amp= \frac{75}{90} = \frac{5}{6} \text{ year}</mrow>
           </md>
           That is <m>\frac{5}{6}(12) = 10</m> months.
         </p>
@@ -562,8 +562,8 @@
         <p>
           The interest is <m>\$1{,}000 - \$980 = \$20</m>, the principal is $980, and 26 weeks is <m>t = 0.5</m> year.
           <md>
-            <mrow>\$20 =\amp \$980 \cdot r \cdot 0.5</mrow>
-            <mrow>r =\amp \frac{20}{490} \approx 0.0408</mrow>
+            <mrow>\$20 \amp= \$980 \cdot r \cdot 0.5</mrow>
+            <mrow>r \amp= \frac{20}{490} \approx 0.0408</mrow>
           </md>
           You are earning about 4.08% per year.
         </p>
@@ -579,8 +579,8 @@
       <solution>
         <p>
           <md>
-            <mrow>D =\amp Lrt = \$5{,}000(0.03)(1.5) = \$225</mrow>
-            <mrow>R =\amp L - D = \$5{,}000 - \$225 = \$4{,}775</mrow>
+            <mrow>D \amp= Lrt = \$5{,}000(0.03)(1.5) = \$225</mrow>
+            <mrow>R \amp= L - D = \$5{,}000 - \$225 = \$4{,}775</mrow>
           </md>
           The discount is $225, and the borrower receives $4,775.
         </p>
@@ -655,10 +655,10 @@
       <solution>
         <p>
           <md>
-            <mrow>R =\amp L(1-rt)</mrow>
-            <mrow>\$15{,}000 =\amp L[1-(0.08)(0.5)]</mrow>
-            <mrow>\$15{,}000 =\amp L(0.96)</mrow>
-            <mrow>L =\amp \frac{\$15{,}000}{0.96} = \$15{,}625</mrow>
+            <mrow>R \amp= L(1-rt)</mrow>
+            <mrow>\$15{,}000 \amp= L[1-(0.08)(0.5)]</mrow>
+            <mrow>\$15{,}000 \amp= L(0.96)</mrow>
+            <mrow>L \amp= \frac{\$15{,}000}{0.96} = \$15{,}625</mrow>
           </md>
           The farmer should agree to repay $15,625. The discount is <m>\$15{,}625 - \$15{,}000 = \$625</m>.
         </p>

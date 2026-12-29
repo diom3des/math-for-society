@@ -162,11 +162,11 @@
             This is an annuity question where we seek the present value (or lump sum) needed to generate the sequence of anticipated payments. 
             In this example, <m>d = \$1{,}000</m>, <m>r = 0.06</m>, <m>n = 12</m>, since we want monthly withdrawals, and <m>t = 20</m> because we are taking withdrawals for 20 years. <m>P</m> is unknown.
             <md>
-              <mrow> P =\amp d \left[\frac{1-\left(1+\frac{r}{n}\right)^{-nt}}{\frac{r}{n}}\right] </mrow>
-              <mrow>  =\amp \$1{,}000 \left[\frac{1-\left(1+\frac{0.06}{12}\right)^{-12\cdot 20}}{\frac{0.06}{12}}\right]</mrow>
-              <mrow>  =\amp \$1{,}000 \left[\frac{1-1.005^{-240}}{0.005}\right] </mrow>
-              <mrow>  =\amp \$1{,}000(139.580772) </mrow>
-              <mrow>  \approx\amp \$139{,}580.77. </mrow>
+              <mrow> P \amp= d \left[\frac{1-\left(1+\frac{r}{n}\right)^{-nt}}{\frac{r}{n}}\right] </mrow>
+              <mrow>  \amp= \$1{,}000 \left[\frac{1-\left(1+\frac{0.06}{12}\right)^{-12\cdot 20}}{\frac{0.06}{12}}\right]</mrow>
+              <mrow>  \amp= \$1{,}000 \left[\frac{1-1.005^{-240}}{0.005}\right] </mrow>
+              <mrow>  \amp= \$1{,}000(139.580772) </mrow>
+              <mrow>  \amp\approx \$139{,}580.77. </mrow>
           </md>
             That is, you will need to have $139,580.77 in your account when you retire.
           </p>
@@ -190,10 +190,10 @@
             This is an annuity question where we know the present value <m>P</m> but seek to find the payment (or disbursement) <m>d</m>.
             In this example, <m>P = \$500{,}000</m>, <m>r = 0.08</m>, <m>n = 12</m>, since we want monthly withdrawals, and <m>t = 30</m> because we are taking withdrawals for 30 years. The withdrawal amount <m>d</m> is unknown.
           <md>
-            <mrow>  \$500{,}000 =\amp d \left[\frac{1-\left(1+\frac{0.08}{12}\right)^{-12\cdot 30}}{\frac{0.08}{12}}\right]</mrow>
-            <mrow>  \$500{,}000 =\amp d(136.283494) </mrow>
-            <mrow>  d =\amp\frac{\$500{,}000}{136.283494} </mrow>
-            <mrow>  \approx\amp\$3{,}668.82 </mrow>
+            <mrow>  \$500{,}000 \amp= d \left[\frac{1-\left(1+\frac{0.08}{12}\right)^{-12\cdot 30}}{\frac{0.08}{12}}\right]</mrow>
+            <mrow>  \$500{,}000 \amp= d(136.283494) </mrow>
+            <mrow>  d \amp= \frac{\$500{,}000}{136.283494} </mrow>
+            <mrow>  \amp\approx \$3{,}668.82 </mrow>
           </md>
           You will be able to withdraw $3,668.82 per month for 30 years.
           </p>
@@ -231,10 +231,10 @@
                 draw=none, font=\figfont, /tikz/every even column/.append style={column sep=0.5cm}},
             ]
             % yearly interest and principal: $34,000 at 10% APR, 120 payments of $449.31
-            \addplot[fill=CustomB1, draw=black] coordinates {
+            \addplot[fill=CustomB1, draw=white] coordinates {
               (1,3306.13) (2,3087.74) (3,2846.49) (4,2579.95) (5,2285.52)
               (6,1960.28) (7,1600.97) (8,1204.01) (9,765.50) (10,281.08)};
-            \addplot[fill=CustomB1!15, draw=black] coordinates {
+            \addplot[fill=CustomB1!25, draw=white] coordinates {
               (1,2085.59) (2,2303.98) (3,2545.23) (4,2811.77) (5,3106.20)
               (6,3431.44) (7,3790.75) (8,4187.71) (9,4626.22) (10,5110.64)};
             \legend{Interest, Principal}
@@ -299,10 +299,10 @@
         <p>
           <em>Loan Option 1:</em> For the first option, <m>P = \$12{,}000</m>, <m>n = 12</m>, <m>r = 0.0275</m>, and <m>t = 3</m>. Solving for <m>d</m>:
           <md>
-            <mrow>  \$12{,}000 =\amp d \left[\frac{1-\left(1+\frac{0.0275}{12}\right)^{-12\cdot 3}}{\frac{0.0275}{12}}\right]</mrow>
-            <mrow>  \$12{,}000 =\amp d(34.51708) </mrow>
-            <mrow>  d =\amp\frac{\$12{,}000}{34.51708} </mrow>
-            <mrow>  \approx\amp\$347.65 </mrow>
+            <mrow>  \$12{,}000 \amp= d \left[\frac{1-\left(1+\frac{0.0275}{12}\right)^{-12\cdot 3}}{\frac{0.0275}{12}}\right]</mrow>
+            <mrow>  \$12{,}000 \amp= d(34.51708) </mrow>
+            <mrow>  d \amp= \frac{\$12{,}000}{34.51708} </mrow>
+            <mrow>  \amp\approx \$347.65 </mrow>
           </md>
           For the first loan option, Teresa's payment is $347.65 per month. Over the course of this loan, she would pay
           <md>
@@ -313,10 +313,10 @@
         <p>
           <em>Loan Option 2:</em> For the second option, the values of <m>P</m> and <m>n</m> are the same, but <m>r = 0.04</m>, and <m>t = 5</m>. Solving again for <m>d</m>:
           <md>
-            <mrow>  \$12{,}000 =\amp d \left[\frac{1-\left(1+\frac{0.04}{12}\right)^{-12\cdot 5}}{\frac{0.04}{12}}\right]</mrow>
-            <mrow>  \$12{,}000 =\amp d(54.29906890) </mrow>
-            <mrow>  d =\amp\frac{\$12{,}000}{54.29906890} </mrow>
-            <mrow>  \approx\amp\$221.00 </mrow>
+            <mrow>  \$12{,}000 \amp= d \left[\frac{1-\left(1+\frac{0.04}{12}\right)^{-12\cdot 5}}{\frac{0.04}{12}}\right]</mrow>
+            <mrow>  \$12{,}000 \amp= d(54.29906890) </mrow>
+            <mrow>  d \amp= \frac{\$12{,}000}{54.29906890} </mrow>
+            <mrow>  \amp\approx \$221.00 </mrow>
           </md>
           For the second loan option, Teresa's payment is $221.00 per month. Over the course of this loan, she would pay
           <md>
@@ -340,11 +340,11 @@
       <p>
         In this example we have: <m>r=0.06</m>, <m>n=12</m>, <m>t=30</m>, and <m>P=\$140{,}000</m>. We will use the present value of an annuity formula to solve for <m>d</m>.
         <md>
-          <mrow>  \$140{,}000 =\amp d \left[\frac{1-\left(1+\frac{0.06}{12}\right)^{-12\cdot 30}}{\frac{0.06}{12}}\right]</mrow>
-          <mrow>  \$140{,}000 =\amp d \left[\frac{1-1.005^{-360}}{0.005}\right]</mrow>
-          <mrow>  \$140{,}000 =\amp d(166.791614) </mrow>
-          <mrow>  d =\amp\frac{\$140{,}000}{166.791614} </mrow>
-          <mrow>  \approx\amp\$839.37 </mrow>
+          <mrow>  \$140{,}000 \amp= d \left[\frac{1-\left(1+\frac{0.06}{12}\right)^{-12\cdot 30}}{\frac{0.06}{12}}\right]</mrow>
+          <mrow>  \$140{,}000 \amp= d \left[\frac{1-1.005^{-360}}{0.005}\right]</mrow>
+          <mrow>  \$140{,}000 \amp= d(166.791614) </mrow>
+          <mrow>  d \amp= \frac{\$140{,}000}{166.791614} </mrow>
+          <mrow>  \amp\approx \$839.37 </mrow>
         </md>
         You would make payments of $839.37 per month for 30 years. 
       </p>
@@ -604,8 +604,8 @@
         <p>
           The answer is (b). There are <m>nt = 12(15) = 180</m> withdrawals, the monthly rate is <m>0.04/12</m>, and the $80,000 is the present value, so the unknown is <m>d</m>. Choice (a) uses 15 instead of 180 withdrawals, (c) uses a yearly rate and yearly withdrawals, and (d) puts $80,000 in place of the payment <m>d</m>.
           <md>
-            <mrow>\$80{,}000 =\amp d(135.192149)</mrow>
-            <mrow>d =\amp \frac{\$80{,}000}{135.192149} \approx \$591.75</mrow>
+            <mrow>\$80{,}000 \amp= d(135.192149)</mrow>
+            <mrow>d \amp= \frac{\$80{,}000}{135.192149} \approx \$591.75</mrow>
           </md>
           You can withdraw $591.75 each month.
         </p>
@@ -639,18 +639,18 @@
         <p>
           <em>4-year loan:</em> <m>r/n = 0.054/12</m> and <m>nt = 48</m>.
           <md>
-            <mrow>\$18{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.054}{12}\right)^{-48}}{\frac{0.054}{12}}\right]</mrow>
-            <mrow>\$18{,}000 =\amp d(43.083153)</mrow>
-            <mrow>d \approx\amp \$417.80</mrow>
+            <mrow>\$18{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.054}{12}\right)^{-48}}{\frac{0.054}{12}}\right]</mrow>
+            <mrow>\$18{,}000 \amp= d(43.083153)</mrow>
+            <mrow>d \amp\approx \$417.80</mrow>
           </md>
           The interest is <m>48(\$417.80) - \$18{,}000 = \$2{,}054.40</m>.
         </p>
         <p>
           <em>6-year loan:</em> <m>r/n = 0.066/12</m> and <m>nt = 72</m>.
           <md>
-            <mrow>\$18{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.066}{12}\right)^{-72}}{\frac{0.066}{12}}\right]</mrow>
-            <mrow>\$18{,}000 =\amp d(59.320487)</mrow>
-            <mrow>d \approx\amp \$303.44</mrow>
+            <mrow>\$18{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.066}{12}\right)^{-72}}{\frac{0.066}{12}}\right]</mrow>
+            <mrow>\$18{,}000 \amp= d(59.320487)</mrow>
+            <mrow>d \amp\approx \$303.44</mrow>
           </md>
           The interest is <m>72(\$303.44) - \$18{,}000 = \$3{,}847.68</m>.
         </p>
@@ -705,9 +705,9 @@
               <p>
                 The loan is <m>\$320{,}000 - \$48{,}000 = \$272{,}000</m>, with <m>r/n = 0.065/12</m> and <m>nt = 360</m>.
                 <md>
-                  <mrow>\$272{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.065}{12}\right)^{-360}}{\frac{0.065}{12}}\right]</mrow>
-                  <mrow>\$272{,}000 =\amp d(158.210820)</mrow>
-                  <mrow>d \approx\amp \$1{,}719.23</mrow>
+                  <mrow>\$272{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.065}{12}\right)^{-360}}{\frac{0.065}{12}}\right]</mrow>
+                  <mrow>\$272{,}000 \amp= d(158.210820)</mrow>
+                  <mrow>d \amp\approx \$1{,}719.23</mrow>
                 </md>
               </p>
             </li>
@@ -809,9 +809,9 @@
             <li>
               <p>
                 <md>
-                  <mrow>\$240{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.0675}{12}\right)^{-360}}{\frac{0.0675}{12}}\right]</mrow>
-                  <mrow>\$240{,}000 =\amp d(154.178682)</mrow>
-                  <mrow>d \approx\amp \$1{,}556.64</mrow>
+                  <mrow>\$240{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.0675}{12}\right)^{-360}}{\frac{0.0675}{12}}\right]</mrow>
+                  <mrow>\$240{,}000 \amp= d(154.178682)</mrow>
+                  <mrow>d \amp\approx \$1{,}556.64</mrow>
                 </md>
               </p>
             </li>
@@ -831,9 +831,9 @@
             <li>
               <p>
                 <md>
-                  <mrow>\$228{,}650.46 =\amp d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-240}}{\frac{0.055}{12}}\right]</mrow>
-                  <mrow>\$228{,}650.46 =\amp d(145.372649)</mrow>
-                  <mrow>d \approx\amp \$1{,}572.86</mrow>
+                  <mrow>\$228{,}650.46 \amp= d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-240}}{\frac{0.055}{12}}\right]</mrow>
+                  <mrow>\$228{,}650.46 \amp= d(145.372649)</mrow>
+                  <mrow>d \amp\approx \$1{,}572.86</mrow>
                 </md>
                 The payment goes up by only <m>\$1{,}572.86 - \$1{,}556.64 = \$16.22</m> per month.
               </p>
@@ -862,9 +862,9 @@
         <p>
           Here <m>r/n = 0.05/12</m> and <m>nt = 300</m>.
           <md>
-            <mrow>\$300{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.05}{12}\right)^{-300}}{\frac{0.05}{12}}\right]</mrow>
-            <mrow>\$300{,}000 =\amp d(171.060047)</mrow>
-            <mrow>d \approx\amp \$1{,}753.77</mrow>
+            <mrow>\$300{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.05}{12}\right)^{-300}}{\frac{0.05}{12}}\right]</mrow>
+            <mrow>\$300{,}000 \amp= d(171.060047)</mrow>
+            <mrow>d \amp\approx \$1{,}753.77</mrow>
           </md>
           She can withdraw $1,753.77 per month. Her withdrawals total <m>300(\$1{,}753.77) = \$526{,}131.00</m>, so $226,131.00 of it is interest.
         </p>
@@ -918,9 +918,9 @@
         <p>
           Here <m>r/n = 0.072/12 = 0.006</m> and <m>nt = 84</m>.
           <md>
-            <mrow>\$18{,}000 =\amp d\left[\frac{1-(1.006)^{-84}}{0.006}\right]</mrow>
-            <mrow>\$18{,}000 =\amp d(65.830026)</mrow>
-            <mrow>d \approx\amp \$273.43</mrow>
+            <mrow>\$18{,}000 \amp= d\left[\frac{1-(1.006)^{-84}}{0.006}\right]</mrow>
+            <mrow>\$18{,}000 \amp= d(65.830026)</mrow>
+            <mrow>d \amp\approx \$273.43</mrow>
           </md>
           After 3 years, 48 payments remain:
           <md>
@@ -1093,18 +1093,18 @@
         <p>
           <em>10-year plan:</em> <m>nt = 120</m>.
           <md>
-            <mrow>\$27{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-120}}{\frac{0.055}{12}}\right]</mrow>
-            <mrow>\$27{,}000 =\amp d(92.143582)</mrow>
-            <mrow>d \approx\amp \$293.02</mrow>
+            <mrow>\$27{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-120}}{\frac{0.055}{12}}\right]</mrow>
+            <mrow>\$27{,}000 \amp= d(92.143582)</mrow>
+            <mrow>d \amp\approx \$293.02</mrow>
           </md>
           The interest is <m>120(\$293.02) - \$27{,}000 = \$8{,}162.40</m>.
         </p>
         <p>
           <em>20-year plan:</em> <m>nt = 240</m>.
           <md>
-            <mrow>\$27{,}000 =\amp d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-240}}{\frac{0.055}{12}}\right]</mrow>
-            <mrow>\$27{,}000 =\amp d(145.372649)</mrow>
-            <mrow>d \approx\amp \$185.73</mrow>
+            <mrow>\$27{,}000 \amp= d\left[\frac{1-\left(1+\frac{0.055}{12}\right)^{-240}}{\frac{0.055}{12}}\right]</mrow>
+            <mrow>\$27{,}000 \amp= d(145.372649)</mrow>
+            <mrow>d \amp\approx \$185.73</mrow>
           </md>
           The interest is <m>240(\$185.73) - \$27{,}000 = \$17{,}575.20</m>. The 20-year plan lowers the payment by $107.29 a month but more than doubles the interest.
         </p>
@@ -1124,18 +1124,18 @@
         <p>
           <em>1 year:</em> <m>nt = 12</m>.
           <md>
-            <mrow>\$3{,}600 =\amp d\left[\frac{1-(1.02)^{-12}}{0.02}\right]</mrow>
-            <mrow>\$3{,}600 =\amp d(10.575341)</mrow>
-            <mrow>d \approx\amp \$340.41</mrow>
+            <mrow>\$3{,}600 \amp= d\left[\frac{1-(1.02)^{-12}}{0.02}\right]</mrow>
+            <mrow>\$3{,}600 \amp= d(10.575341)</mrow>
+            <mrow>d \amp\approx \$340.41</mrow>
           </md>
           The interest is <m>12(\$340.41) - \$3{,}600 = \$484.92</m>.
         </p>
         <p>
           <em>3 years:</em> <m>nt = 36</m>.
           <md>
-            <mrow>\$3{,}600 =\amp d\left[\frac{1-(1.02)^{-36}}{0.02}\right]</mrow>
-            <mrow>\$3{,}600 =\amp d(25.488842)</mrow>
-            <mrow>d \approx\amp \$141.24</mrow>
+            <mrow>\$3{,}600 \amp= d\left[\frac{1-(1.02)^{-36}}{0.02}\right]</mrow>
+            <mrow>\$3{,}600 \amp= d(25.488842)</mrow>
+            <mrow>d \amp\approx \$141.24</mrow>
           </md>
           The interest is <m>36(\$141.24) - \$3{,}600 = \$1{,}484.64</m>, about three times as much.
         </p>
