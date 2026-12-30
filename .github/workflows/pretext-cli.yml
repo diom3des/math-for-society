@@ -53,6 +53,18 @@ jobs:
             - name: add landing page
               run: cp landing/* output/stage/
 
+            # GitHub Pages serves each page with and without .html; name the
+            # .html address as the main one. The landing page has its own tag.
+            - name: add canonical tags
+              run: |
+                base="https://mathforsociety.org/"
+                cd output/stage
+                for f in *.html; do
+                  if [ "$f" = "index.html" ]; then continue; fi
+                  sed -i "s|</head>|<link rel=\"canonical\" href=\"${base}${f}\"></head>|" "$f"
+                  grep -qF "<link rel=\"canonical\" href=\"${base}${f}\">" "$f"
+                done
+
             # PreTeXt makes no sitemap; list every page so search engines
             # find them all. The landing page (index.html) is the root URL.
             - name: add sitemap.xml and robots.txt
